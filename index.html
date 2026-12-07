@@ -144,7 +144,7 @@
     font: 500 10.5px/1 var(--sans); letter-spacing: 0.14em; padding: 8px 11px; border-radius: 999px;
     transition: background 0.3s, color 0.3s, opacity 0.3s;
   }
-  .lang button[lang="ar"] { font-family: "Noto Kufi Arabic", var(--sans); letter-spacing: 0; font-size: 11.5px; padding: 6px 11px 8px; }
+  .lang button[lang="ar"], .lang button[lang="ku"] { font-family: "Noto Kufi Arabic", var(--sans); letter-spacing: 0; font-size: 11.5px; padding: 6px 11px 8px; }
   .lang button:hover, .lang button:focus-visible { opacity: 1; outline: none; }
   .lang button[aria-pressed="true"] { background: var(--creamy); color: var(--clay); opacity: 1; }
   .social { display: flex; align-items: center; gap: 8px; }
@@ -240,27 +240,28 @@
     .frame__note { display: none; }
     .rail { padding: calc(var(--edge) + 14px) calc(var(--edge) + 14px); }
     .pill { font-size: 9px; padding: 7px 10px; letter-spacing: 0.12em; gap: 7px; }
-    .rail--top { align-items: flex-start; }
-    .tools { flex-direction: column; align-items: flex-end; gap: 10px; }
-    .lang button { padding: 7px 9px; }
+    .rail--top { flex-wrap: wrap; gap: 10px; }
+    .tools { width: 100%; justify-content: space-between; gap: 8px; }
+    .lang button { padding: 7px 7px; font-size: 10px; letter-spacing: 0.1em; }
+    .lang button[lang="ar"], .lang button[lang="ku"] { padding: 5px 7px 7px; font-size: 11px; }
+    .hero { padding-top: 150px; }
     .social { gap: 6px; }
-    .social__btn { width: 34px; height: 34px; }
+    .social__btn { width: 32px; height: 32px; }
     .social__btn::after { display: none; }
     .rail--bottom { flex-direction: column; text-align: center; gap: 14px; padding-bottom: calc(var(--edge) + 22px); }
   }
-  /* Arabic: right-to-left, joined script needs no tracking and no italics */
-  html[lang="ar"] body, html[lang="ar"] .tagline, html[lang="ar"] .pillar h2 { font-family: "Noto Kufi Arabic", var(--sans); }
-  html[lang="ar"] .pill, html[lang="ar"] .frame__note, html[lang="ar"] .scroll, html[lang="ar"] .foot__links,
-  html[lang="ar"] .pillar h2 { letter-spacing: 0; }
-  html[lang="ar"] .tagline em { font-style: normal; }
-  html[lang="ar"] .tagline { font-size: clamp(17px, 1.4vw, 21px); line-height: 1.9; }
-  html[lang="ar"] .pillar h2 { font-size: 27px; font-weight: 500; margin-bottom: 12px; }
-  html[lang="ar"] .pillar p { line-height: 1.95; font-size: 14.5px; }
-  html[lang="ar"] .pill { font-size: 12px; }
-  html[lang="ar"] .foot__links, html[lang="ar"] .social, html[lang="ar"] .lang { direction: ltr; }
-  html[lang="ar"] .foot__links { font-family: var(--sans); letter-spacing: 0.18em; }
-  html[lang="ar"] .lang button:not([lang="ar"]) { font-family: var(--sans); }
-  @media (max-width: 820px) { html[lang="ar"] .tools { align-items: flex-start; } }
+  /* Arabic and Kurdish: right-to-left, joined script needs no tracking and no italics */
+  html[dir="rtl"] body, html[dir="rtl"] .tagline, html[dir="rtl"] .pillar h2 { font-family: "Noto Kufi Arabic", var(--sans); }
+  html[dir="rtl"] .pill, html[dir="rtl"] .frame__note, html[dir="rtl"] .scroll, html[dir="rtl"] .foot__links,
+  html[dir="rtl"] .pillar h2 { letter-spacing: 0; }
+  html[dir="rtl"] .tagline em { font-style: normal; }
+  html[dir="rtl"] .tagline { font-size: clamp(17px, 1.4vw, 21px); line-height: 1.9; }
+  html[dir="rtl"] .pillar h2 { font-size: 27px; font-weight: 500; margin-bottom: 12px; }
+  html[dir="rtl"] .pillar p { line-height: 1.95; font-size: 14.5px; }
+  html[dir="rtl"] .pill { font-size: 12px; }
+  html[dir="rtl"] .foot__links, html[dir="rtl"] .social, html[dir="rtl"] .lang { direction: ltr; }
+  html[dir="rtl"] .foot__links { font-family: var(--sans); letter-spacing: 0.18em; }
+  html[dir="rtl"] .lang button:not([lang="ar"]):not([lang="ku"]) { font-family: var(--sans); }
 
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -304,6 +305,7 @@
       <button type="button" data-lang="en" aria-pressed="true">EN</button>
       <button type="button" data-lang="tr" aria-pressed="false">TR</button>
       <button type="button" data-lang="ar" aria-pressed="false" lang="ar">عربي</button>
+      <button type="button" data-lang="ku" aria-pressed="false" lang="ku">کوردی</button>
     </div>
     <nav class="social" aria-label="Sumer Space on social media">
       <a class="social__btn" href="https://www.instagram.com/sumerspace/" target="_blank" rel="noopener" aria-label="Instagram" data-tip="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.9"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg></a>
@@ -391,7 +393,7 @@
     initParticles();
     initLang();
 
-    /* Languages: English, Turkish, Arabic (right-to-left). The choice is remembered. */
+    /* Languages: English, Turkish, Arabic and Kurdish (Badini); the last two run right-to-left. The choice is remembered. */
     function initLang() {
       var T = {
         en: { title: 'SUMER SPACE — Coming Soon', pill: 'Opening December 2026', tagline: 'Something ancient. Something new.', soon: 'Coming soon.', scroll: 'Scroll',
@@ -408,13 +410,18 @@
               noteLeft: 'دهوك · العراق', noteRight: 'تأسست 2026', place: 'دهوك، العراق',
               originsT: 'الجذور', originsP: 'متجذّرون في الأرض التي شيّدت أولى المدن. نواصل ما بدأته بلاد الرافدين: مكان اللقاء، والمائدة المشتركة، والفكرة المتبادلة.',
               visionT: 'الرؤية', visionP: 'مساحة في دهوك وُجدت للصناعة والإبداع. الحِرفة والثقافة والمجتمع تحت سقف واحد، صُمّمت حول الناس الذين سيملؤونها.',
-              impactT: 'الأثر', impactP: 'بُنيت لتبقى بعدنا. كل ورشة ومشروع وحوار هنا غايته أن نترك المدينة أفضل مما وجدناها.' }
+              impactT: 'الأثر', impactP: 'بُنيت لتبقى بعدنا. كل ورشة ومشروع وحوار هنا غايته أن نترك المدينة أفضل مما وجدناها.' },
+        ku: { title: 'SUMER SPACE — ب زوی دێ ڤەبیت', pill: 'ڤەکرن ل کانوونا ئێکێ 2026', tagline: 'تشتەکێ کەڤنار. تشتەکێ نوی.', soon: 'ب زوی دێ ڤەبیت.', scroll: 'بۆ خوارێ',
+              noteLeft: 'دهۆک · عێراق', noteRight: 'دامەزراندن 2026', place: 'دهۆک، عێراق',
+              originsT: 'بنیات', originsP: 'ئەم ژ وێ ئاخێ نە یا ئێکەمین باژێر لێ هاتینە ئاڤاکرن. ئەم وێ چەندێ بەردەوام دکەین یا مێزۆپۆتامیایێ دەستپێکری: جهێ کۆمبوونێ، سفرەیا هەڤپشک، و هزرا دهێتە ئالوگۆڕکرن.',
+              visionT: 'دیتن', visionP: 'جهەک ل دهۆکێ بۆ چێکرن و داهێنانێ. پیشە، کەلتوور و جڤاک ل بن ئێک بانی، ل دۆر وان کەسان هاتیە دروستکرن یێن دێ وی تژی کەن.',
+              impactT: 'کارتێکرن', impactP: 'هاتیە ئاڤاکرن دا پشتی مە ژی بمینیت. هەر وۆرکشۆپەک، پرۆژەیەک و دانوستاندنەک ل ڤێرێ بۆ هندێ یە کو باژێری باشتر بهێلین ژ وێ چەندا مە دیتی.' }
       };
       var buttons = document.querySelectorAll('.lang button');
       function apply(lang, save) {
         if (!T[lang]) lang = 'en';
         var d = T[lang], root = document.documentElement;
-        root.lang = lang; root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        root.lang = lang; root.dir = (lang === 'ar' || lang === 'ku') ? 'rtl' : 'ltr';
         document.title = d.title;
         document.querySelectorAll('[data-i18n]').forEach(function (el) { var k = el.getAttribute('data-i18n'); if (d[k]) el.textContent = d[k]; });
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
@@ -428,6 +435,7 @@
       var saved = null;
       try { saved = localStorage.getItem('sumer-lang'); } catch (e) {}
       var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+      if (nav === 'kmr' || (navigator.language || '').toLowerCase().indexOf('ckb') === 0) nav = 'ku';
       apply(saved || (T[nav] ? nav : 'en'), false);
     }
 
