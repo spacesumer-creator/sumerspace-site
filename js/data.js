@@ -4,6 +4,7 @@
 // type: key in the i18n table (t_*). ai: true marks work made with AI.
 window.WORKS = [
   { id: 'sumer-film', client: 'Sumer Space', kind: 'video', shape: 'wide', type: 't_brandfilm', src: 'assets/v/sumer-film.mp4', poster: 'assets/v/sumer-film.jpg', ai: true },
+  { id: 'sumer-making', client: 'Sumer Space', kind: 'video', shape: 'tall', type: 't_making', src: 'assets/v/sumer-making.mp4', poster: 'assets/v/sumer-making.jpg', ai: true },
   { id: 'sumer-vfx', client: 'Sumer Space', kind: 'video', shape: 'wide', type: 't_vfx', src: 'assets/v/sumer-vfx.mp4', poster: 'assets/v/sumer-vfx.jpg' },
   { id: 'sumer-slide1', client: 'Sumer Space', kind: 'video', shape: 'wide', type: 't_slide', src: 'assets/v/sumer-slide1.mp4', poster: 'assets/v/sumer-slide1.jpg', ai: true },
   { id: 'sumer-slide2', client: 'Sumer Space', kind: 'video', shape: 'wide', type: 't_slide', src: 'assets/v/sumer-slide2.mp4', poster: 'assets/v/sumer-slide2.jpg', ai: true },
@@ -243,6 +244,7 @@ window.SVC = {
 
 (function (x) { for (var l in x) for (var k in x[l]) window.I18N[l][k] = x[l][k]; })({
   en: {
+    t_making: 'Making of',
     wa: 'Message us on WhatsApp', formT: 'Tell us about your project', fName: 'Your name', fNeed: 'What do you need?', fMsg: 'Your message', fSend: 'Send on WhatsApp', fMail: 'Send by email', fHello: 'Hello Sumer Space, I would like to start a project.',
     heroSub: 'Advertising & creative production · Duhok, Iraq', t_factory: 'Factory film', n_approach: 'Approach', n_events: 'Events',
     introK: 'Who we are', intro: 'We are an advertising and creative production agency. We plan, shoot, design and deliver campaigns for brands in Iraq and beyond.',
@@ -256,6 +258,7 @@ window.SVC = {
     cta: 'Start a project', workLead: 'Commercials, brand films, factory films, reels and events for brands across Kurdistan and Iraq.'
   },
   tr: {
+    t_making: 'Kamera arkası',
     wa: 'WhatsApp’tan yaz', formT: 'Projeni anlat', fName: 'Adın', fNeed: 'Neye ihtiyacın var?', fMsg: 'Mesajın', fSend: 'WhatsApp’tan gönder', fMail: 'E-postayla gönder', fHello: 'Merhaba Sumer Space, bir proje başlatmak istiyorum.',
     heroSub: 'Reklam ve kreatif prodüksiyon · Duhok, Irak', t_factory: 'Fabrika tanıtım filmi', n_approach: 'Yaklaşım', n_events: 'Etkinlikler',
     introK: 'Biz kimiz', intro: 'Bir reklam ve kreatif prodüksiyon ajansıyız. Irak’taki ve dünyadaki markalar için kampanyaları planlar, çeker, tasarlar ve teslim ederiz.',
@@ -269,6 +272,7 @@ window.SVC = {
     cta: 'Proje başlat', workLead: 'Kürdistan ve Irak’taki markalar için reklam filmleri, marka filmleri, fabrika tanıtımları, reels’ler ve etkinlikler.'
   },
   ar: {
+    t_making: 'كواليس العمل',
     wa: 'راسلنا على واتساب', formT: 'أخبرنا عن مشروعك', fName: 'الاسم', fNeed: 'ماذا تحتاج؟', fMsg: 'رسالتك', fSend: 'أرسل عبر واتساب', fMail: 'أرسل بالبريد الإلكتروني', fHello: 'مرحباً Sumer Space، أود أن أبدأ مشروعاً.',
     heroSub: 'إعلان وإنتاج إبداعي · دهوك، العراق', t_factory: 'فيلم تعريفي للمصنع', n_approach: 'أسلوبنا', n_events: 'الفعاليات',
     introK: 'من نحن', intro: 'نحن وكالة إعلان وإنتاج إبداعي. نخطّط ونصوّر ونصمّم وننفّذ الحملات لعلامات تجارية في العراق وخارجه.',
@@ -282,6 +286,7 @@ window.SVC = {
     cta: 'ابدأ مشروعك', workLead: 'إعلانات وأفلام علامات تجارية وأفلام مصانع وريلز وفعاليات لعلامات في كوردستان والعراق.'
   },
   ku: {
+    t_making: 'پشت کامێرایێ',
     wa: 'ل واتسئاپێ بنڤیسە', formT: 'بەحسێ پرۆژێ خۆ بۆ مە بکە', fName: 'ناڤێ تە', fNeed: 'تە پێدڤی ب چیە؟', fMsg: 'پەیاما تە', fSend: 'ب واتسئاپێ فرێکە', fMail: 'ب ئیمەیلێ فرێکە', fHello: 'سلاڤ Sumer Space، ئەز دخوازم پرۆژەیەکی دەست پێ بکەم.',
     heroSub: 'ڕیکلام و بەرهەمئینانا داهێنەرانە · دهۆک، عێراق', t_factory: 'فیلمێ ناساندنا کارگەهێ', n_approach: 'شێوازێ کاری', n_events: 'چالاکی',
     introK: 'ئەم کینە', intro: 'ئەم ئاژانسەکا ڕیکلام و بەرهەمئینانا داهێنەرانە نە. ئەم کەمپەینان بۆ براندێن عێراقێ و دەرڤەی وێ پلان دکەین، وێنە دگرین، دیزاین دکەین و دگەهینین.',
