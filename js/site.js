@@ -123,10 +123,13 @@
   });
   new IntersectionObserver(function (en) {
     heroVisible = en[0].isIntersecting;
-    $('#top').classList.toggle('is-solid', !heroVisible);
     var v = slides[cur] && slides[cur].video;
     if (v && !calm) { if (heroVisible) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause(); }
   }, { threshold: .15 }).observe($('#hero'));
+
+  // The header turns solid as soon as the page moves, so the caption under the clip never shows through it.
+  function solidTop() { $('#top').classList.toggle('is-solid', window.scrollY > 24); }
+  window.addEventListener('scroll', solidTop, { passive: true }); solidTop();
 
   /* ---------- Work grid ---------- */
   var grid = $('#grid'), filters = $('#filters');

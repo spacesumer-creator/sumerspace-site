@@ -328,7 +328,7 @@ html[lang="tr"] .card__info { padding-inline-end: 6.5em; }
 .card img, .card video { transition: opacity .4s; }
 .svc__title, .client__name { transition: none; }
 
-/* Order: work, the agency's own pieces and film, events, then brands and services. */
+/* Order: the agency's own pieces and film, events, brands, services, about, numbers, then work right before contact. */
 .band { padding-top: clamp(72px, 10vw, 150px); }
 .events { padding-bottom: 0; }
 .approach { padding-bottom: clamp(72px, 10vw, 150px); }
@@ -337,7 +337,6 @@ html[lang="tr"] .card__info { padding-inline-end: 6.5em; }
 .about__art { top: 73px; height: auto; aspect-ratio: 4 / 5; max-height: calc(100vh - 73px); max-height: calc(100svh - 73px); background: #2b3a55; }
 .about__art img { object-fit: cover; object-position: right top; }
 
-/* Who we are and the numbers close the page, right before the contact block. */
 .intro { padding-bottom: clamp(80px, 11vw, 170px); }
 
 
@@ -422,3 +421,33 @@ html[lang="tr"] .menu__list a { line-height: 1.42; font-size: clamp(34px, min(8.
 @keyframes openingLetter { from { opacity: 0; transform: translateY(.25em); } }
 @keyframes openingOut { from { opacity: 1; visibility: visible; } to { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { .opening { display: none; } }
+
+/* Work, compact: a two-column index of brands above the contact block. An opened brand takes the full width. */
+.work { padding: 0 0 clamp(56px, 6vw, 96px); }
+.work .head { margin-bottom: 18px; }
+.work .display, html[lang] .work .display { font-size: clamp(34px, 3.6vw, 56px); }
+.work .display sup { font-size: .36em; top: .4em; }
+#grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-flow: dense; gap: 0 clamp(16px, 2.4vw, 40px); border-bottom: 0; }
+.client { min-width: 0; border-top: 0; border-bottom: 1px solid var(--line); }
+.client[open] { grid-column: 1 / -1; }
+.client__name { min-height: 48px; padding: 8px 0; gap: 2px; font-size: clamp(18px, 1.7vw, 26px); line-height: 1.2; }
+.client__name sup { font-size: 11px; top: .2em; margin-inline-start: .4em; }
+.client .client__plus { width: 16px; }
+.client .client__plus::before, .client .client__plus::after { height: 2px; margin-top: -1px; }
+.client .row__label { margin: 14px 0 10px; }
+.row--wide { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.row--tall { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+@media (max-width: 1000px) {
+  .row--wide { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .row--tall { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  #grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .row--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .row--tall { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .row { gap: 10px 8px; }
+}
+/* Small cards: type on one line, the AI mark under it. */
+.card img, .card video { height: calc(100% - 54px); }
+html[lang] .card .card__info { height: 54px; padding: 8px 0 0; font-size: 12px; }
+.card .card__ai { bottom: 6px; inset-inline: 0 auto; font-size: 11px; letter-spacing: .04em; }
