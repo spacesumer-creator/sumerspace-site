@@ -30,6 +30,7 @@
       s[2].forEach(function (x) { ul.appendChild(el('li', '', x)); });
     });
     $$('#steps li').forEach(function (li, i) { var a = t('ap' + (i + 1)); $('h3', li).textContent = a[0]; $('p', li).textContent = a[1]; });
+    $$('#formNeed option').forEach(function (o) { o.textContent = (SVC[lang] || SVC.en)[o.getAttribute('data-k')][0]; });
     $$('#stats dt').forEach(function (dt) { dt.textContent = t(dt.getAttribute('data-k')); });
     $$('.card').forEach(function (c) {
       var w = c._work;
@@ -245,6 +246,16 @@
   $('#countWork').textContent = $('#countWork2').textContent = pad(WORKS.length);
   $('#countServices').textContent = pad(SERVICES.length);
   $('#countBrands').textContent = pad(BRANDS.length);
+
+  /* ---------- Project form: opens WhatsApp or email with the message already written ---------- */
+  SERVICES.forEach(function (k) { var o = el('option'); o.setAttribute('data-k', k); $('#formNeed').appendChild(o); });
+  $('#form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target.elements, who = f.who.value.trim(), need = f.need.options[f.need.selectedIndex].textContent;
+    var text = [t('fHello'), '', t('fName') + ': ' + who, t('fNeed') + ' ' + need, '', f.msg.value.trim()].join('\n');
+    if (e.submitter && e.submitter.value === 'mail') location.href = 'mailto:info@sumerspace.com?subject=' + encodeURIComponent(need + ' - ' + who) + '&body=' + encodeURIComponent(text);
+    else window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
 
   /* ---------- Reveal on scroll ---------- */
   $$('.head, .intro__text, .film__text, .events figure, .about article, .about__art, .band figure, .contact__title, .contact__mail, .contact__art').forEach(function (n) { n.classList.add('rv'); });

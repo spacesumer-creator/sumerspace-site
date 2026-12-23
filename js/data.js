@@ -65,9 +65,9 @@ window.WORKS = [
   { id: 'rs-slide3', client: 'RS Store', kind: 'video', shape: 'tall', type: 't_slide', src: 'assets/v/rs-slide3.mp4', poster: 'assets/v/rs-slide3.jpg' },
   { id: 'rs-slide4', client: 'RS Store', kind: 'video', shape: 'tall', type: 't_slide', src: 'assets/v/rs-slide4.mp4', poster: 'assets/v/rs-slide4.jpg' },
   { id: 'rs-video2', client: 'RS Store', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/rs-video2.mp4', poster: 'assets/v/rs-video2.jpg' },
-  { id: 'hasniani-sausage', client: 'Al-Hasniani', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/hasniani-sausage.mp4', poster: 'assets/v/hasniani-sausage.jpg' },
-  { id: 'gozde-chicken', client: 'Al-Hasniani', kind: 'video', shape: 'wide', type: 't_ad', src: 'assets/v/gozde-chicken.mp4', poster: 'assets/v/gozde-chicken.jpg' },
-  { id: 'kavin-school2', client: 'Kavin', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/kavin-school2.mp4', poster: 'assets/v/kavin-school2.jpg' },
+  { id: 'hasniani-sausage', client: 'Hesniany', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/hasniani-sausage.mp4', poster: 'assets/v/hasniani-sausage.jpg' },
+  { id: 'gozde-chicken', client: 'Hesniany', kind: 'video', shape: 'wide', type: 't_ad', src: 'assets/v/gozde-chicken.mp4', poster: 'assets/v/gozde-chicken.jpg' },
+  { id: 'kavin-school2', client: 'Kavin Farm', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/kavin-school2.mp4', poster: 'assets/v/kavin-school2.jpg' },
   { id: 'duhok-academy', client: 'Duhok Academy', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/duhok-academy.mp4', poster: 'assets/v/duhok-academy.jpg' }
 ];
 
@@ -82,12 +82,15 @@ window.HERO = [
   { title: 'Music Video',   type: 't_slide', kind: 'video', src: 'assets/v/sumer-slide9.mp4', poster: 'assets/v/sumer-slide9.jpg', start: 0, ai: true, bare: true }
 ];
 
+// WhatsApp number for the project form. index.html carries the same number in its links.
+window.WHATSAPP = '9647508770038';
+
 window.BRANDS = ['First Iraqi Bank', 'Toyota', 'Kalekim Iraq', 'Duhok Store', 'Bayer Shoes', 'Pref Coffee', 'Gloria Parfum', 'RS Store',
-  'Al-Hasniani', 'Parwar Hotel', 'Kavin', 'Alho Energy', 'Duhok Sports Club'];
+  'Hesniany', 'Parwar Hotel', 'Kavin Farm', 'Alho Energy', 'Duhok Sports Club'];
 
 window.LOGOS = {  // file in assets/l and its height in the strip, in em
   'Toyota': ['toyota.svg', .5], 'Kalekim Iraq': ['kalekim', .42], 'Duhok Store': ['duhokstore', .5], 'Bayer Shoes': ['bayer', .7], 'Pref Coffee': ['pref', .95],
-  'Gloria Parfum': ['gloria', .42], 'RS Store': ['rs', 1], 'Kavin': ['kavin', 1.05], 'Duhok Sports Club': ['duhoksc', 1.05]
+  'Gloria Parfum': ['gloria', .42], 'RS Store': ['rs', 1], 'Kavin Farm': ['kavin', 1.05], 'Duhok Sports Club': ['duhoksc', 1.05]
 };
 
 // Agency totals shown beside "Who we are". Given by Sumer Space; they cover all work, not only what this page shows.
@@ -240,6 +243,7 @@ window.SVC = {
 
 (function (x) { for (var l in x) for (var k in x[l]) window.I18N[l][k] = x[l][k]; })({
   en: {
+    wa: 'Message us on WhatsApp', formT: 'Tell us about your project', fName: 'Your name', fNeed: 'What do you need?', fMsg: 'Your message', fSend: 'Send on WhatsApp', fMail: 'Send by email', fHello: 'Hello Sumer Space, I would like to start a project.',
     heroSub: 'Advertising & creative production · Duhok, Iraq', t_factory: 'Factory film', n_approach: 'Approach', n_events: 'Events',
     introK: 'Who we are', intro: 'We are an advertising and creative production agency. We plan, shoot, design and deliver campaigns for brands in Iraq and beyond.',
     st_brands: 'Brands', st_films: 'Films and reels', st_caps: 'Capabilities', st_langs: 'Working languages',
@@ -252,6 +256,7 @@ window.SVC = {
     cta: 'Start a project', workLead: 'Commercials, brand films, factory films, reels and events for brands across Kurdistan and Iraq.'
   },
   tr: {
+    wa: 'WhatsApp’tan yaz', formT: 'Projeni anlat', fName: 'Adın', fNeed: 'Neye ihtiyacın var?', fMsg: 'Mesajın', fSend: 'WhatsApp’tan gönder', fMail: 'E-postayla gönder', fHello: 'Merhaba Sumer Space, bir proje başlatmak istiyorum.',
     heroSub: 'Reklam ve kreatif prodüksiyon · Duhok, Irak', t_factory: 'Fabrika tanıtım filmi', n_approach: 'Yaklaşım', n_events: 'Etkinlikler',
     introK: 'Biz kimiz', intro: 'Bir reklam ve kreatif prodüksiyon ajansıyız. Irak’taki ve dünyadaki markalar için kampanyaları planlar, çeker, tasarlar ve teslim ederiz.',
     st_brands: 'Marka', st_films: 'Film ve reels', st_caps: 'Hizmet alanı', st_langs: 'Çalışma dili',
@@ -264,6 +269,7 @@ window.SVC = {
     cta: 'Proje başlat', workLead: 'Kürdistan ve Irak’taki markalar için reklam filmleri, marka filmleri, fabrika tanıtımları, reels’ler ve etkinlikler.'
   },
   ar: {
+    wa: 'راسلنا على واتساب', formT: 'أخبرنا عن مشروعك', fName: 'الاسم', fNeed: 'ماذا تحتاج؟', fMsg: 'رسالتك', fSend: 'أرسل عبر واتساب', fMail: 'أرسل بالبريد الإلكتروني', fHello: 'مرحباً Sumer Space، أود أن أبدأ مشروعاً.',
     heroSub: 'إعلان وإنتاج إبداعي · دهوك، العراق', t_factory: 'فيلم تعريفي للمصنع', n_approach: 'أسلوبنا', n_events: 'الفعاليات',
     introK: 'من نحن', intro: 'نحن وكالة إعلان وإنتاج إبداعي. نخطّط ونصوّر ونصمّم وننفّذ الحملات لعلامات تجارية في العراق وخارجه.',
     st_brands: 'علامة تجارية', st_films: 'أفلام وريلز', st_caps: 'مجالات الخدمة', st_langs: 'لغات العمل',
@@ -276,6 +282,7 @@ window.SVC = {
     cta: 'ابدأ مشروعك', workLead: 'إعلانات وأفلام علامات تجارية وأفلام مصانع وريلز وفعاليات لعلامات في كوردستان والعراق.'
   },
   ku: {
+    wa: 'ل واتسئاپێ بنڤیسە', formT: 'بەحسێ پرۆژێ خۆ بۆ مە بکە', fName: 'ناڤێ تە', fNeed: 'تە پێدڤی ب چیە؟', fMsg: 'پەیاما تە', fSend: 'ب واتسئاپێ فرێکە', fMail: 'ب ئیمەیلێ فرێکە', fHello: 'سلاڤ Sumer Space، ئەز دخوازم پرۆژەیەکی دەست پێ بکەم.',
     heroSub: 'ڕیکلام و بەرهەمئینانا داهێنەرانە · دهۆک، عێراق', t_factory: 'فیلمێ ناساندنا کارگەهێ', n_approach: 'شێوازێ کاری', n_events: 'چالاکی',
     introK: 'ئەم کینە', intro: 'ئەم ئاژانسەکا ڕیکلام و بەرهەمئینانا داهێنەرانە نە. ئەم کەمپەینان بۆ براندێن عێراقێ و دەرڤەی وێ پلان دکەین، وێنە دگرین، دیزاین دکەین و دگەهینین.',
     st_brands: 'براند', st_films: 'فیلم و ڕیلز', st_caps: 'بوارێن خزمەتێ', st_langs: 'زمانێن کاری',
