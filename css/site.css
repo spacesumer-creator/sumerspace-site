@@ -198,7 +198,7 @@ html[dir="rtl"] .cta { letter-spacing: 0; font-size: 15px; }
 @media (max-width: 760px) { .cta--top { display: none; } }
 
 /* Brand film */
-.film { padding: 0 var(--pad); }
+.film { padding: clamp(56px, 8vw, 120px) var(--pad) 0; }
 .film video { width: 100%; aspect-ratio: 16 / 9; max-height: 84vh; object-fit: cover; background: var(--night); }
 .film__text { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 24px clamp(24px, 5vw, 80px); align-items: end; padding-top: clamp(20px, 3vw, 40px); }
 .film__quote { font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(40px, 7vw, 116px); line-height: .92; direction: ltr; margin-top: 12px; }
@@ -219,30 +219,22 @@ html[dir="rtl"] .cta { letter-spacing: 0; font-size: 15px; }
 .events figcaption { font-size: 14px; color: var(--dim); padding-top: 10px; }
 @media (max-width: 720px) { .events__row { grid-template-columns: 1fr; gap: 24px; } }
 
-/* Design band: the agency's own pieces, shown without labels */
-.band { display: grid; grid-template-columns: 4fr 6.67fr 4fr; gap: 10px; padding: 0 var(--pad) clamp(72px, 10vw, 150px); align-items: start; }
-.band img { width: 100%; height: auto; }
-@media (max-width: 720px) { .band { grid-template-columns: 1fr 1fr; } .band .band__wide { order: -1; grid-column: 1 / -1; } }
 
 /* About */
-.about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); background: var(--cream); color: var(--ink); }
-.about__art { position: sticky; top: 0; align-self: start; height: 100vh; height: min(100svh, 62.5vw); }
-.about__art img { width: 100%; height: 100%; object-fit: cover; }
+.about { background: var(--cream); color: var(--ink); }
 .about article { padding: clamp(40px, 6vw, 90px) var(--pad); border-bottom: 1px solid rgba(4, 8, 14, .14); }
 .about article:last-child { border: 0; }
 .about__n { font-size: 13px; color: #b8400a; font-weight: 600; }
 .about h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(52px, 8vw, 130px); line-height: 1; margin: 10px 0 18px; }
 html[dir="rtl"] .about h2 { font-weight: 800; line-height: 1.3; font-size: clamp(40px, 5.4vw, 84px); }
 .about p { max-width: 40ch; color: rgba(4, 8, 14, .78); font-size: clamp(17px, 1.4vw, 21px); }
-@media (max-width: 860px) { .about { grid-template-columns: 1fr; } .about__art { position: static; height: auto; aspect-ratio: 4 / 5; } }
 
 /* Contact */
 .contact { padding: clamp(72px, 10vw, 150px) var(--pad) 28px; background: var(--night); }
 .contact__title { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(52px, 8.4vw, 150px); line-height: .92; margin-bottom: 24px; }
 html[dir="rtl"] .contact__title { font-weight: 800; line-height: 1.25; font-size: clamp(40px, 7.5vw, 120px); }
-.contact__top { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 48px; }
-.contact__art img { width: 100%; height: auto; }
-@media (max-width: 860px) { .contact__top { grid-template-columns: 1fr; } .contact__art { max-width: 420px; } }
+.contact__top { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 48px clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 48px; }
+@media (max-width: 860px) { .contact__top { grid-template-columns: minmax(0, 1fr); } }
 .contact__title span { display: block; }
 .contact__title span:last-child { color: var(--ember); }
 .contact__mail { display: inline-block; margin: 36px 0 0; font-size: clamp(22px, 3.2vw, 46px); font-weight: 500; text-decoration-thickness: 2px; text-underline-offset: .18em; text-decoration-color: var(--ember); }
@@ -328,14 +320,10 @@ html[lang="tr"] .card__info { padding-inline-end: 6.5em; }
 .card img, .card video { transition: opacity .4s; }
 .svc__title, .client__name { transition: none; }
 
-/* Order: the agency's own pieces and film, events, brands, services, about, numbers, then work right before contact. */
-.band { padding-top: clamp(72px, 10vw, 150px); }
+/* Order: the brand film, events, brands, services, about, numbers, then work right before contact. */
 .events { padding-bottom: 0; }
 .approach { padding-bottom: clamp(72px, 10vw, 150px); }
 
-/* About picture: shown whole and parked under the header, so the Sumer logo in its corner is never cut or covered. */
-.about__art { top: 73px; height: auto; aspect-ratio: 4 / 5; max-height: calc(100vh - 73px); max-height: calc(100svh - 73px); background: #2b3a55; }
-.about__art img { object-fit: cover; object-position: right top; }
 
 .intro { padding-bottom: clamp(80px, 11vw, 170px); }
 
@@ -348,7 +336,7 @@ html[lang="tr"] .card__info { padding-inline-end: 6.5em; }
 .cta--wa { background: #25d366; gap: 10px; }
 .cta--line { background: transparent; color: var(--cream); box-shadow: inset 0 0 0 1px rgba(243, 233, 215, .4); }
 .cta--line:hover { color: var(--ink); background: var(--cream); }
-.form { color-scheme: dark; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 48px; max-width: 760px; }
+.form { color-scheme: dark; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
 .form__title { margin: 0; font-size: 22px; font-weight: 600; }
 .form__title, .form__wide { grid-column: 1 / -1; }
 .form label { display: grid; gap: 6px; font-size: 14px; color: var(--dim); }
@@ -451,3 +439,24 @@ html[lang="tr"] .menu__list a { line-height: 1.42; font-size: clamp(34px, min(8.
 .card img, .card video { height: calc(100% - 54px); }
 html[lang] .card .card__info { height: 54px; padding: 8px 0 0; font-size: 12px; }
 .card .card__ai { bottom: 6px; inset-inline: 0 auto; font-size: 11px; letter-spacing: .04em; }
+
+/* Rolling numbers in "Who we are" */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.roll { display: inline-block; height: 1em; overflow: hidden; vertical-align: top; }
+.roll__col { display: block; text-align: center; }
+.roll__col i { display: block; height: 1em; line-height: 1; font-style: normal; }
+.stats.is-rolling .roll__col { transform: translateY(var(--to)); transition: transform var(--time) cubic-bezier(.15, .7, .15, 1) .15s; }
+
+/* About: three short texts side by side, stacked on phones. */
+.about__text { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.about article { padding: clamp(32px, 5vw, 80px) var(--pad); border-bottom: 0; border-inline-end: 1px solid rgba(4, 8, 14, .14); }
+.about h2, html[lang] .about h2 { font-size: clamp(40px, 5vw, 84px); }
+@media (max-width: 860px) {
+  .about__text { grid-template-columns: minmax(0, 1fr); }
+  .about article { border-inline-end: 0; border-bottom: 1px solid rgba(4, 8, 14, .14); }
+}
+
+/* Post designs inside a brand: 4:5 pictures. */
+.card--post::before { padding-top: 125%; }
+.row--post { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 640px) { .row--post { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

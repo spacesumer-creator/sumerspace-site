@@ -182,7 +182,7 @@
     sum.appendChild(el('i', 'client__plus'));
     block.appendChild(sum);
     var body = el('div', 'client__body');
-    [['wide', 'f_wide'], ['tall', 'f_tall']].forEach(function (g) {
+    [['wide', 'f_wide'], ['tall', 'f_tall'], ['post', 'f_post']].forEach(function (g) {
       var items = mine.filter(function (w) { return w.shape === g[0]; });
       if (!items.length) return;
       var lab = el('p', 'row__label'); lab.setAttribute('data-i18n', g[1]); body.appendChild(lab);
@@ -248,10 +248,26 @@
     r.appendChild(b); $('#svc').appendChild(r);
   });
   for (var si = 1; si <= 4; si++) { var st = el('li', 'rv'); st.appendChild(el('span', 'steps__n', pad(si))); st.appendChild(el('h3')); st.appendChild(el('p')); $('#steps').appendChild(st); }
+  // Each digit is a column that rolls 0-9 and stops on the right one. It rolls again each time the numbers come back into view.
+  function rollNumber(value) {
+    var dd = el('dd'); dd.appendChild(el('span', 'sr', value));
+    value.split('').forEach(function (ch, i) {
+      var win = el('span', 'roll'), col = el('span', 'roll__col'), steps = 10 * (i + 1) + Number(ch);
+      win.setAttribute('aria-hidden', 'true');
+      for (var n = 0; n <= steps; n++) col.appendChild(el('i', '', String(n % 10)));
+      col.style.setProperty('--to', -steps + 'em'); col.style.setProperty('--time', 1.5 + i * .3 + 's');
+      win.appendChild(col); dd.appendChild(win);
+    });
+    return dd;
+  }
   [['st_brands', STATS.brands], ['st_films', STATS.films], ['st_caps', SERVICES.length], ['st_langs', 4]].forEach(function (s) {
-    var d = el('div', 'rv'); var dd = el('dd', '', pad(s[1])); var dt = el('dt'); dt.setAttribute('data-k', s[0]);
+    var d = el('div', 'rv'); var dd = rollNumber(pad(s[1])); var dt = el('dt'); dt.setAttribute('data-k', s[0]);
     d.appendChild(dd); d.appendChild(dt); $('#stats').appendChild(d);
   });
+  new IntersectionObserver(function (en) {
+    var r = en[en.length - 1].intersectionRatio;
+    if (r > .5) $('#stats').classList.add('is-rolling'); else if (r === 0) $('#stats').classList.remove('is-rolling');
+  }, { threshold: [0, .55] }).observe($('#stats'));
   $('#countWork').textContent = $('#countWork2').textContent = pad(WORKS.length);
   $('#countServices').textContent = pad(SERVICES.length);
   $('#countBrands').textContent = pad(BRANDS.length);
@@ -267,7 +283,7 @@
   });
 
   /* ---------- Reveal on scroll ---------- */
-  $$('.head, .intro__text, .film__text, .events figure, .about article, .about__art, .band figure, .contact__title, .contact__mail, .contact__art').forEach(function (n) { n.classList.add('rv'); });
+  $$('.head, .intro__text, .film__text, .events figure, .about article, .contact__title, .contact__mail').forEach(function (n) { n.classList.add('rv'); });
   var rv = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); rv.unobserve(e.target); } });
   }, { rootMargin: '0px 0px -8% 0px' });

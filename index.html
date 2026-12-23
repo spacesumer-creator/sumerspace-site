@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=11">
+<link rel="stylesheet" href="css/site.css?v=13">
 </head>
 <body>
 <!-- Opening: the round top of the logo turns, the trunk stays still, the name is written, then the page appears. -->
@@ -94,12 +94,6 @@
     </div>
   </section>
 
-  <div class="band" aria-hidden="true">
-    <figure><img src="assets/i/post-story.jpg" alt="" loading="lazy" width="1536" height="1920"></figure>
-    <figure class="band__wide"><img src="assets/i/film-sumer.jpg" alt="" loading="lazy" width="1660" height="1244"></figure>
-    <figure><img src="assets/i/post-wedo.jpg" alt="" loading="lazy" width="1080" height="1350"></figure>
-  </div>
-
   <section class="film" aria-labelledby="filmQuote">
     <video id="filmVideo" src="assets/v/sumer-film.mp4" poster="assets/v/sumer-film.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
     <div class="film__text">
@@ -144,7 +138,6 @@
   </section>
 
   <section class="about" id="about">
-    <div class="about__art"><img src="assets/i/post-rooted.jpg" alt="" loading="lazy" width="1536" height="1920"></div>
     <div class="about__text">
       <article><span class="about__n">01</span><h2 data-i18n="originsT">Origins</h2><p data-i18n="originsP"></p></article>
       <article><span class="about__n">02</span><h2 data-i18n="visionT">Vision</h2><p data-i18n="visionP"></p></article>
@@ -177,18 +170,17 @@
       <p class="contact__cta">
         <a class="cta cta--big" href="mailto:info@sumerspace.com?subject=New%20project" data-i18n="cta">Start a project</a>
       </p>
-      <form class="form" id="form">
-        <h3 class="form__title" data-i18n="formT">Tell us about your project</h3>
-        <label><span data-i18n="fName">Your name</span><input name="who" autocomplete="name" required maxlength="80"></label>
-        <label><span data-i18n="fNeed">What do you need?</span><select name="need" id="formNeed"></select></label>
-        <label class="form__wide"><span data-i18n="fMsg">Your message</span><textarea name="msg" rows="4" required maxlength="1200"></textarea></label>
-        <div class="form__send form__wide">
-          <button class="cta cta--wa" type="submit" value="wa" data-i18n="fSend">Send on WhatsApp</button>
-          <button class="cta cta--line" type="submit" value="mail" data-i18n="fMail">Send by email</button>
-        </div>
-      </form>
     </div>
-    <div class="contact__art"><img src="assets/i/post-leap.jpg" alt="" loading="lazy" width="1536" height="1920"></div>
+    <form class="form" id="form">
+      <h3 class="form__title" data-i18n="formT">Tell us about your project</h3>
+      <label><span data-i18n="fName">Your name</span><input name="who" autocomplete="name" required maxlength="80"></label>
+      <label><span data-i18n="fNeed">What do you need?</span><select name="need" id="formNeed"></select></label>
+      <label class="form__wide"><span data-i18n="fMsg">Your message</span><textarea name="msg" rows="4" required maxlength="1200"></textarea></label>
+      <div class="form__send form__wide">
+        <button class="cta cta--wa" type="submit" value="wa" data-i18n="fSend">Send on WhatsApp</button>
+        <button class="cta cta--line" type="submit" value="mail" data-i18n="fMail">Send by email</button>
+      </div>
+    </form>
   </div>
   <div class="contact__row">
     <div class="contact__links">
@@ -208,7 +200,7 @@
   <p class="box__cap" id="boxCap"></p>
 </dialog>
 
-<script src="js/data.js?v=11"></script>
-<script src="js/site.js?v=11"></script>
+<script src="js/data.js?v=13"></script>
+<script src="js/site.js?v=13"></script>
 </body>
 </html>
