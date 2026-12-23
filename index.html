@@ -17,9 +17,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=9">
+<link rel="stylesheet" href="css/site.css?v=10">
 </head>
 <body>
+<!-- Opening: the round top of the logo turns, the trunk stays still, the name is written, then the page appears. -->
+<div class="opening" id="opening" aria-hidden="true" lang="en" dir="ltr">
+  <div class="opening__in">
+    <svg class="opening__mark" viewBox="0 0 142.32 181.02">
+      <path d="M 62.54 71.15 L 79.78 71.15 L 79.78 108.4 C 79.78 113.29 80.34 118.18 81.5 122.93 C 82.59 127.39 83.84 131.59 85.23 135.46 C 91.92 154.15 100.86 163.62 111.8 163.62 L 113.38 163.62 L 113.38 181.02 L 28.93 181.02 L 28.93 163.62 L 80.32 163.62 C 78.58 161.26 76.92 158.67 75.37 155.87 L 75.19 155.54 C 70.6 147.15 66.87 136.9 64.12 125.06 C 63.05 120.5 62.57 115.95 62.57 111.39 Z"/>
+      <g class="opening__top">
+        <path d="M0 62.54H142.31V79.77H0Z M62.54 0H79.78V71.15H62.54Z"/>
+        <path d="M62.54 -8.62H79.78V133.69H62.54Z" transform="translate(0 8.62) rotate(45 71.16 62.54)"/>
+        <path d="M62.54 -8.62H79.78V133.69H62.54Z" transform="translate(0 8.62) rotate(-45 71.16 62.54)"/>
+        <path class="opening__arm" d="M62.54 71.15H79.78V142.31H62.54Z"/>
+      </g>
+    </svg>
+    <p class="opening__name"><i>S</i><i>u</i><i>m</i><i>e</i><i>r</i><i>&nbsp;</i><i>S</i><i>p</i><i>a</i><i>c</i><i>e</i></p>
+  </div>
+</div>
+
 <a class="skip" href="#work" data-i18n="skip">Skip to content</a>
 
 <header class="top" id="top">
@@ -190,7 +206,7 @@
   <p class="box__cap" id="boxCap"></p>
 </dialog>
 
-<script src="js/data.js?v=9"></script>
-<script src="js/site.js?v=9"></script>
+<script src="js/data.js?v=10"></script>
+<script src="js/site.js?v=10"></script>
 </body>
 </html>

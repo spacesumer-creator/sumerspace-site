@@ -60,7 +60,7 @@
   /* ---------- Hero ---------- */
   var slidesBox = $('#heroSlides'), barsBox = $('#heroBars'), heroTitle = $('#heroTitle'), heroType = $('#heroType'), heroCount = $('#heroCount');
   var slides = HERO.slice();
-  var cur = -1, started = 0, span = 6000, running = !calm, heroVisible = true;
+  var cur = -1, started = 0, span = 6000, running = !calm, heroVisible = true, opening = true;
 
   slides.forEach(function (s, i) {
     var d = el('div', 'slide' + (s.kind === 'image' ? ' slide--still' : ''));
@@ -110,7 +110,7 @@
     showMeta();
   }
   function tick(now) {
-    if (running && heroVisible && !document.hidden && !menuOpen) {
+    if (running && !opening && heroVisible && !document.hidden && !menuOpen) {
       var p = (now - started) / span;
       if (p >= 1) go(cur + 1);
       else slides[cur].bar.firstChild.style.setProperty('--p', (p * 100).toFixed(1) + '%');
@@ -277,5 +277,22 @@
   if (!first) { var nav = (navigator.language || 'en').slice(0, 2).toLowerCase(); first = nav === 'ckb' ? 'ku' : nav; }
   go(0);
   setLang(first, false);
+
+  /* ---------- Opening: CSS plays it, this holds the page still meanwhile and starts the first clip afterwards ---------- */
+  function endOpening() {
+    if (!opening) return;
+    opening = false;
+    $('#opening').remove();
+    document.body.style.overflow = '';
+    go(0);
+  }
+  if (calm || getComputedStyle($('#opening')).visibility === 'hidden') endOpening();
+  else {
+    document.body.style.overflow = 'hidden';
+    $('#opening').addEventListener('animationend', function (e) { if (e.target === this) endOpening(); });
+    $('#opening').addEventListener('click', endOpening);   // a tap skips it
+    setTimeout(endOpening, 5000);
+  }
+
   requestAnimationFrame(tick);
 })();

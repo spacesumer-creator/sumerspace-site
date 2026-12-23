@@ -394,3 +394,31 @@ html[lang="tr"] .menu__list a { line-height: 1.42; font-size: clamp(34px, min(8.
   html[lang] .card--tall .card__info { height: 54px; padding: 8px 0 0; }
   .card--tall .card__ai { bottom: 4px; inset-inline: 0 auto; }
 }
+
+
+/* Opening. Runs without scripts too, and clears itself at the end. */
+.opening { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; background: var(--ink); touch-action: none; cursor: pointer; animation: openingOut .5s 2.8s ease-in both; }
+.opening__in { display: grid; justify-items: center; gap: clamp(20px, 3vh, 32px); animation: openingFade .25s 2.6s ease-in forwards; }
+.opening__mark { height: clamp(120px, 20vh, 190px); width: auto; fill: var(--ember); overflow: visible; }
+.opening__top { transform-origin: 71.16px 71.15px; animation: openingTurn 1.5s .15s cubic-bezier(.6, 0, .2, 1) both; }
+/* The arm that lies over the trunk is full length while turning and tucks in behind the trunk at rest. */
+.opening__arm { transform-origin: 71.16px 71.15px; animation: openingArm 1.65s both; }
+.opening__name { font-family: 'Anton', Impact, sans-serif; text-transform: uppercase; font-size: clamp(34px, 6vh, 56px); line-height: 1.2; letter-spacing: .04em; white-space: nowrap; }
+.opening__name i { font-style: normal; display: inline-block; animation: openingLetter .18s both; }
+.opening__name i:nth-child(1) { animation-delay: 1.55s; }
+.opening__name i:nth-child(2) { animation-delay: 1.61s; }
+.opening__name i:nth-child(3) { animation-delay: 1.68s; }
+.opening__name i:nth-child(4) { animation-delay: 1.75s; }
+.opening__name i:nth-child(5) { animation-delay: 1.81s; }
+.opening__name i:nth-child(6) { animation-delay: 1.88s; }
+.opening__name i:nth-child(7) { animation-delay: 1.94s; }
+.opening__name i:nth-child(8) { animation-delay: 2.00s; }
+.opening__name i:nth-child(9) { animation-delay: 2.07s; }
+.opening__name i:nth-child(10) { animation-delay: 2.13s; }
+.opening__name i:nth-child(11) { animation-delay: 2.20s; }
+@keyframes openingTurn { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+@keyframes openingArm { 0%, 10%, 100% { transform: scaleY(.5); } 28%, 78% { transform: scaleY(1); } }
+@keyframes openingFade { to { opacity: 0; } }
+@keyframes openingLetter { from { opacity: 0; transform: translateY(.25em); } }
+@keyframes openingOut { from { opacity: 1; visibility: visible; } to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .opening { display: none; } }
