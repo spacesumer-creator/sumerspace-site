@@ -1,772 +1,160 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SUMER SPACE — Coming Soon</title>
-<meta name="description" content="Something ancient. Something new. Coming soon.">
-<meta name="theme-color" content="#c25731">
-<meta property="og:title" content="SUMER SPACE — Coming Soon">
-<meta property="og:description" content="Something ancient. Something new. Coming soon.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://sumerspace.com/">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%27-19.35%200%20181.02%20181.02%27%3E%3Cpath%20fill%3D%27%23c25731%27%20d%3D%27M%200%2062.54%20L%2050.35%2062.54%20L%2014.75%2026.93%20L%2026.93%2014.75%20L%2062.54%2050.36%20L%2062.54%200%20L%2079.78%200%20L%2079.78%2050.35%20L%20115.38%2014.75%20L%20127.56%2026.93%20L%2091.96%2062.54%20L%20142.31%2062.54%20L%20142.31%2079.77%20L%2091.96%2079.77%20L%20127.57%20115.38%20L%20115.38%20127.57%20L%2079.78%2091.96%20L%2079.78%20108.4%20C%2079.78%20113.29%2080.34%20118.18%2081.5%20122.93%20C%2082.59%20127.39%2083.84%20131.59%2085.23%20135.46%20C%2091.92%20154.15%20100.86%20163.62%20111.8%20163.62%20L%20113.38%20163.62%20L%20113.38%20181.02%20L%2028.93%20181.02%20L%2028.93%20163.62%20L%2080.32%20163.62%20C%2078.58%20161.26%2076.92%20158.67%2075.37%20155.87%20L%2075.27%20155.76%20L%2075.19%20155.54%20C%2070.6%20147.15%2066.87%20136.9%2064.12%20125.06%20L%2064.1%20125.01%20C%2064.09%20124.98%2064.09%20124.96%2064.09%20124.93%20C%2063.05%20120.5%2062.57%20115.95%2062.57%20111.39%20L%2062.54%2091.96%20L%2026.93%20127.57%20L%2014.75%20115.38%20L%2050.36%2079.77%20L%200%2079.77%20Z%20M%200%2062.54%27/%3E%3C/svg%3E">
+<title>SUMER SPACE | Creative agency, Duhok</title>
+<meta name="claude:search" content="Preview of the Sumer Space creative agency website. A dark, cinematic page that opens with full-screen featured work, giant condensed titles and story-style progress bars, then a work grid, brands, services and contact. Available in English, Turkish, Arabic and Kurdish.">
+<meta name="description" content="Sumer Space is a creative agency in Duhok, Iraq: brand identity, video production, social media, AI production and event management.">
+<meta name="theme-color" content="#04080e">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-  /* Sumer identity palette: Fired Clay, Creamy, Portobello, Dune, Lagoon */
-  :root {
-    --clay: #c25731;
-    --creamy: #f7e8d8;
-    --portobello: #563018;
-    --dune: #d58632;
-    --lagoon: #203449;
-    --bg: #b34f2b;
-    --ink: #f7e8d8;
-    --ink-soft: rgba(247, 232, 216, 0.84);
-    --ink-faint: rgba(247, 232, 216, 0.5);
-    --line: rgba(247, 232, 216, 0.26);
-    --ember: #f7e8d8;
-    --ember-soft: #ffd9a6;
-    --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
-    --sans: "Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    --edge: clamp(10px, 1.2vw, 16px);
-    --horizon: 70vh;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { background: var(--bg); scroll-behavior: smooth; }
-  body {
-    min-height: 100vh;
-    color: var(--ink);
-    font-family: var(--sans);
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-  }
-  a { color: inherit; text-decoration: none; }
-
-  /* Backdrop */
-  .backdrop { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
-  .backdrop__wash {
-    position: absolute; inset: 0;
-    background:
-      radial-gradient(75% 60% at 50% var(--horizon), rgba(226, 122, 70, 0.9), transparent 72%),
-      linear-gradient(180deg, #a84925 0%, #c25731 46%, #b04c28 72%, #7c3a1e 100%);
-  }
-  .aura { position: absolute; border-radius: 50%; filter: blur(110px); }
-  .aura--one {
-    width: 46vw; height: 46vw; left: -8vw; top: -12vh; opacity: 0.5;
-    background: rgba(213, 134, 50, 0.5);
-    animation: drift-a 28s ease-in-out infinite alternate;
-  }
-  .aura--two {
-    width: 44vw; height: 44vw; right: -12vw; top: -6vh; opacity: 0.55;
-    background: rgba(86, 48, 24, 0.6);
-    animation: drift-b 34s ease-in-out infinite alternate;
-  }
-  @keyframes drift-a { to { transform: translate(8vw, 6vh) scale(1.12); } }
-  @keyframes drift-b { to { transform: translate(-7vw, 5vh) scale(1.08); } }
-  /* Lit horizon: a low sun behind the field */
-  .backdrop__glow {
-    position: absolute; left: 50%; top: var(--horizon); width: min(1200px, 120vw); height: 44vh;
-    transform: translate(-50%, -50%);
-    background:
-      radial-gradient(50% 50% at 50% 50%, rgba(255, 226, 184, 0.5), rgba(213, 134, 50, 0.26) 36%, transparent 70%);
-    animation: breathe 9s ease-in-out infinite alternate;
-  }
-  @keyframes breathe { from { opacity: 0.75; } to { opacity: 1; } }
-  .backdrop__sun {
-    position: absolute; left: 50%; top: var(--horizon); width: min(36vh, 62vw); aspect-ratio: 2 / 1;
-    transform: translate(-50%, -100%); border-radius: 999px 999px 0 0;
-    background: radial-gradient(100% 200% at 50% 100%, rgba(255, 244, 226, 0.5), rgba(255, 217, 166, 0.2) 45%, rgba(255, 217, 166, 0) 70%);
-    -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0.25), #000); mask-image: linear-gradient(180deg, rgba(0,0,0,0.25), #000);
-  }
-  .backdrop__horizon {
-    position: absolute; left: 0; right: 0; top: var(--horizon); height: 1px;
-    background: linear-gradient(90deg, transparent 4%, rgba(247, 232, 216, 0.2) 26%, rgba(255, 246, 232, 0.9) 50%, rgba(247, 232, 216, 0.2) 74%, transparent 96%);
-    box-shadow: 0 0 24px 1px rgba(255, 226, 184, 0.45);
-  }
-  .backdrop__scene { position: absolute; inset: 0; transition: opacity 0.2s linear; }
-  /* deep Portobello that rises as you scroll, so the reading sections sit on a dark ground */
-  .backdrop__shade { position: absolute; inset: 0; opacity: 0; transition: opacity 0.2s linear; background: linear-gradient(180deg, #4a2915, #3a200f); }
-  .backdrop__field { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .backdrop__floor {
-    position: absolute; left: 0; right: 0; bottom: 0; height: 12vh;
-    background: linear-gradient(180deg, transparent, rgba(86, 48, 24, 0.55));
-  }
-  .backdrop__vignette {
-    position: absolute; inset: 0;
-    background: radial-gradient(120% 95% at 50% 46%, transparent 48%, rgba(86, 48, 24, 0.62) 100%);
-  }
-  .backdrop__grain {
-    position: absolute; inset: 0; opacity: 0.1; mix-blend-mode: overlay;
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-  }
-
-  /* Frame */
-  .frame { position: fixed; inset: var(--edge); z-index: 3; pointer-events: none; border: 1px solid var(--line); }
-  .frame__progress {
-    position: absolute; top: -1px; left: -1px; height: 1px; width: 0;
-    background: linear-gradient(90deg, var(--creamy), var(--ember-soft));
-  }
-  .frame__tick { position: absolute; width: 9px; height: 9px; border: 1px solid var(--creamy); }
-  .frame__tick--tl { top: -1px; left: -1px; border-right: 0; border-bottom: 0; }
-  .frame__tick--tr { top: -1px; right: -1px; border-left: 0; border-bottom: 0; }
-  .frame__tick--br { bottom: -1px; right: -1px; border-left: 0; border-top: 0; }
-  .frame__tick--bl { bottom: -1px; left: -1px; border-right: 0; border-top: 0; }
-  .frame__note {
-    position: absolute; top: 50%;
-    font-size: 10px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase;
-    color: var(--ink-faint); white-space: nowrap;
-  }
-  .frame__note--left { left: -4px; transform: translate(-50%, -50%) rotate(-90deg); }
-  .frame__note--right { right: -4px; transform: translate(50%, -50%) rotate(90deg); }
-
-  /* Layout */
-  .page { position: relative; z-index: 2; }
-  .rail {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: calc(var(--edge) + 22px) calc(var(--edge) + 28px);
-  }
-  .rail--top { position: absolute; top: 0; left: 0; right: 0; z-index: 5; }
-  .pill {
-    display: inline-flex; align-items: center; gap: 10px;
-    padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px;
-    font-size: 11.2px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--ink); background: rgba(86, 48, 24, 0.24); backdrop-filter: blur(8px);
-  }
-  .pill__dot { width: 6px; height: 6px; border-radius: 50%; background: var(--creamy); animation: pulse 2.4s ease-in-out infinite; }
-  @keyframes pulse { 50% { opacity: 0.35; transform: scale(0.8); } }
-  .tools { display: flex; align-items: center; gap: 14px; }
-  .lang { display: flex; align-items: center; padding: 3px; border-radius: 999px; border: 1px solid var(--line); background: rgba(86, 48, 24, 0.2); backdrop-filter: blur(8px); }
-  .lang button {
-    appearance: none; border: 0; background: none; cursor: pointer; color: var(--ink); opacity: 0.72;
-    font: 500 10.5px/1 var(--sans); letter-spacing: 0.14em; padding: 8px 11px; border-radius: 999px;
-    transition: background 0.3s, color 0.3s, opacity 0.3s;
-  }
-  .lang button[lang="ar"], .lang button[lang="ku"] { font-family: "Noto Kufi Arabic", var(--sans); letter-spacing: 0; font-size: 11.5px; padding: 6px 11px 8px; }
-  .lang button:hover, .lang button:focus-visible { opacity: 1; outline: none; }
-  .lang button[aria-pressed="true"] { background: var(--creamy); color: var(--clay); opacity: 1; }
-  .social { display: flex; align-items: center; gap: 8px; }
-  .social__btn {
-    position: relative; width: 38px; height: 38px; border-radius: 50%;
-    display: grid; place-items: center; color: var(--ink);
-    border: 1px solid var(--line); background: rgba(86, 48, 24, 0.2); backdrop-filter: blur(8px);
-    transition: background 0.3s, border-color 0.3s, color 0.3s, transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
-  }
-  .social__btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-  .social__btn:hover, .social__btn:focus-visible { background: var(--creamy); border-color: var(--creamy); color: var(--clay); transform: translateY(-2px); outline: none; }
-  .social__btn::after {
-    content: attr(data-tip); position: absolute; top: calc(100% + 9px); right: 50%; transform: translate(50%, -4px);
-    padding: 5px 9px; border-radius: 6px; white-space: nowrap;
-    font-size: 10px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;
-    color: var(--creamy); background: rgba(58, 32, 15, 0.86);
-    opacity: 0; pointer-events: none; transition: opacity 0.25s, transform 0.25s;
-  }
-  .social__btn:last-child::after { right: 0; transform: translate(0, -4px); }
-  .social__btn:hover::after, .social__btn:focus-visible::after { opacity: 1; transform: translate(50%, 0); }
-  .social__btn:last-child:hover::after, .social__btn:last-child:focus-visible::after { transform: translate(0, 0); }
-
-  /* Hero */
-  .hero {
-    min-height: 100vh; min-height: 100svh;
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    text-align: center; padding: 120px 24px 96px; position: relative;
-  }
-  .mark-wrap { position: relative; margin-bottom: clamp(20px, 3.4vh, 40px); }
-  .mark { width: clamp(70px, 7.4vw, 116px); height: auto; display: block; fill: var(--creamy); }
-  .hero__fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-  .hero.fx .mark-wrap, .hero.fx .wordmark { opacity: 0 !important; transform: none !important; transition: none !important; }
-  .backdrop__dust { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .wordmark { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 0 0.22em; line-height: 1; }
-  .wordmark__primary {
-    font-family: var(--sans); font-weight: 500;
-    font-size: clamp(44px, 6.6vw, 104px); letter-spacing: 0.15em; margin-right: -0.15em;
-    background: linear-gradient(180deg, #fffaf2 20%, #f1dcc6 100%);
-    -webkit-background-clip: text; background-clip: text; color: transparent;
-  }
-  .wordmark__accent {
-    font-family: var(--serif); font-style: italic; font-weight: 400;
-    font-size: clamp(49px, 7.4vw, 116px); letter-spacing: 0.04em; padding-right: 0.08em;
-    background: linear-gradient(100deg, #ffd9a6 0%, #fff3e2 55%, #ffd9a6 100%);
-    -webkit-background-clip: text; background-clip: text; color: transparent;
-  }
-  .tagline {
-    margin-top: clamp(18px, 3vh, 34px);
-    font-family: var(--serif); font-size: clamp(19px, 1.6vw, 24.8px); line-height: 1.5; color: var(--ink-soft);
-  }
-  .tagline em { display: block; font-style: italic; color: var(--ember-soft); }
-  .scroll {
-    position: absolute; bottom: calc(var(--edge) + 26px); left: 50%; transform: translateX(-50%);
-    display: flex; flex-direction: column; align-items: center; gap: 12px;
-    font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ink-faint);
-  }
-  .scroll::after {
-    content: ""; width: 1px; height: 38px;
-    background: linear-gradient(180deg, var(--ink-faint), transparent);
-    animation: scroll-line 2.2s ease-in-out infinite; transform-origin: top;
-  }
-  @keyframes scroll-line { 0% { transform: scaleY(0); } 55% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
-
-  /* Pillars */
-  .pillars {
-    max-width: 1010px; margin: 0 auto;
-    padding: clamp(40px, 9vh, 110px) 28px clamp(70px, 12vh, 130px);
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 4vw, 52px);
-  }
-  .pillar { border-top: 1px solid var(--line); padding-top: 26px; }
-  .pillar__head { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 30px; }
-  .pillar__index { font-size: 11px; font-weight: 500; letter-spacing: 0.2em; color: var(--dune); padding-top: 14px; }
-  .pillar__glyph { width: 48px; height: 48px; fill: none; stroke: var(--dune); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
-  .pillar h2 { font-family: var(--serif); font-weight: 400; font-size: 34.4px; letter-spacing: 0.01em; margin-bottom: 10px; }
-  .pillar p { font-size: 15.2px; line-height: 1.62; color: var(--ink-soft); max-width: 30ch; }
-
-  .rail--bottom { padding-top: 0; font-size: 12px; color: var(--ink-soft); gap: 20px; flex-wrap: wrap; }
-  .foot__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 26px; font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; }
-  .foot__links a { color: var(--ink); padding: 4px 0; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), color 0.3s; }
-  .foot__links a:hover, .foot__links a:focus-visible { background-size: 100% 1px; color: var(--ember-soft); outline: none; }
-
-  /* Reveal */
-  .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
-  .reveal.is-in { opacity: 1; transform: none; }
-  .hero .reveal:nth-child(2) { transition-delay: 0.12s; }
-  .hero .reveal:nth-child(3) { transition-delay: 0.26s; }
-  .pillar:nth-child(2) { transition-delay: 0.12s; }
-  .pillar:nth-child(3) { transition-delay: 0.24s; }
-
-  @media (max-width: 820px) {
-    .pillars { grid-template-columns: 1fr; max-width: 460px; }
-    .pillar p { max-width: none; }
-    .frame__note { display: none; }
-    .rail { padding: calc(var(--edge) + 14px) calc(var(--edge) + 14px); }
-    .pill { font-size: 9px; padding: 7px 10px; letter-spacing: 0.12em; gap: 7px; }
-    .rail--top { flex-wrap: wrap; gap: 10px; }
-    .tools { width: 100%; justify-content: space-between; gap: 8px; }
-    .lang button { padding: 7px 7px; font-size: 10px; letter-spacing: 0.1em; }
-    .lang button[lang="ar"], .lang button[lang="ku"] { padding: 5px 7px 7px; font-size: 11px; }
-    .hero { padding-top: 150px; }
-    .social { gap: 6px; }
-    .social__btn { width: 32px; height: 32px; }
-    .social__btn::after { display: none; }
-    .rail--bottom { flex-direction: column; text-align: center; gap: 14px; padding-bottom: calc(var(--edge) + 22px); }
-  }
-  /* Arabic and Kurdish: right-to-left, joined script needs no tracking and no italics */
-  html[dir="rtl"] body, html[dir="rtl"] .tagline, html[dir="rtl"] .pillar h2 { font-family: "Noto Kufi Arabic", var(--sans); }
-  html[dir="rtl"] .pill, html[dir="rtl"] .frame__note, html[dir="rtl"] .scroll, html[dir="rtl"] .foot__links,
-  html[dir="rtl"] .pillar h2 { letter-spacing: 0; }
-  html[dir="rtl"] .tagline em { font-style: normal; }
-  html[dir="rtl"] .tagline { font-size: clamp(17px, 1.4vw, 21px); line-height: 1.9; }
-  html[dir="rtl"] .pillar h2 { font-size: 27px; font-weight: 500; margin-bottom: 12px; }
-  html[dir="rtl"] .pillar p { line-height: 1.95; font-size: 14.5px; }
-  html[dir="rtl"] .pill { font-size: 12px; }
-  html[dir="rtl"] .foot__links, html[dir="rtl"] .social, html[dir="rtl"] .lang { direction: ltr; }
-  html[dir="rtl"] .foot__links { font-family: var(--sans); letter-spacing: 0.18em; }
-  html[dir="rtl"] .lang button:not([lang="ar"]):not([lang="ku"]) { font-family: var(--sans); }
-
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; }
-    .reveal { opacity: 1; transform: none; }
-    html { scroll-behavior: auto; }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+<a class="skip" href="#work" data-i18n="skip">Skip to content</a>
 
-<div class="backdrop" aria-hidden="true">
-  <div class="backdrop__wash"></div>
-  <div class="aura aura--one"></div>
-  <div class="aura aura--two"></div>
-  <div class="backdrop__scene">
-    <div class="backdrop__glow"></div>
-    <div class="backdrop__sun"></div>
-    <div class="backdrop__horizon"></div>
-  </div>
-  <div class="backdrop__shade" id="shade"></div>
-  <div class="backdrop__grain"></div>
-  <div class="backdrop__floor"></div>
-  <div class="backdrop__vignette"></div>
-</div>
-
-<div class="frame" aria-hidden="true">
-  <span class="frame__progress" id="progress"></span>
-  <span class="frame__tick frame__tick--tl"></span>
-  <span class="frame__tick frame__tick--tr"></span>
-  <span class="frame__tick frame__tick--br"></span>
-  <span class="frame__tick frame__tick--bl"></span>
-  <span class="frame__note frame__note--left" data-i18n="noteLeft">Duhok · Iraq</span>
-  <span class="frame__note frame__note--right" data-i18n="noteRight">Est. MMXXVI</span>
-</div>
-
-<div class="page">
-  <header class="rail rail--top">
-    <span class="pill"><span class="pill__dot"></span><span data-i18n="pill">Opening December 2026</span></span>
-    <div class="tools">
+<header class="top" id="top">
+  <a class="brand" href="#hero" aria-label="Sumer Space">
+    <svg class="brand__mark" viewBox="0 0 142.32 181.02" aria-hidden="true"><path d="M 0 62.54 L 50.35 62.54 L 14.75 26.93 L 26.93 14.75 L 62.54 50.36 L 62.54 0 L 79.78 0 L 79.78 50.35 L 115.38 14.75 L 127.56 26.93 L 91.96 62.54 L 142.31 62.54 L 142.31 79.77 L 91.96 79.77 L 127.57 115.38 L 115.38 127.57 L 79.78 91.96 L 79.78 108.4 C 79.78 113.29 80.34 118.18 81.5 122.93 C 82.59 127.39 83.84 131.59 85.23 135.46 C 91.92 154.15 100.86 163.62 111.8 163.62 L 113.38 163.62 L 113.38 181.02 L 28.93 181.02 L 28.93 163.62 L 80.32 163.62 C 78.58 161.26 76.92 158.67 75.37 155.87 L 75.27 155.76 L 75.19 155.54 C 70.6 147.15 66.87 136.9 64.12 125.06 L 64.1 125.01 C 64.09 124.98 64.09 124.96 64.09 124.93 C 63.05 120.5 62.57 115.95 62.57 111.39 L 62.54 91.96 L 26.93 127.57 L 14.75 115.38 L 50.36 79.77 L 0 79.77 Z M 0 62.54"/></svg>
+    <span class="brand__name">Sumer Space</span>
+  </a>
+  <div class="top__right">
     <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-lang="en" aria-pressed="true">EN</button>
-      <button type="button" data-lang="tr" aria-pressed="false">TR</button>
-      <button type="button" data-lang="ar" aria-pressed="false" lang="ar">عربي</button>
-      <button type="button" data-lang="ku" aria-pressed="false" lang="ku">کوردی</button>
+      <button type="button" data-lang="en" lang="en">EN</button>
+      <button type="button" data-lang="tr" lang="tr">TR</button>
+      <button type="button" data-lang="ar" lang="ar">عربي</button>
+      <button type="button" data-lang="ku" lang="ku">کوردی</button>
     </div>
-    <nav class="social" aria-label="Sumer Space on social media">
-      <a class="social__btn" href="https://www.instagram.com/sumerspace/" target="_blank" rel="noopener" aria-label="Instagram" data-tip="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.9"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg></a>
-      <a class="social__btn" href="https://www.tiktok.com/@sumerspace" target="_blank" rel="noopener" aria-label="TikTok" data-tip="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4v10.2a3.6 3.6 0 1 1-3.6-3.6"/><path d="M13 4c.4 2.7 2.1 4.4 4.8 4.7"/></svg></a>
-      <a class="social__btn" href="https://www.youtube.com/@sumerspace" target="_blank" rel="noopener" aria-label="YouTube" data-tip="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10.4 9.6v4.8l4.2-2.4z" fill="currentColor" stroke="none"/></svg></a>
-      <a class="social__btn" href="https://www.google.com/maps/search/?api=1&query=Sumer+Space+Duhok" target="_blank" rel="noopener" aria-label="Google Maps" data-tip="Google Maps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></a>
-    </nav>
-    </div>
-  </header>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-btn__label" data-i18n="menu">Menu</span>
+      <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
 
-  <main>
-    <section class="hero">
-      <div class="mark-wrap reveal" id="mark">
-        <svg class="mark" viewBox="0 0 142.32 181.02" role="img" aria-label="Sumer Space"><path id="markPath" d="M 0 62.54 L 50.35 62.54 L 14.75 26.93 L 26.93 14.75 L 62.54 50.36 L 62.54 0 L 79.78 0 L 79.78 50.35 L 115.38 14.75 L 127.56 26.93 L 91.96 62.54 L 142.31 62.54 L 142.31 79.77 L 91.96 79.77 L 127.57 115.38 L 115.38 127.57 L 79.78 91.96 L 79.78 108.4 C 79.78 113.29 80.34 118.18 81.5 122.93 C 82.59 127.39 83.84 131.59 85.23 135.46 C 91.92 154.15 100.86 163.62 111.8 163.62 L 113.38 163.62 L 113.38 181.02 L 28.93 181.02 L 28.93 163.62 L 80.32 163.62 C 78.58 161.26 76.92 158.67 75.37 155.87 L 75.27 155.76 L 75.19 155.54 C 70.6 147.15 66.87 136.9 64.12 125.06 L 64.1 125.01 C 64.09 124.98 64.09 124.96 64.09 124.93 C 63.05 120.5 62.57 115.95 62.57 111.39 L 62.54 91.96 L 26.93 127.57 L 14.75 115.38 L 50.36 79.77 L 0 79.77 Z M 0 62.54"/></svg>
+<nav class="menu" id="menu" aria-label="Main" hidden>
+  <ol class="menu__list">
+    <li><a href="#work"><span data-i18n="n_work">Work</span><sup id="countWork"></sup></a></li>
+    <li><a href="#services"><span data-i18n="n_services">Services</span><sup id="countServices"></sup></a></li>
+    <li><a href="#brands"><span data-i18n="n_brands">Brands</span><sup id="countBrands"></sup></a></li>
+    <li><a href="#about"><span data-i18n="n_about">About</span></a></li>
+    <li><a href="#contact"><span data-i18n="n_contact">Contact</span></a></li>
+  </ol>
+  <div class="menu__foot">
+    <a href="https://www.instagram.com/sumerspace/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@sumerspace" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.youtube.com/@sumerspace" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Sumer+Space+Duhok" target="_blank" rel="noopener">Google Maps</a>
+  </div>
+</nav>
+
+<main>
+  <section class="hero" id="hero" aria-roledescription="carousel" aria-label="Featured work">
+    <div class="hero__slides" id="heroSlides"></div>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="hero__center">
+      <p class="hero__type" id="heroType"></p>
+      <h1 class="hero__title" id="heroTitle" aria-live="polite">Sumer Space</h1>
+    </div>
+    <div class="hero__foot">
+      <p class="slogan" id="slogan" lang="en"></p>
+      <div class="bars" id="heroBars" role="tablist" aria-label="Slides"></div>
+      <p class="hero__sub"><span data-i18n="heroSub">Creative agency · Duhok, Iraq</span><span class="hero__count" id="heroCount"></span></p>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="head">
+      <h2 class="display"><span data-i18n="n_work">Work</span><sup id="countWork2"></sup></h2>
+      <p class="lead" data-i18n="workLead"></p>
+    </div>
+    <div id="grid"></div>
+  </section>
+
+  <section class="brands" id="brands" aria-labelledby="brandsLead">
+    <p class="kicker" id="brandsLead" data-i18n="brandsLead"></p>
+    <div class="marquee" id="marquee" lang="en"></div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="head">
+      <h2 class="display" data-i18n="n_services">Services</h2>
+      <p class="lead" data-i18n="servicesLead"></p>
+    </div>
+    <ol class="svc" id="svc"></ol>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <figure><img src="assets/i/post-story.jpg" alt="" loading="lazy" width="1536" height="1920"></figure>
+    <figure class="band__wide"><img src="assets/i/film-sumer.jpg" alt="" loading="lazy" width="1660" height="1244"></figure>
+    <figure><img src="assets/i/post-wedo.jpg" alt="" loading="lazy" width="1080" height="1350"></figure>
+  </div>
+
+  <section class="film" aria-labelledby="filmQuote">
+    <video id="filmVideo" src="assets/v/sumer-film.mp4" poster="assets/v/sumer-film.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div class="film__text">
+      <div>
+        <p class="kicker" data-i18n="filmKicker"></p>
+        <h2 class="film__quote" id="filmQuote" lang="en"></h2>
       </div>
-      <h1 class="wordmark reveal" dir="ltr">
-        <span class="wordmark__primary">SUMER</span>
-        <span class="wordmark__accent">SPACE</span>
-      </h1>
-      <p class="tagline reveal"><span data-i18n="tagline">Something ancient. Something new.</span><em data-i18n="soon">Coming soon.</em></p>
-      <span class="scroll" aria-hidden="true" data-i18n="scroll">Scroll</span>
-    </section>
+      <div class="film__side">
+        <button class="film__play" id="filmPlay" type="button"><i aria-hidden="true"></i><span data-i18n="watch">Watch with sound</span></button>
+        <p class="film__credit" data-i18n="filmCredit"></p>
+      </div>
+    </div>
+  </section>
 
-    <section class="pillars" aria-label="About Sumer Space">
-      <article class="pillar reveal">
-        <div class="pillar__head">
-          <span class="pillar__index">01</span>
-          <svg class="pillar__glyph" viewBox="0 0 48 48" aria-hidden="true">
-            <path d="M4 41h40"/><path d="M9 41v-8h30v8"/><path d="M14 33v-8h20v8"/><path d="M19 25v-8h10v8"/><path d="M24 17V8"/><path d="M20.5 11.5h7"/>
-          </svg>
-        </div>
-        <h2 data-i18n="originsT">Origins</h2>
-        <p data-i18n="originsP">Rooted in the land that built the first cities. We carry forward what Mesopotamia began — the gathering place, the shared table, the traded idea.</p>
-      </article>
-      <article class="pillar reveal">
-        <div class="pillar__head">
-          <span class="pillar__index">02</span>
-          <svg class="pillar__glyph" viewBox="0 0 48 48" aria-hidden="true">
-            <path d="M4 38h40"/><path d="M13 38a11 11 0 0 1 22 0"/><path d="M24 20V10"/><path d="M12.5 25.5l-6-6"/><path d="M35.5 25.5l6-6"/><path d="M17.5 21.5l-3-6.5"/><path d="M30.5 21.5l3-6.5"/><path d="M10 43h28"/>
-          </svg>
-        </div>
-        <h2 data-i18n="visionT">Vision</h2>
-        <p data-i18n="visionP">A space in Duhok made for making. Craft, culture and community under one roof, shaped around the people who will fill it.</p>
-      </article>
-      <article class="pillar reveal">
-        <div class="pillar__head">
-          <span class="pillar__index">03</span>
-          <svg class="pillar__glyph" viewBox="0 0 48 48" aria-hidden="true">
-            <circle cx="24" cy="24" r="19" opacity="0.45"/><circle cx="24" cy="24" r="13" opacity="0.7"/><circle cx="24" cy="24" r="7"/><circle cx="24" cy="24" r="2.2" fill="#d58632" stroke="none"/>
-          </svg>
-        </div>
-        <h2 data-i18n="impactT">Impact</h2>
-        <p data-i18n="impactP">Built to outlast us. Every workshop, project and conversation here is meant to leave the city better than we found it.</p>
-      </article>
-    </section>
-  </main>
+  <section class="events" id="events">
+    <div class="head">
+      <h2 class="display" data-i18n="eventsT">Events</h2>
+      <p class="lead" data-i18n="eventsLead"></p>
+    </div>
+    <div class="events__row">
+      <figure class="events__big"><img src="assets/i/event-kalekim-1.jpg" alt="" loading="lazy" width="1920" height="1080"><figcaption data-i18n="ev1"></figcaption></figure>
+      <figure class="events__small"><img src="assets/i/event-alho-1.jpg" alt="" loading="lazy" width="1920" height="1080"><figcaption data-i18n="ev2"></figcaption></figure>
+    </div>
+  </section>
 
-  <footer class="rail rail--bottom">
-    <span class="foot__place" data-i18n="place">Duhok, Iraq</span>
-    <nav class="foot__links" lang="en" aria-label="Find Sumer Space">
+  <section class="about" id="about">
+    <div class="about__art"><img src="assets/i/post-rooted.jpg" alt="" loading="lazy" width="1536" height="1920"></div>
+    <div class="about__text">
+      <article><span class="about__n">01</span><h2 data-i18n="originsT">Origins</h2><p data-i18n="originsP"></p></article>
+      <article><span class="about__n">02</span><h2 data-i18n="visionT">Vision</h2><p data-i18n="visionP"></p></article>
+      <article><span class="about__n">03</span><h2 data-i18n="impactT">Impact</h2><p data-i18n="impactP"></p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="contact__top">
+    <div>
+      <h2 class="contact__title" id="contactT"></h2>
+      <p class="lead" data-i18n="contactLead"></p>
+      <a class="contact__mail" href="mailto:info@sumerspace.com" dir="ltr">info@sumerspace.com</a>
+    </div>
+    <div class="contact__art"><img src="assets/i/post-leap.jpg" alt="" loading="lazy" width="1536" height="1920"></div>
+  </div>
+  <div class="contact__row">
+    <div class="contact__links">
       <a href="https://www.instagram.com/sumerspace/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.tiktok.com/@sumerspace" target="_blank" rel="noopener">TikTok</a>
       <a href="https://www.youtube.com/@sumerspace" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.google.com/maps/search/?api=1&query=Sumer+Space+Duhok" target="_blank" rel="noopener">Google Maps</a>
-    </nav>
-    <span class="foot__copy">© 2026 Sumer Space</span>
-  </footer>
-</div>
+      <a href="https://www.google.com/maps/search/?api=1&query=Sumer+Space+Duhok" target="_blank" rel="noopener" data-i18n="map">Find us on the map</a>
+    </div>
+    <p class="contact__fine"><span data-i18n="place">Duhok, Iraq</span> · © 2026 Sumer Space. <span data-i18n="rights">All rights reserved.</span></p>
+  </div>
+</footer>
 
-<script>
-  (function () {
-    var items = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
-        });
-      }, { threshold: 0.15 });
-      items.forEach(function (el) { io.observe(el); });
-    } else {
-      items.forEach(function (el) { el.classList.add('is-in'); });
-    }
-    initField();
-    initDust();
-    initParticles();
-    initLang();
+<dialog class="box" id="box" aria-label="Work">
+  <button class="box__close" id="boxClose" type="button" data-i18n-aria="close" aria-label="Close">×</button>
+  <div class="box__stage" id="boxStage"></div>
+  <p class="box__cap" id="boxCap"></p>
+</dialog>
 
-    /* Languages: English, Turkish, Arabic and Kurdish (Badini); the last two run right-to-left. The choice is remembered. */
-    function initLang() {
-      var T = {
-        en: { title: 'SUMER SPACE — Coming Soon', pill: 'Opening December 2026', tagline: 'Something ancient. Something new.', soon: 'Coming soon.', scroll: 'Scroll',
-              noteLeft: 'Duhok · Iraq', noteRight: 'Est. MMXXVI', place: 'Duhok, Iraq',
-              originsT: 'Origins', originsP: 'Rooted in the land that built the first cities. We carry forward what Mesopotamia began — the gathering place, the shared table, the traded idea.',
-              visionT: 'Vision', visionP: 'A space in Duhok made for making. Craft, culture and community under one roof, shaped around the people who will fill it.',
-              impactT: 'Impact', impactP: 'Built to outlast us. Every workshop, project and conversation here is meant to leave the city better than we found it.' },
-        tr: { title: 'SUMER SPACE — Çok Yakında', pill: 'Aralık 2026’da açılıyor', tagline: 'Kadim bir şey. Yeni bir şey.', soon: 'Çok yakında.', scroll: 'Kaydır',
-              noteLeft: 'Duhok · Irak', noteRight: 'Kuruluş MMXXVI', place: 'Duhok, Irak',
-              originsT: 'Kökler', originsP: 'İlk şehirleri kuran topraklarda kök salıyoruz. Mezopotamya’nın başlattığını sürdürüyoruz: buluşma yeri, paylaşılan sofra, alınıp verilen fikir.',
-              visionT: 'Vizyon', visionP: 'Duhok’ta üretmek için kurulmuş bir mekân. Zanaat, kültür ve topluluk tek çatı altında; onu dolduracak insanlara göre biçimlendi.',
-              impactT: 'Etki', impactP: 'Bizden sonra da kalsın diye kuruldu. Buradaki her atölye, proje ve sohbet, şehri bulduğumuzdan daha iyi bırakmak için.' },
-        ar: { title: 'SUMER SPACE — قريباً', pill: 'الافتتاح في كانون الأول 2026', tagline: 'شيءٌ عريق. شيءٌ جديد.', soon: 'قريباً.', scroll: 'مرّر',
-              noteLeft: 'دهوك · العراق', noteRight: 'تأسست 2026', place: 'دهوك، العراق',
-              originsT: 'الجذور', originsP: 'متجذّرون في الأرض التي شيّدت أولى المدن. نواصل ما بدأته بلاد الرافدين: مكان اللقاء، والمائدة المشتركة، والفكرة المتبادلة.',
-              visionT: 'الرؤية', visionP: 'مساحة في دهوك وُجدت للصناعة والإبداع. الحِرفة والثقافة والمجتمع تحت سقف واحد، صُمّمت حول الناس الذين سيملؤونها.',
-              impactT: 'الأثر', impactP: 'بُنيت لتبقى بعدنا. كل ورشة ومشروع وحوار هنا غايته أن نترك المدينة أفضل مما وجدناها.' },
-        ku: { title: 'SUMER SPACE — ب زوی دێ ڤەبیت', pill: 'ڤەکرن ل کانوونا ئێکێ 2026', tagline: 'تشتەکێ کەڤنار. تشتەکێ نوی.', soon: 'ب زوی دێ ڤەبیت.', scroll: 'بۆ خوارێ',
-              noteLeft: 'دهۆک · عێراق', noteRight: 'دامەزراندن 2026', place: 'دهۆک، عێراق',
-              originsT: 'بنیات', originsP: 'ئەم ژ وێ ئاخێ نە یا ئێکەمین باژێر لێ هاتینە ئاڤاکرن. ئەم وێ چەندێ بەردەوام دکەین یا مێزۆپۆتامیایێ دەستپێکری: جهێ کۆمبوونێ، سفرەیا هەڤپشک، و هزرا دهێتە ئالوگۆڕکرن.',
-              visionT: 'دیتن', visionP: 'جهەک ل دهۆکێ بۆ چێکرن و داهێنانێ. پیشە، کەلتوور و جڤاک ل بن ئێک بانی، ل دۆر وان کەسان هاتیە دروستکرن یێن دێ وی تژی کەن.',
-              impactT: 'کارتێکرن', impactP: 'هاتیە ئاڤاکرن دا پشتی مە ژی بمینیت. هەر وۆرکشۆپەک، پرۆژەیەک و دانوستاندنەک ل ڤێرێ بۆ هندێ یە کو باژێری باشتر بهێلین ژ وێ چەندا مە دیتی.' }
-      };
-      var buttons = document.querySelectorAll('.lang button');
-      function apply(lang, save) {
-        if (!T[lang]) lang = 'en';
-        var d = T[lang], root = document.documentElement;
-        root.lang = lang; root.dir = (lang === 'ar' || lang === 'ku') ? 'rtl' : 'ltr';
-        document.title = d.title;
-        document.querySelectorAll('[data-i18n]').forEach(function (el) { var k = el.getAttribute('data-i18n'); if (d[k]) el.textContent = d[k]; });
-        buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
-        if (save) { try { localStorage.setItem('sumer-lang', lang); } catch (e) {} }
-        // text height changes move the hero; let the particles re-measure once it settles
-        var again = function () { window.dispatchEvent(new Event('sumer:relayout')); };
-        again();
-        if (document.fonts && document.fonts.ready) document.fonts.ready.then(again);
-      }
-      buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-lang'), true); }); });
-      var saved = null;
-      try { saved = localStorage.getItem('sumer-lang'); } catch (e) {}
-      var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
-      if (nav === 'kmr' || (navigator.language || '').toLowerCase().indexOf('ckb') === 0) nav = 'ku';
-      apply(saved || (T[nav] ? nav : 'en'), false);
-    }
-
-    /* Background: a field of points rolling toward a lit horizon, in perspective. */
-    function initField() {
-      var host = document.querySelector('.backdrop__scene');
-      if (!host || !document.createElement('canvas').getContext) return;
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var c = document.createElement('canvas');
-      c.className = 'backdrop__field';
-      host.appendChild(c);
-      var ctx = c.getContext('2d'), W = 0, H = 0, dpr = 1, raf = 0, on = true;
-      var rows = [], zNear = 1.4, zFar = 15, f = 0, hy = 0, dx = 0, xmax = 0;
-      var sway = 0, swayT = 0;
-
-      function size() {
-        dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-        W = window.innerWidth; H = window.innerHeight;
-        c.width = Math.round(W * dpr); c.height = Math.round(H * dpr);
-        // the horizon sits just under the tagline, wherever the layout puts it
-        var tag = document.querySelector('.tagline'), hero = document.querySelector('.hero');
-        hy = H * 0.7;
-        if (tag && hero) hy = Math.max(H * 0.56, Math.min(H * 0.84, hero.offsetTop + tag.offsetTop + tag.offsetHeight + Math.max(26, H * 0.045)));
-        document.documentElement.style.setProperty('--horizon', Math.round(hy) + 'px');
-        f = (H - hy + 24) * zNear;           // nearest row lands just past the bottom edge
-        var n = W < 700 ? 30 : 42;
-        dx = (W < 700 ? 34 : 44) * zNear / f; // world spacing so near points sit ~40px apart
-        xmax = (W / 2 + 60) * zFar / f;
-        rows = [];
-        for (var i = 0; i < n; i++) {
-          var k = i / (n - 1), z = zNear * Math.pow(zFar / zNear, k);
-          // near rows Creamy, far rows warming toward Dune at the horizon
-          var r = Math.round(255 - 30 * k), g = Math.round(240 - 66 * k), b = Math.round(222 - 118 * k);
-          rows.push({ z: z, k: k, s: f / z, col: 'rgb(' + r + ',' + g + ',' + b + ')',
-                      a: (0.34 + 0.62 * Math.pow(1 - k, 1.3)) * Math.min(1, (1 - k) * 7),
-                      size: 1 + 2.4 * Math.pow(zNear / z, 0.8) });
-        }
-        if (reduce) draw(0);
-      }
-
-      function draw(t) {
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        ctx.clearRect(0, 0, W, H);
-        sway += (swayT - sway) * 0.04;
-        var cx = W / 2 + sway * 26;
-        for (var i = rows.length - 1; i >= 0; i--) {
-          var row = rows[i], z = row.z, s = row.s;
-          var half = Math.min(xmax, (W / 2 + 40) / s);
-          var start = -Math.ceil(half / dx) * dx;
-          ctx.fillStyle = row.col;
-          for (var x = start; x <= half; x += dx) {
-            var wx = x + sway * 0.15 * z;
-            var h = Math.sin(wx * 1.25 + t * 0.32 + z * 0.85) * 0.5
-                  + Math.sin(z * 1.6 - t * 0.46 + wx * 0.55) * 0.34
-                  + Math.sin((wx + z) * 2.9 + t * 0.7) * 0.16;   // -1..1
-            var sx = cx + x * s, sy = hy + (1 - h * 0.2) * s;
-            if (sy > H + 4) continue;
-            var crest = (h + 1) * 0.5;
-            ctx.globalAlpha = row.a * (0.38 + 0.62 * crest * crest);
-            var sz = row.size * (0.8 + 0.5 * crest);
-            ctx.fillRect(sx - sz / 2, sy - sz / 2, sz, sz);
-          }
-        }
-        ctx.globalAlpha = 1;
-      }
-      function frame(now) { raf = 0; if (!on) return; draw(now / 1000); raf = requestAnimationFrame(frame); }
-      function start() { if (!reduce && !raf && on) raf = requestAnimationFrame(frame); }
-
-      size(); start();
-      var rt;
-      window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(size, 200); });
-      window.addEventListener('sumer:relayout', size);
-      window.addEventListener('pointermove', function (e) { swayT = (e.clientX / W - 0.5) * 2; }, { passive: true });
-      window.addEventListener('scroll', function () {
-        // let the field recede behind the reading sections
-        var max = document.documentElement.scrollHeight - window.innerHeight;
-        var p = max > 0 ? Math.min(1, window.scrollY / max) : 0;
-        host.style.opacity = (1 - 0.8 * p).toFixed(3);
-        var shade = document.getElementById('shade');
-        if (shade) shade.style.opacity = Math.min(0.94, p * 1.25).toFixed(3);
-      }, { passive: true });
-      document.addEventListener('visibilitychange', function () { on = !document.hidden; if (on) start(); });
-    }
-
-    /* Background: a few slow motes of dust for depth. */
-    function initDust() {
-      var host = document.querySelector('.backdrop');
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (!host || reduce || !document.createElement('canvas').getContext) return;
-      var c = document.createElement('canvas');
-      c.className = 'backdrop__dust';
-      host.insertBefore(c, host.querySelector('.backdrop__grain'));
-      var ctx = c.getContext('2d'), W = 0, H = 0, dpr = 1, dots = [], raf = 0, on = true, last = 0;
-      var mouse = { x: -9999, y: -9999 };
-
-      function size() {
-        dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-        W = window.innerWidth; H = window.innerHeight;
-        c.width = Math.round(W * dpr); c.height = Math.round(H * dpr);
-        var n = Math.max(14, Math.min(46, Math.round(W * H / 34000)));
-        dots = [];
-        for (var i = 0; i < n; i++) dots.push(make(true));
-      }
-      function make(anywhere) {
-        var ember = Math.random() < 0.68;
-        return {
-          x: Math.random() * W, y: anywhere ? Math.random() * H : H + 10,
-          r: 0.4 + Math.random() * Math.random() * 1.4,
-          vx: (Math.random() - 0.5) * 0.14, vy: -(0.04 + Math.random() * 0.22),
-          ox: 0, oy: 0, ph: Math.random() * 6.28, tw: 0.4 + Math.random() * 1.1,
-          a: 0.14 + Math.random() * 0.34, col: ember ? '255,217,166' : '247,232,216'
-        };
-      }
-      function frame(now) {
-        raf = 0;
-        if (!on) return;
-        var dt = Math.min(2.5, (now - (last || now)) / 16.7); last = now;
-        var t = now / 1000;
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        ctx.clearRect(0, 0, W, H);
-        for (var i = 0; i < dots.length; i++) {
-          var d = dots[i];
-          d.x += (d.vx + Math.sin(t * 0.3 + d.ph) * 0.06) * dt;
-          d.y += d.vy * dt;
-          // dust leans away from the pointer
-          var dx = d.x + d.ox - mouse.x, dy = d.y + d.oy - mouse.y, q = dx * dx + dy * dy, tx = 0, ty = 0;
-          if (q < 25600) { var m = Math.sqrt(q) || 1, f = (1 - m / 160) * 26; tx = dx / m * f; ty = dy / m * f; }
-          d.ox += (tx - d.ox) * 0.06; d.oy += (ty - d.oy) * 0.06;
-          if (d.y < -12 || d.x < -12 || d.x > W + 12) { dots[i] = make(false); dots[i].x = Math.random() * W; continue; }
-          var al = d.a * (0.55 + 0.45 * Math.sin(t * d.tw + d.ph));
-          ctx.fillStyle = 'rgba(' + d.col + ',' + al.toFixed(3) + ')';
-          ctx.beginPath();
-          ctx.arc(d.x + d.ox, d.y + d.oy, d.r, 0, 6.2832);
-          ctx.fill();
-        }
-        raf = requestAnimationFrame(frame);
-      }
-      function start() { last = 0; if (!raf && on) raf = requestAnimationFrame(frame); }
-      size(); start();
-      var rt;
-      window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(size, 200); });
-      window.addEventListener('pointermove', function (e) { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
-      document.addEventListener('pointerleave', function () { mouse.x = mouse.y = -9999; });
-      document.addEventListener('visibilitychange', function () { on = !document.hidden; if (on) start(); });
-    }
-
-    /* Hero: the logo and the SUMER SPACE wordmark are drawn as particles that
-       warp away from the pointer and spring back. The real elements stay in the
-       page (hidden) for screen readers and search engines. */
-    function initParticles() {
-      var hero = document.querySelector('.hero');
-      var img = hero && hero.querySelector('.mark');
-      var markD = img && img.querySelector('path').getAttribute('d');
-      var words = hero ? hero.querySelectorAll('.wordmark span') : [];
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (!img || reduce || !document.createElement('canvas').getContext || !window.Path2D) return;
-
-      var canvas = document.createElement('canvas');
-      canvas.className = 'hero__fx';
-      canvas.setAttribute('aria-hidden', 'true');
-      var ctx = canvas.getContext('2d');
-      var parts = [], W = 0, H = 0, dpr = 1, raf = 0, visible = true, t0 = 0, first = true;
-      var pointer = { x: -9999, y: -9999, active: false };
-
-      function drawWord(octx, span, hr, ox, oy) {
-        var cs = getComputedStyle(span), node = span.firstChild;
-        if (!node || node.nodeType !== 3) return;
-        // a zero-size inline box sits on the text baseline
-        var probe = document.createElement('i');
-        probe.style.cssText = 'display:inline-block;width:0;height:0;';
-        span.appendChild(probe);
-        var base = probe.getBoundingClientRect().bottom - hr.top;
-        span.removeChild(probe);
-        var sr = span.getBoundingClientRect(), g;
-        if (span.className.indexOf('accent') > -1) {
-          g = octx.createLinearGradient(sr.left - hr.left - ox, 0, sr.right - hr.left - ox, 0);
-          g.addColorStop(0, '#ffd9a6'); g.addColorStop(0.55, '#fff3e2'); g.addColorStop(1, '#ffd9a6');
-        } else {
-          g = octx.createLinearGradient(0, sr.top - hr.top - oy, 0, sr.bottom - hr.top - oy);
-          g.addColorStop(0.2, '#fffaf2'); g.addColorStop(1, '#f1dcc6');
-        }
-        octx.fillStyle = g;
-        octx.font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
-        octx.textBaseline = 'alphabetic';
-        var range = document.createRange(), text = node.textContent;
-        for (var i = 0; i < text.length; i++) {
-          range.setStart(node, i); range.setEnd(node, i + 1);
-          var r = range.getBoundingClientRect();
-          if (r.width) octx.fillText(text[i], r.left - hr.left - ox, base - oy);
-        }
-      }
-
-      function build() {
-        hero.classList.add('fx');
-        var hr = hero.getBoundingClientRect();
-        W = hr.width; H = hr.height;
-        if (!W || !H || !img.getBoundingClientRect().width) return false;
-        dpr = Math.min(window.devicePixelRatio || 1, 2);
-        canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
-
-        // sample only the band that holds the logo and the wordmark
-        var ir = img.getBoundingClientRect(), wr = hero.querySelector('.wordmark').getBoundingClientRect();
-        var m = 40;
-        var ox = Math.max(0, Math.floor(Math.min(ir.left, wr.left) - hr.left - m));
-        var oy = Math.max(0, Math.floor(ir.top - hr.top - m));
-        var ow = Math.min(W - ox, Math.ceil(Math.max(ir.right, wr.right) - hr.left + m) - ox);
-        var oh = Math.min(H - oy, Math.ceil(wr.bottom - hr.top + m) - oy);
-        var off = document.createElement('canvas');
-        off.width = ow; off.height = oh;
-        var octx = off.getContext('2d');
-        octx.save();
-        octx.translate(ir.left - hr.left - ox, ir.top - hr.top - oy);
-        octx.scale(ir.width / 142.32, ir.height / 181.02);
-        octx.fillStyle = '#f7e8d8';
-        octx.fill(new Path2D(markD));
-        octx.restore();
-        for (var w = 0; w < words.length; w++) drawWord(octx, words[w], hr, ox, oy);
-        var data;
-        try { data = octx.getImageData(0, 0, ow, oh).data; } catch (e) { return false; }
-
-        // fine grid; edge pixels keep their partial opacity so shapes stay smooth
-        var gap = W <= 820 ? 1 : 1.5, next;
-        for (var tries = 0; tries < 4; tries++) {
-          next = [];
-          for (var y = gap / 2; y < oh; y += gap) {
-            for (var x = gap / 2; x < ow; x += gap) {
-              var i = ((y | 0) * ow + (x | 0)) * 4;
-              var al = data[i + 3];
-              if (al > 24) {
-                var ang = Math.random() * 6.2832, r = first ? 50 + Math.random() * 190 : 0;
-                next.push({
-                  hx: x + ox, hy: y + oy,
-                  x: x + ox + Math.cos(ang) * r, y: y + oy + Math.sin(ang) * r,
-                  vx: 0, vy: 0, s: gap * 1.04, k: 0.04 + Math.random() * 0.04,
-                  r: data[i], g: data[i + 1], b: data[i + 2], a: (al / 255).toFixed(2),
-                  c: 'rgba(' + data[i] + ',' + data[i + 1] + ',' + data[i + 2] + ',' + (al / 255).toFixed(2) + ')'
-                });
-              }
-            }
-          }
-          if (next.length <= 16000) break;
-          gap += 0.25;
-        }
-        if (!next.length) { hero.classList.remove('fx'); return false; }
-        parts = next; first = false;
-        canvas.setAttribute('data-particles', parts.length);
-        return true;
-      }
-
-      function frame(now) {
-        raf = 0;
-        if (!visible) return;
-        if (!t0) t0 = now;
-        var t = (now - t0) / 1000;
-        var rect = canvas.getBoundingClientRect();
-        var px = pointer.x - rect.left, py = pointer.y - rect.top;
-        var R = 92, R2 = R * R, act = pointer.active;
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        ctx.clearRect(0, 0, W, H);
-        for (var i = 0; i < parts.length; i++) {
-          var p = parts[i];
-          // slow travelling wave keeps the shapes alive when idle
-          var tx = p.hx + Math.sin(t * 0.9 + p.hy * 0.05) * 1.0;
-          var ty = p.hy + Math.cos(t * 0.7 + p.hx * 0.02) * 0.9;
-          p.vx += (tx - p.x) * p.k;
-          p.vy += (ty - p.y) * p.k;
-          if (act) {
-            var dx = p.x - px, dy = p.y - py, d2 = dx * dx + dy * dy;
-            if (d2 < R2) {
-              var d = Math.sqrt(d2) || 0.001, f = 1 - d / R;
-              f = f * f * 5.4;
-              // push away, with a sideways twist so the shape warps rather than just scatters
-              p.vx += (dx / d) * f - (dy / d) * f * 0.55;
-              p.vy += (dy / d) * f + (dx / d) * f * 0.55;
-            }
-          }
-          p.vx *= 0.86; p.vy *= 0.86;
-          p.x += p.vx; p.y += p.vy;
-          var sp = (Math.abs(p.vx) + Math.abs(p.vy)) / 5;
-          if (sp < 0.06) ctx.fillStyle = p.c;
-          else {
-            if (sp > 1) sp = 1;
-            ctx.fillStyle = 'rgba(' + Math.round(p.r + (255 - p.r) * sp * 0.7) + ',' + Math.round(p.g + (214 - p.g) * sp * 0.7) + ',' + Math.round(p.b + (150 - p.b) * sp * 0.7) + ',' + p.a + ')';
-          }
-          ctx.fillRect(p.x - p.s / 2, p.y - p.s / 2, p.s, p.s);
-        }
-        raf = requestAnimationFrame(frame);
-      }
-      function start() { if (!raf && visible) raf = requestAnimationFrame(frame); }
-
-      function setup() {
-        if (!build()) return;
-        if (!canvas.parentNode) hero.appendChild(canvas);
-        start();
-      }
-      // the wordmark must be measured in its real fonts
-      var fontsReady = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
-      var timeout = new Promise(function (res) { setTimeout(res, 2500); });
-      Promise.race([fontsReady, timeout]).then(setup);
-
-      window.addEventListener('pointermove', function (e) { pointer.x = e.clientX; pointer.y = e.clientY; pointer.active = true; }, { passive: true });
-      window.addEventListener('pointerdown', function (e) { pointer.x = e.clientX; pointer.y = e.clientY; pointer.active = true; }, { passive: true });
-      window.addEventListener('pointerup', function (e) { if (e.pointerType !== 'mouse') pointer.active = false; }, { passive: true });
-      window.addEventListener('pointercancel', function () { pointer.active = false; }, { passive: true });
-      document.addEventListener('pointerleave', function () { pointer.active = false; });
-      window.addEventListener('blur', function () { pointer.active = false; });
-
-      window.addEventListener('sumer:relayout', function () { if (parts.length && build()) start(); });
-      var rt, lastW = window.innerWidth;
-      window.addEventListener('resize', function () {
-        // phones fire resize when the address bar hides; only rebuild on width changes
-        if (window.innerWidth === lastW && parts.length) return;
-        lastW = window.innerWidth;
-        clearTimeout(rt); rt = setTimeout(function () { if (build()) start(); }, 180);
-      });
-      if ('IntersectionObserver' in window) {
-        new IntersectionObserver(function (en) { visible = en[0].isIntersecting && !document.hidden; if (visible) start(); }).observe(hero);
-      }
-      document.addEventListener('visibilitychange', function () { visible = !document.hidden; if (visible) start(); });
-    }
-
-    var bar = document.getElementById('progress');
-    function onScroll() {
-      var max = document.documentElement.scrollHeight - window.innerHeight;
-      var p = max > 0 ? Math.min(1, window.scrollY / max) : 0;
-      bar.style.width = 'calc(' + (p * 100) + '% + ' + (p * 2) + 'px)';
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
-    onScroll();
-  })();
-</script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
 </body>
 </html>
