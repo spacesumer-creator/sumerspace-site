@@ -68,7 +68,7 @@ html[dir="rtl"] .menu__list a { font-weight: 800; line-height: 1.35; font-size: 
 @keyframes rise { from { opacity: 0; transform: translateY(24px); } }
 
 /* Hero */
-.hero { position: relative; height: 100vh; height: 100svh; min-height: 520px; overflow: hidden; background: var(--ink); }
+.hero { position: relative; height: 100vh; height: min(100svh, 62.5vw); min-height: 520px; overflow: hidden; background: var(--ink); }
 .hero__slides, .slide, .slide__bg, .hero__shade { position: absolute; inset: 0; }
 .slide { opacity: 0; transition: opacity .45s; }
 .slide.is-on { opacity: 1; }
@@ -175,7 +175,7 @@ html[dir="rtl"] .row__label { letter-spacing: 0; font-size: 15px; }
 
 /* About */
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); background: var(--cream); color: var(--ink); }
-.about__art { position: sticky; top: 0; align-self: start; height: 100vh; height: 100svh; }
+.about__art { position: sticky; top: 0; align-self: start; height: 100vh; height: min(100svh, 62.5vw); }
 .about__art img { width: 100%; height: 100%; object-fit: cover; }
 .about article { padding: clamp(40px, 6vw, 90px) var(--pad); border-bottom: 1px solid rgba(4, 8, 14, .14); }
 .about article:last-child { border: 0; }
