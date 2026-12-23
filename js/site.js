@@ -140,8 +140,15 @@
       var p = c._v.play(); if (p && p.catch) p.catch(function () {});
     } else if (c._v) { c._v.pause(); c.classList.remove('is-playing'); }
   }
+  var live = [];
   var seen = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) { if (!hoverable) playCard(e.target, e.intersectionRatio > .6); });
+    // Touch screens: at most three previews run at once, so scrolling stays smooth.
+    entries.forEach(function (e) {
+      if (hoverable) return;
+      var c = e.target, want = e.intersectionRatio > .6, k = live.indexOf(c);
+      if (want && k < 0 && live.length < 3) { live.push(c); playCard(c, true); }
+      else if (!want && k >= 0) { live.splice(k, 1); playCard(c, false); }
+    });
   }, { threshold: [0, .6] });
 
   function card(w) {
@@ -215,7 +222,7 @@
   [false, true].forEach(function (copy) {
     BRANDS.forEach(function (b) {
       var s = el('span', '', LOGOS[b] ? null : b);
-      if (LOGOS[b]) { var im = el('img'); im.src = 'assets/l/' + LOGOS[b][0] + (/\./.test(LOGOS[b][0]) ? '' : '.png'); im.alt = b; im.loading = 'lazy'; im.style.height = LOGOS[b][1] + 'em'; s.className = 'is-logo'; s.appendChild(im); }
+      if (LOGOS[b]) { var im = el('img'); im.src = 'assets/l/' + LOGOS[b][0] + (/\./.test(LOGOS[b][0]) ? '' : '.png'); im.alt = b; im.decoding = 'sync'; im.style.height = LOGOS[b][1] + 'em'; s.className = 'is-logo'; s.appendChild(im); }
       if (copy) s.setAttribute('aria-hidden', 'true');
       mq.appendChild(s);
     });

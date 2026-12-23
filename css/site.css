@@ -295,3 +295,30 @@ html[dir="rtl"] .hero__label { letter-spacing: 0; }
 html[dir="rtl"] .card__info { padding-inline-end: 7em; }
 html[lang="tr"] .card__info { padding-inline-end: 6.5em; }
 .row { gap: 14px 10px; }
+
+/* Steady scrolling. Touch screens get no hover states (a finger passing over a row used to flash it),
+   reveals fade without moving, and the moving strip of logos stays on its own layer. */
+@media (hover: none) {
+  .client__name:hover { color: inherit; }
+  .client[open] > .client__name { color: var(--ember); }
+  .svc__row:hover::before { transform: scaleX(0); }
+  .svc__row[open]::before { transform: scaleX(1); }
+  .svc__head:hover .svc__title { color: inherit; }
+  .svc__row[open] .svc__head .svc__title { color: var(--ember); }
+  .card:hover img, .card:hover video { filter: none; }
+  .card:hover .card__info { color: var(--dim); }
+  .cta:hover { background: var(--ember); }
+  .film__play:hover { background: none; }
+  .marquee:hover { animation-play-state: running; }
+  .menu__list a:hover { color: inherit; }
+}
+.rv { transform: none; transition: opacity .6s; }
+.rv.is-in { transform: none; }
+@keyframes rise { from { opacity: 0; } }
+.marquee { will-change: transform; backface-visibility: hidden; }
+@keyframes slide { to { transform: translate3d(-50%, 0, 0); } }
+.menu-btn { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(4, 8, 14, .6); }
+.top::before { transition: none; }
+.top { transform: translateZ(0); }
+.card img, .card video { transition: opacity .4s; }
+.svc__title, .client__name { transition: none; }
