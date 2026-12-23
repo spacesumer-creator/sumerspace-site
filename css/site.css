@@ -349,7 +349,7 @@ html[lang="tr"] .card__info { padding-inline-end: 6.5em; }
 .cta--wa { background: #25d366; gap: 10px; }
 .cta--line { background: transparent; color: var(--cream); box-shadow: inset 0 0 0 1px rgba(243, 233, 215, .4); }
 .cta--line:hover { color: var(--ink); background: var(--cream); }
-.form { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 48px; max-width: 760px; }
+.form { color-scheme: dark; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 48px; max-width: 760px; }
 .form__title { margin: 0; font-size: 22px; font-weight: 600; }
 .form__title, .form__wide { grid-column: 1 / -1; }
 .form label { display: grid; gap: 6px; font-size: 14px; color: var(--dim); }
