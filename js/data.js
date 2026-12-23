@@ -80,7 +80,7 @@ window.HERO = [
   { title: 'Duhok Store',   type: 't_ad',        kind: 'video', src: 'assets/v/duhok-final3.mp4',       poster: 'assets/v/duhok-final3.jpg', start: 9 },
   { title: 'Event Management', type: 't_slide', kind: 'video', src: 'assets/v/sumer-slide7.mp4', poster: 'assets/v/sumer-slide7.jpg', start: 0, ai: true, bare: true },
   { title: 'VFX Breakdown', type: 't_vfx',       kind: 'video', src: 'assets/v/sumer-vfx.mp4',          poster: 'assets/v/sumer-vfx.jpg', start: 27 },
-  { title: 'Music Video',   type: 't_slide', kind: 'video', src: 'assets/v/sumer-slide9.mp4', poster: 'assets/v/sumer-slide9.jpg', start: 0, ai: true, bare: true }
+  { title: 'Hesniany',      type: 't_ad',        kind: 'video', src: 'assets/v/gozde-chicken.mp4',      poster: 'assets/v/gozde-chicken.jpg', start: 0 }
 ];
 
 // WhatsApp number for the project form. index.html carries the same number in its links.
