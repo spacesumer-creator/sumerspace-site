@@ -327,3 +327,7 @@ html[lang="tr"] .card__info { padding-inline-end: 6.5em; }
 .band { padding-top: clamp(72px, 10vw, 150px); }
 .events { padding-bottom: 0; }
 .approach { padding-bottom: clamp(72px, 10vw, 150px); }
+
+/* About picture: shown whole and parked under the header, so the Sumer logo in its corner is never cut or covered. */
+.about__art { top: 73px; height: auto; aspect-ratio: 4 / 5; max-height: calc(100vh - 73px); max-height: calc(100svh - 73px); background: #2b3a55; }
+.about__art img { object-fit: cover; object-position: right top; }
