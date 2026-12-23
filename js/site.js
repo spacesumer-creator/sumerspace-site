@@ -238,7 +238,7 @@
     r.appendChild(b); $('#svc').appendChild(r);
   });
   for (var si = 1; si <= 4; si++) { var st = el('li', 'rv'); st.appendChild(el('span', 'steps__n', pad(si))); st.appendChild(el('h3')); st.appendChild(el('p')); $('#steps').appendChild(st); }
-  [['st_brands', BRANDS.length], ['st_films', WORKS.length], ['st_caps', SERVICES.length], ['st_langs', 4]].forEach(function (s) {
+  [['st_brands', STATS.brands], ['st_films', STATS.films], ['st_caps', SERVICES.length], ['st_langs', 4]].forEach(function (s) {
     var d = el('div', 'rv'); var dd = el('dd', '', pad(s[1])); var dt = el('dt'); dt.setAttribute('data-k', s[0]);
     d.appendChild(dd); d.appendChild(dt); $('#stats').appendChild(d);
   });

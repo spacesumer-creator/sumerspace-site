@@ -90,6 +90,9 @@ window.LOGOS = {  // file in assets/l and its height in the strip, in em
   'Gloria Parfum': ['gloria', .42], 'RS Store': ['rs', 1], 'Kavin': ['kavin', 1.05], 'Duhok Sports Club': ['duhoksc', 1.05]
 };
 
+// Agency totals shown beside "Who we are". Given by Sumer Space; they cover all work, not only what this page shows.
+window.STATS = { brands: 52, films: 300 };
+
 window.SERVICES = ['film', 'ads', 'brand', 'social', 'photo', 'post', 'ai', 'events', 'digital'];
 
 window.I18N = {
