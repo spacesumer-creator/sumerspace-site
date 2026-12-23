@@ -372,3 +372,20 @@ html[lang="tr"] .card__info { padding-inline-end: 6.5em; }
   .lang button { min-width: 36px; padding: 0 3px; }
 }
 @media (hover: none) { .film__play:hover { background: var(--cream); } }
+
+/* Line spacing. Wrapped headings keep clear air between lines: Turkish dots and tails (İ Ğ Ü Ş Ç) and Arabic marks need more than Latin capitals. */
+.film__quote, .contact__title { line-height: 1.02; }
+.svc__title { line-height: 1.14; }
+html[lang="tr"] .display, html[lang="tr"] .svc__title, html[lang="tr"] .contact__title, html[lang="tr"] .about h2, html[lang="tr"] .steps h3, html[lang="tr"] .menu__list a { line-height: 1.26; }
+html[dir="rtl"] .svc__title, html[dir="rtl"] .contact__title, html[dir="rtl"] .steps h3, html[dir="rtl"] .about h2 { line-height: 1.5; }
+html[dir="rtl"] .svc__desc, html[dir="rtl"] .intro__text { line-height: 1.65; }
+html[dir="rtl"] .svc__items li { line-height: 1.5; }
+html[dir="rtl"] .steps p { line-height: 1.65; }
+html[lang="tr"] .menu__list a { line-height: 1.42; font-size: clamp(34px, min(8.4vh, 17vw), 110px); }
+
+/* Narrow vertical cards: the AI mark gets its own line, so neither label is cut or covered. */
+@media (max-width: 1000px) {
+  .card--tall img, .card--tall video { height: calc(100% - 54px); }
+  html[lang] .card--tall .card__info { height: 54px; padding: 8px 0 0; }
+  .card--tall .card__ai { bottom: 4px; inset-inline: 0 auto; }
+}
