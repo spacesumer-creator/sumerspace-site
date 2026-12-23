@@ -89,9 +89,9 @@ window.WHATSAPP = '9647508770038';
 window.BRANDS = ['First Iraqi Bank', 'Toyota', 'Kalekim Iraq', 'Duhok Store', 'Bayer Shoes', 'Pref Coffee', 'Gloria Parfum', 'RS Store',
   'Hesniany', 'Parwar Hotel', 'Kavin Farm', 'Alho Energy', 'Duhok Sports Club'];
 
-window.LOGOS = {  // file in assets/l and its height in the strip, in em
-  'Toyota': ['toyota.svg', .5], 'Kalekim Iraq': ['kalekim', .42], 'Duhok Store': ['duhokstore', .5], 'Bayer Shoes': ['bayer', .7], 'Pref Coffee': ['pref', .95],
-  'Gloria Parfum': ['gloria', .42], 'RS Store': ['rs', 1], 'Kavin Farm': ['kavin', 1.05], 'Duhok Sports Club': ['duhoksc', 1.05]
+window.LOGOS = {  // file in assets/l and its height in the strip, in em, then its width divided by its height
+  'Toyota': ['toyota.svg', .5, 6.049], 'Kalekim Iraq': ['kalekim', .42, 5.6], 'Duhok Store': ['duhokstore', .5, 4.315], 'Bayer Shoes': ['bayer', .7, 2.685], 'Pref Coffee': ['pref', .95, 1.515],
+  'Gloria Parfum': ['gloria', .42, 6.31], 'RS Store': ['rs', 1, 0.66], 'Kavin Farm': ['kavin', 1.05, 0.785], 'Duhok Sports Club': ['duhoksc', 1.05, 0.75]
 };
 
 // Agency totals shown beside "Who we are". Given by Sumer Space; they cover all work, not only what this page shows.

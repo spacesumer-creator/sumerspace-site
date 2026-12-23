@@ -221,13 +221,19 @@
   /* ---------- Brands, services, counts ---------- */
   var mq = $('#marquee');
   [false, true].forEach(function (copy) {
-    BRANDS.forEach(function (b) {
+    BRANDS.forEach(function (b, n) {
       var s = el('span', '', LOGOS[b] ? null : b);
-      if (LOGOS[b]) { var im = el('img'); im.src = 'assets/l/' + LOGOS[b][0] + (/\./.test(LOGOS[b][0]) ? '' : '.png'); im.alt = b; im.decoding = 'sync'; im.style.height = LOGOS[b][1] + 'em'; s.className = 'is-logo'; s.appendChild(im); }
+      if (LOGOS[b]) { var im = el('img'); im.src = 'assets/l/' + LOGOS[b][0] + (/\./.test(LOGOS[b][0]) ? '' : '.png'); im.alt = b; im.decoding = 'sync'; im.style.height = LOGOS[b][1] + 'em'; im.style.width = LOGOS[b][1] * LOGOS[b][2] + 'em'; s.className = 'is-logo'; s.appendChild(im); }
       if (copy) s.setAttribute('aria-hidden', 'true');
+      if (n % 3 === 0) s.classList.add('is-solid');   // same look in both copies, so the loop has no visible seam
       mq.appendChild(s);
     });
   });
+  // The strip loops by exactly half its width. Measured again when the font arrives or the screen turns.
+  var fitStrip = function () { mq.style.setProperty('--half', mq.offsetWidth / 2 + 'px'); };
+  fitStrip();
+  if (window.ResizeObserver) new ResizeObserver(fitStrip).observe(mq); else window.addEventListener('resize', fitStrip);
+  new IntersectionObserver(function (en) { mq.classList.toggle('is-live', en[en.length - 1].isIntersecting); }, { rootMargin: '150px 0px' }).observe(mq);
   SERVICES.forEach(function (k, i) {
     var r = el('details', 'svc__row rv'); r.setAttribute('data-k', k);
     var sm = el('summary', 'svc__head');
