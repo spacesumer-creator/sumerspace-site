@@ -3,9 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=1280">
-<title>SUMER SPACE | Creative agency, Duhok</title>
+<title>SUMER SPACE | Advertising and creative production, Duhok</title>
 <meta name="claude:search" content="Preview of the Sumer Space creative agency website. A dark, cinematic page that opens with full-screen featured work, giant condensed titles and story-style progress bars, then a work grid, brands, services and contact. Available in English, Turkish, Arabic and Kurdish.">
-<meta name="description" content="Sumer Space is a creative agency in Duhok, Iraq: brand identity, video production, social media, AI production and event management.">
+<meta name="description" content="Sumer Space is an advertising and creative production agency in Duhok, Iraq: TV commercials, brand and corporate films, factory films, campaigns, brand identity, social media, AI production and events.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sumerspace.com/">
+<meta property="og:title" content="Sumer Space | Advertising and creative production, Duhok">
+<meta property="og:description" content="TV commercials, brand and corporate films, campaigns, brand identity, social media and events for brands in Iraq and beyond.">
+<meta property="og:image" content="https://sumerspace.com/assets/i/film-sumer.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#04080e">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,6 +34,7 @@
       <button type="button" data-lang="ar" lang="ar">عربي</button>
       <button type="button" data-lang="ku" lang="ku">کوردی</button>
     </div>
+    <a class="cta cta--top" href="#contact" data-i18n="cta">Start a project</a>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
       <span class="menu-btn__label" data-i18n="menu">Menu</span>
       <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
@@ -40,6 +47,7 @@
     <li><a href="#work"><span data-i18n="n_work">Work</span><sup id="countWork"></sup></a></li>
     <li><a href="#services"><span data-i18n="n_services">Services</span><sup id="countServices"></sup></a></li>
     <li><a href="#brands"><span data-i18n="n_brands">Brands</span><sup id="countBrands"></sup></a></li>
+    <li><a href="#events"><span data-i18n="n_events">Events</span></a></li>
     <li><a href="#about"><span data-i18n="n_about">About</span></a></li>
     <li><a href="#contact"><span data-i18n="n_contact">Contact</span></a></li>
   </ol>
@@ -66,6 +74,12 @@
     </div>
   </section>
 
+  <section class="intro" id="intro" aria-labelledby="introText">
+    <p class="kicker" data-i18n="introK">Who we are</p>
+    <h2 class="intro__text" id="introText" data-i18n="intro"></h2>
+    <dl class="stats" id="stats"></dl>
+  </section>
+
   <section class="work" id="work">
     <div class="head">
       <h2 class="display"><span data-i18n="n_work">Work</span><sup id="countWork2"></sup></h2>
@@ -84,7 +98,12 @@
       <h2 class="display" data-i18n="n_services">Services</h2>
       <p class="lead" data-i18n="servicesLead"></p>
     </div>
-    <ol class="svc" id="svc"></ol>
+    <div class="svc" id="svc"></div>
+  </section>
+
+  <section class="approach" id="approach">
+    <p class="kicker" data-i18n="approachT">How we work</p>
+    <ol class="steps" id="steps"></ol>
   </section>
 
   <div class="band" aria-hidden="true">
@@ -134,6 +153,7 @@
       <h2 class="contact__title" id="contactT"></h2>
       <p class="lead" data-i18n="contactLead"></p>
       <a class="contact__mail" href="mailto:info@sumerspace.com" dir="ltr">info@sumerspace.com</a>
+      <p class="contact__cta"><a class="cta cta--big" href="mailto:info@sumerspace.com?subject=New%20project" data-i18n="cta">Start a project</a></p>
     </div>
     <div class="contact__art"><img src="assets/i/post-leap.jpg" alt="" loading="lazy" width="1536" height="1920"></div>
   </div>

@@ -18,9 +18,9 @@ window.WORKS = [
   { id: 'sumer-slide11', client: 'Sumer Space', kind: 'video', shape: 'wide', type: 't_slide', src: 'assets/v/sumer-slide11.mp4', poster: 'assets/v/sumer-slide11.jpg', ai: true },
   { id: 'sumer-slide12', client: 'Sumer Space', kind: 'video', shape: 'wide', type: 't_slide', src: 'assets/v/sumer-slide12.mp4', poster: 'assets/v/sumer-slide12.jpg', ai: true },
   { id: 'sumer-slide13', client: 'Sumer Space', kind: 'video', shape: 'wide', type: 't_slide', src: 'assets/v/sumer-slide13.mp4', poster: 'assets/v/sumer-slide13.jpg', ai: true },
-  { id: 'kalekim-factory', client: 'Kalekim Iraq', kind: 'video', shape: 'wide', type: 't_brandfilm', src: 'assets/v/kalekim-factory.mp4', poster: 'assets/v/kalekim-factory.jpg' },
+  { id: 'kalekim-factory', client: 'Kalekim Iraq', kind: 'video', shape: 'wide', type: 't_factory', src: 'assets/v/kalekim-factory.mp4', poster: 'assets/v/kalekim-factory.jpg' },
   { id: 'kalekim-usta-duhok', client: 'Kalekim Iraq', kind: 'video', shape: 'wide', type: 't_event', src: 'assets/v/kalekim-usta-duhok.mp4', poster: 'assets/v/kalekim-usta-duhok.jpg' },
-  { id: 'kalekim-slide', client: 'Kalekim Iraq', kind: 'video', shape: 'wide', type: 't_event', src: 'assets/v/kalekim-slide.mp4', poster: 'assets/v/kalekim-slide.jpg' },
+  { id: 'kalekim-slide', client: 'Kalekim Iraq', kind: 'video', shape: 'wide', type: 't_factory', src: 'assets/v/kalekim-slide.mp4', poster: 'assets/v/kalekim-slide.jpg' },
   { id: 'kalekim-1069', client: 'Kalekim Iraq', kind: 'video', shape: 'tall', type: 't_film', src: 'assets/v/kalekim-1069.mp4', poster: 'assets/v/kalekim-1069.jpg', ai: true },
   { id: 'kalekim-3120', client: 'Kalekim Iraq', kind: 'video', shape: 'tall', type: 't_film', src: 'assets/v/kalekim-3120.mp4', poster: 'assets/v/kalekim-3120.jpg', ai: true },
   { id: 'kalekim-3151', client: 'Kalekim Iraq', kind: 'video', shape: 'tall', type: 't_film', src: 'assets/v/kalekim-3151.mp4', poster: 'assets/v/kalekim-3151.jpg', ai: true },
@@ -75,7 +75,7 @@ window.WORKS = [
 // start: second the clip begins from. bare: true hides the big title when the clip carries its own.
 window.HERO = [
   { title: 'Sumer Space',   type: 't_brandfilm', kind: 'video', src: 'assets/v/sumer-film.mp4',         poster: 'assets/v/sumer-film.jpg', start: 0, ai: true, bare: true },
-  { title: 'Kalekim',       type: 't_brandfilm', kind: 'video', src: 'assets/v/kalekim-factory.mp4',    poster: 'assets/v/kalekim-factory.jpg', start: 1 },
+  { title: 'Kalekim',       type: 't_factory', kind: 'video', src: 'assets/v/kalekim-factory.mp4',    poster: 'assets/v/kalekim-factory.jpg', start: 1 },
   { title: 'Duhok Store',   type: 't_ad',        kind: 'video', src: 'assets/v/duhok-final3.mp4',       poster: 'assets/v/duhok-final3.jpg', start: 9 },
   { title: 'Event Management', type: 't_slide', kind: 'video', src: 'assets/v/sumer-slide7.mp4', poster: 'assets/v/sumer-slide7.jpg', start: 0, ai: true, bare: true },
   { title: 'VFX Breakdown', type: 't_vfx',       kind: 'video', src: 'assets/v/sumer-vfx.mp4',          poster: 'assets/v/sumer-vfx.jpg', start: 27 },
@@ -90,7 +90,7 @@ window.LOGOS = {  // file in assets/l and its height in the strip, in em
   'Gloria Parfum': ['gloria', .42], 'RS Store': ['rs', 1], 'Kavin': ['kavin', 1.05], 'Duhok Sports Club': ['duhoksc', 1.05]
 };
 
-window.SERVICES = ['s_brand', 's_social', 's_video', 's_photo', 's_motion', 's_ai', 's_ads', 's_event', 's_web', 's_podcast'];
+window.SERVICES = ['film', 'ads', 'brand', 'social', 'photo', 'post', 'ai', 'events', 'digital'];
 
 window.I18N = {
   en: {
@@ -186,3 +186,102 @@ window.I18N = {
     place: 'دهۆک، عێراق', map: 'مە ل سەر نەخشەی ببینە', rights: 'هەمی ماف دپاراستینە.'
   }
 };
+
+// What the agency does. Each group: title, one line, and what is delivered.
+window.SVC = {
+  en: {
+    film:    ['Film & commercial production', 'From script to final master, with our own crew, cameras and edit suite.', ['TV commercials (TVC)', 'Brand films', 'Corporate films', 'Factory & industrial films', 'Product films', 'Documentaries', 'Music videos', 'Interviews & testimonials', 'Drone & aerial']],
+    ads:     ['Advertising & campaigns', 'One idea carried across TV, outdoor, social and the shop floor.', ['Campaign strategy', 'Creative concept & art direction', 'Copywriting & scripts', 'Storyboards', 'Outdoor & billboard', 'Radio spots', 'Media planning & buying', 'Paid social & search ads']],
+    brand:   ['Brand identity & design', 'Brands built to be recognised at a glance and kept consistent everywhere.', ['Brand strategy & positioning', 'Naming', 'Logo & visual identity', 'Brand guidelines', 'Packaging', 'Print & editorial', 'Signage & shop branding']],
+    social:  ['Social media', 'Planned, produced and managed month after month.', ['Social strategy', 'Content calendar', 'Reels & short-form video', 'Post & story design', 'Community management', 'Influencer collaborations', 'Monthly reporting']],
+    photo:   ['Photography', 'Images made for catalogues, menus, billboards and feeds.', ['Product', 'Food & beverage', 'Fashion & lifestyle', 'Corporate portraits', 'Architecture & interiors', 'Event coverage']],
+    post:    ['Post-production & animation', 'Where the footage becomes the film.', ['Editing', 'Colour grading', 'Sound design & mix', 'Voice-over', 'Motion graphics', '2D & 3D animation', 'VFX & CGI', 'Subtitles & language versions']],
+    ai:      ['AI production', 'Ideas visualised faster, with a director behind every frame.', ['AI films', 'AI product visuals', 'Concept art & storyboards', 'Virtual sets', 'AI voice & dubbing']],
+    events:  ['Events & experiential', 'Launches and gatherings, from the first sketch of the stage to the last guest.', ['Launch events', 'Conferences & dealer meetings', 'Stage, LED & lighting design', 'Show direction', 'Live coverage & after-movies', 'Exhibition stands']],
+    digital: ['Digital, YouTube & podcast', 'The places your audience finds you between campaigns.', ['Websites & landing pages', 'E-commerce', 'SEO', 'YouTube channel production', 'Podcast production', 'Live streaming']]
+  },
+  tr: {
+    film:    ['Film ve reklam prodüksiyonu', 'Senaryodan son kopyaya; kendi ekibimiz, kameralarımız ve kurgu odamızla.', ['TV reklam filmleri (TVC)', 'Marka filmleri', 'Kurumsal tanıtım filmleri', 'Fabrika ve tesis tanıtım filmleri', 'Ürün filmleri', 'Belgeseller', 'Müzik klipleri', 'Röportaj ve müşteri hikâyeleri', 'Drone ve hava çekimi']],
+    ads:     ['Reklam ve kampanya', 'Tek bir fikir; televizyonda, açık havada, sosyal medyada ve mağazada.', ['Kampanya stratejisi', 'Kreatif konsept ve sanat yönetimi', 'Reklam yazarlığı ve senaryo', 'Storyboard', 'Açık hava ve billboard', 'Radyo spotları', 'Medya planlama ve satın alma', 'Sosyal medya ve arama reklamları']],
+    brand:   ['Marka kimliği ve tasarım', 'İlk bakışta tanınan ve her yerde tutarlı kalan markalar.', ['Marka stratejisi ve konumlandırma', 'İsim bulma', 'Logo ve görsel kimlik', 'Marka kılavuzu', 'Ambalaj', 'Basılı işler', 'Tabela ve mağaza giydirme']],
+    social:  ['Sosyal medya', 'Her ay planlanır, üretilir ve yönetilir.', ['Sosyal medya stratejisi', 'İçerik takvimi', 'Reels ve kısa video', 'Post ve story tasarımı', 'Topluluk yönetimi', 'Influencer iş birlikleri', 'Aylık raporlama']],
+    photo:   ['Fotoğraf', 'Kataloglar, menüler, billboardlar ve sosyal medya için çekimler.', ['Ürün', 'Yiyecek ve içecek', 'Moda ve yaşam tarzı', 'Kurumsal portre', 'Mimari ve iç mekân', 'Etkinlik']],
+    post:    ['Post prodüksiyon ve animasyon', 'Görüntünün filme dönüştüğü yer.', ['Kurgu', 'Renk düzenleme', 'Ses tasarımı ve miks', 'Seslendirme', 'Motion graphics', '2D ve 3D animasyon', 'VFX ve CGI', 'Altyazı ve dil versiyonları']],
+    ai:      ['Yapay zekâ prodüksiyonu', 'Fikirler daha hızlı görselleşir; her karenin arkasında bir yönetmen vardır.', ['Yapay zekâ filmleri', 'Yapay zekâ ürün görselleri', 'Konsept tasarım ve storyboard', 'Sanal setler', 'Yapay zekâ ses ve dublaj']],
+    events:  ['Etkinlik ve deneyim', 'Lansmanlar ve buluşmalar; sahnenin ilk çiziminden son konuğa kadar.', ['Lansman etkinlikleri', 'Konferans ve bayi toplantıları', 'Sahne, LED ve ışık tasarımı', 'Akış yönetimi', 'Canlı çekim ve etkinlik filmi', 'Fuar standları']],
+    digital: ['Dijital, YouTube ve podcast', 'Kampanyalar arasında kitlenizin sizi bulduğu yerler.', ['Web sitesi ve açılış sayfaları', 'E-ticaret', 'SEO', 'YouTube kanal prodüksiyonu', 'Podcast prodüksiyonu', 'Canlı yayın']]
+  },
+  ar: {
+    film:    ['إنتاج الأفلام والإعلانات', 'من النص إلى النسخة النهائية، بفريقنا وكاميراتنا وغرفة المونتاج الخاصة بنا.', ['إعلانات تلفزيونية (TVC)', 'أفلام العلامات التجارية', 'أفلام تعريفية للشركات', 'أفلام المصانع والمنشآت', 'أفلام المنتجات', 'أفلام وثائقية', 'فيديو كليب', 'مقابلات وشهادات العملاء', 'تصوير جوي بالدرون']],
+    ads:     ['الإعلان والحملات', 'فكرة واحدة تصل عبر التلفزيون والإعلانات الخارجية ووسائل التواصل ونقاط البيع.', ['استراتيجية الحملات', 'الفكرة الإبداعية والإدارة الفنية', 'كتابة الإعلانات والسيناريو', 'ستوري بورد', 'الإعلانات الخارجية واللوحات', 'إعلانات إذاعية', 'تخطيط وشراء الوسائل الإعلانية', 'إعلانات وسائل التواصل ومحركات البحث']],
+    brand:   ['الهوية البصرية والتصميم', 'علامات تُعرف من النظرة الأولى وتبقى متّسقة في كل مكان.', ['استراتيجية العلامة وتموضعها', 'ابتكار الأسماء', 'الشعار والهوية البصرية', 'دليل الهوية', 'تصميم العبوات', 'المطبوعات', 'اللافتات وتجهيز المتاجر']],
+    social:  ['وسائل التواصل الاجتماعي', 'تخطيط وإنتاج وإدارة شهراً بعد شهر.', ['استراتيجية التواصل الاجتماعي', 'تقويم المحتوى', 'ريلز وفيديوهات قصيرة', 'تصميم المنشورات والستوري', 'إدارة المجتمع', 'التعاون مع المؤثرين', 'تقارير شهرية']],
+    photo:   ['التصوير الفوتوغرافي', 'صور للكتالوجات وقوائم الطعام واللوحات الإعلانية والمنصات.', ['المنتجات', 'الأطعمة والمشروبات', 'الأزياء وأسلوب الحياة', 'بورتريه للشركات', 'العمارة والديكور الداخلي', 'تغطية الفعاليات']],
+    post:    ['المونتاج والأنيميشن', 'حيث تتحوّل اللقطات إلى فيلم.', ['المونتاج', 'تصحيح الألوان', 'تصميم الصوت والمكساج', 'التعليق الصوتي', 'موشن غرافيك', 'أنيميشن ثنائي وثلاثي الأبعاد', 'مؤثرات بصرية و CGI', 'الترجمة والنسخ بلغات متعددة']],
+    ai:      ['الإنتاج بالذكاء الاصطناعي', 'أفكار تتحوّل إلى صورة بسرعة أكبر، وخلف كل لقطة مخرج.', ['أفلام بالذكاء الاصطناعي', 'صور منتجات بالذكاء الاصطناعي', 'تصاميم أولية وستوري بورد', 'ديكورات افتراضية', 'صوت ودبلجة بالذكاء الاصطناعي']],
+    events:  ['الفعاليات والتجارب', 'حفلات إطلاق ولقاءات، من أول رسم للمسرح حتى آخر ضيف.', ['فعاليات الإطلاق', 'المؤتمرات ولقاءات الوكلاء', 'تصميم المسرح وشاشات LED والإضاءة', 'إدارة سير البرنامج', 'التغطية المباشرة وأفلام الفعاليات', 'أجنحة المعارض']],
+    digital: ['الرقمي ويوتيوب والبودكاست', 'الأماكن التي يجدك فيها جمهورك بين حملة وأخرى.', ['المواقع وصفحات الهبوط', 'المتاجر الإلكترونية', 'تحسين محركات البحث', 'إنتاج قنوات يوتيوب', 'إنتاج البودكاست', 'البث المباشر']]
+  },
+  ku: {
+    film:    ['بەرهەمئینانا فیلم و ڕیکلامان', 'ژ سیناریۆیێ هەتا کۆپیا دوماهیێ، ب تیم و کامێرا و ژوورا مۆنتاژا مە.', ['ڕیکلامێن تەلەڤزیۆنی (TVC)', 'فیلمێن براندان', 'فیلمێن ناساندنا کۆمپانیان', 'فیلمێن ناساندنا کارگەهان', 'فیلمێن بەرهەمان', 'فیلمێن دۆکیۆمێنتاری', 'ڤیدیۆ کلیپ', 'هەڤپەیڤین و بۆچوونێن کڕیاران', 'وێنەگرتنا ئەسمانی ب درۆنێ']],
+    ads:     ['ڕیکلام و کەمپەین', 'ئێک هزر ل تەلەڤزیۆنێ، ل سەر جادەیان، ل سۆشیال میدیایێ و ل دوکانێ.', ['ستراتیژیا کەمپەینێ', 'هزرا داهێنەرانە و ڕێڤەبرنا هونەری', 'نڤیسینا ڕیکلام و سیناریۆیان', 'ستۆری بۆرد', 'ڕیکلامێن دەرڤە و بیلبۆرد', 'ڕیکلامێن ڕادیۆیێ', 'پلاندانان و کڕینا میدیایێ', 'ڕیکلامێن سۆشیال میدیا و گەڕیانێ']],
+    brand:   ['ناسنامەیا براندی و دیزاین', 'براندێن ب ئێک دیتنێ دهێنە نیاسین و ل هەمی جهان وەک ئێک دمینن.', ['ستراتیژیا براندی', 'ناڤدانان', 'لۆگۆ و ناسنامەیا دیتنی', 'ڕێبەرێ براندی', 'دیزاینا پاکێتان', 'کارێن چاپێ', 'تابلۆ و دیزاینا دوکانان']],
+    social:  ['سۆشیال میدیا', 'هەر هەیڤ پلان دهێتە دانان، دهێتە بەرهەمئینان و ڕێڤەبرن.', ['ستراتیژیا سۆشیال میدیایێ', 'خشتەیێ ناڤەڕۆکێ', 'ڕیلز و ڤیدیۆیێن کورت', 'دیزاینا پۆست و ستۆریان', 'ڕێڤەبرنا جڤاکێ', 'هەڤکاری دگەل ئینفلوێنسەران', 'ڕاپۆرتێن هەیڤانە']],
+    photo:   ['وێنەگرتن', 'وێنە بۆ کەتەلۆگ، مینیۆ، بیلبۆرد و سۆشیال میدیایێ.', ['بەرهەم', 'خوارن و ڤەخوارن', 'مۆدە و شێوازێ ژیانێ', 'پۆرترەیتێن کۆمپانیان', 'تەلارسازی و دیزاینا ناڤخۆیی', 'چالاکی']],
+    post:    ['مۆنتاژ و ئەنیمەیشن', 'ئەو جهێ دیمەن لێ دبنە فیلم.', ['مۆنتاژ', 'ڕاستکرنا ڕەنگان', 'دیزاینا دەنگی و میکس', 'دەنگدانان', 'مۆشن گرافیک', 'ئەنیمەیشنا 2D و 3D', 'VFX و CGI', 'ژێرنڤیس و وەشانێن ب زمانێن جودا']],
+    ai:      ['بەرهەمئینان ب ژیریا دەستکرد', 'هزر زویتر دبنە وێنە، و ل پشت هەر دیمەنەکێ دەرهێنەرەک هەیە.', ['فیلم ب ژیریا دەستکرد', 'وێنەیێن بەرهەمان ب ژیریا دەستکرد', 'دیزاینا کۆنسێپتێ و ستۆری بۆرد', 'سێتێن ڤیرچوەل', 'دەنگ و دۆبلاژ ب ژیریا دەستکرد']],
+    events:  ['چالاکی و ئەزموون', 'دەستپێکرن و کۆمبوون، ژ ئێکەمین نەخشەیێ ستەیجی هەتا مێهڤانێ دوماهیێ.', ['چالاکیێن دەستپێکرنێ', 'کۆنفرانس و کۆمبوونێن بریکاران', 'دیزاینا ستەیج، LED و ڕۆناهیێ', 'ڕێڤەبرنا بەرنامەی', 'ڤەگوهاستنا ڕاستەوخۆ و فیلمێ چالاکیێ', 'ستاندێن پێشانگەهان']],
+    digital: ['دیجیتال، یوتیوب و پۆدکاست', 'ئەو جهێن بینەرێن تە تە لێ دبینن د ناڤبەرا کەمپەینان دا.', ['مالپەڕ و لاپەڕێن لاندینگێ', 'بازرگانیا ئەلیکترۆنی', 'SEO', 'بەرهەمئینانا کەنالێن یوتیوبێ', 'بەرهەمئینانا پۆدکاستێ', 'وەشانا ڕاستەوخۆ']]
+  }
+};
+
+(function (x) { for (var l in x) for (var k in x[l]) window.I18N[l][k] = x[l][k]; })({
+  en: {
+    heroSub: 'Advertising & creative production · Duhok, Iraq', t_factory: 'Factory film', n_approach: 'Approach', n_events: 'Events',
+    introK: 'Who we are', intro: 'We are an advertising and creative production agency. We plan, shoot, design and deliver campaigns for brands in Iraq and beyond.',
+    st_brands: 'Brands', st_films: 'Films and reels', st_caps: 'Capabilities', st_langs: 'Working languages',
+    servicesLead: 'A full-service advertising and production house. One team from the first idea to the final frame.',
+    approachT: 'How we work',
+    ap1: ['Discover', 'We learn the brand, the market and the audience before we write a line.'],
+    ap2: ['Concept', 'One clear idea, then a script and a storyboard you approve.'],
+    ap3: ['Produce', 'Shoot, design and animation with our own crew and equipment.'],
+    ap4: ['Deliver', 'Every format, for every platform, on the agreed date.'],
+    cta: 'Start a project', workLead: 'Commercials, brand films, factory films, reels and events for brands across Kurdistan and Iraq.'
+  },
+  tr: {
+    heroSub: 'Reklam ve kreatif prodüksiyon · Duhok, Irak', t_factory: 'Fabrika tanıtım filmi', n_approach: 'Yaklaşım', n_events: 'Etkinlikler',
+    introK: 'Biz kimiz', intro: 'Bir reklam ve kreatif prodüksiyon ajansıyız. Irak’taki ve dünyadaki markalar için kampanyaları planlar, çeker, tasarlar ve teslim ederiz.',
+    st_brands: 'Marka', st_films: 'Film ve reels', st_caps: 'Hizmet alanı', st_langs: 'Çalışma dili',
+    servicesLead: 'Tam hizmet veren bir reklam ve prodüksiyon evi. İlk fikirden son kareye kadar tek ekip.',
+    approachT: 'Nasıl çalışıyoruz',
+    ap1: ['Keşif', 'Tek satır yazmadan önce markayı, pazarı ve hedef kitleyi öğreniriz.'],
+    ap2: ['Konsept', 'Tek ve net bir fikir, ardından sizin onayladığınız senaryo ve storyboard.'],
+    ap3: ['Prodüksiyon', 'Çekim, tasarım ve animasyon; kendi ekibimiz ve ekipmanımızla.'],
+    ap4: ['Teslim', 'Her format, her platform için, anlaştığımız tarihte.'],
+    cta: 'Proje başlat', workLead: 'Kürdistan ve Irak’taki markalar için reklam filmleri, marka filmleri, fabrika tanıtımları, reels’ler ve etkinlikler.'
+  },
+  ar: {
+    heroSub: 'إعلان وإنتاج إبداعي · دهوك، العراق', t_factory: 'فيلم تعريفي للمصنع', n_approach: 'أسلوبنا', n_events: 'الفعاليات',
+    introK: 'من نحن', intro: 'نحن وكالة إعلان وإنتاج إبداعي. نخطّط ونصوّر ونصمّم وننفّذ الحملات لعلامات تجارية في العراق وخارجه.',
+    st_brands: 'علامة تجارية', st_films: 'أفلام وريلز', st_caps: 'مجالات الخدمة', st_langs: 'لغات العمل',
+    servicesLead: 'وكالة إعلان وإنتاج متكاملة. فريق واحد من الفكرة الأولى إلى اللقطة الأخيرة.',
+    approachT: 'كيف نعمل',
+    ap1: ['الاكتشاف', 'نتعرّف على العلامة والسوق والجمهور قبل أن نكتب سطراً واحداً.'],
+    ap2: ['الفكرة', 'فكرة واحدة واضحة، ثم سيناريو وستوري بورد بموافقتكم.'],
+    ap3: ['الإنتاج', 'تصوير وتصميم وأنيميشن بفريقنا ومعدّاتنا.'],
+    ap4: ['التسليم', 'كل الصيغ، لكل المنصات، في الموعد المتفق عليه.'],
+    cta: 'ابدأ مشروعك', workLead: 'إعلانات وأفلام علامات تجارية وأفلام مصانع وريلز وفعاليات لعلامات في كوردستان والعراق.'
+  },
+  ku: {
+    heroSub: 'ڕیکلام و بەرهەمئینانا داهێنەرانە · دهۆک، عێراق', t_factory: 'فیلمێ ناساندنا کارگەهێ', n_approach: 'شێوازێ کاری', n_events: 'چالاکی',
+    introK: 'ئەم کینە', intro: 'ئەم ئاژانسەکا ڕیکلام و بەرهەمئینانا داهێنەرانە نە. ئەم کەمپەینان بۆ براندێن عێراقێ و دەرڤەی وێ پلان دکەین، وێنە دگرین، دیزاین دکەین و دگەهینین.',
+    st_brands: 'براند', st_films: 'فیلم و ڕیلز', st_caps: 'بوارێن خزمەتێ', st_langs: 'زمانێن کاری',
+    servicesLead: 'ئاژانسەکا تەمام یا ڕیکلام و بەرهەمئینانێ. ئێک تیم ژ هزرا ئێکێ هەتا دیمەنێ دوماهیێ.',
+    approachT: 'ئەم چەوا کار دکەین',
+    ap1: ['نیاسین', 'بەری ئێک دێڕ بنڤیسین، ئەم براند، بازاڕ و بینەران دنیاسین.'],
+    ap2: ['هزر', 'ئێک هزرا ڕوون، پاشی سیناریۆ و ستۆری بۆرد ب ڕازیبوونا هەوە.'],
+    ap3: ['بەرهەمئینان', 'وێنەگرتن، دیزاین و ئەنیمەیشن ب تیم و ئامیرێن مە.'],
+    ap4: ['گەهاندن', 'هەمی فۆرمات، بۆ هەمی پلاتفۆرمان، ل دەمێ ڕێککەفتی.'],
+    cta: 'پرۆژەیەکێ دەست پێ بکە', workLead: 'ڕیکلام، فیلمێن براندان، فیلمێن کارگەهان، ڕیلز و چالاکی بۆ براندێن کوردستان و عێراقێ.'
+  }
+});

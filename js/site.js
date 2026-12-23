@@ -23,7 +23,14 @@
     lines($('#slogan'), t('slogan'));
     lines($('#filmQuote'), t('filmQuote'));
     lines($('#contactT'), t('contactT'));
-    $$('#svc li').forEach(function (li) { li.textContent = t(li.getAttribute('data-k')); });
+    $$('#svc .svc__row').forEach(function (r, i) {
+      var s = (SVC[lang] || SVC.en)[r.getAttribute('data-k')];
+      $('.svc__title', r).textContent = s[0]; $('.svc__desc', r).textContent = s[1];
+      var ul = $('.svc__items', r); ul.textContent = '';
+      s[2].forEach(function (x) { ul.appendChild(el('li', '', x)); });
+    });
+    $$('#steps li').forEach(function (li, i) { var a = t('ap' + (i + 1)); $('h3', li).textContent = a[0]; $('p', li).textContent = a[1]; });
+    $$('#stats dt').forEach(function (dt) { dt.textContent = t(dt.getAttribute('data-k')); });
     $$('.card').forEach(function (c) {
       var w = c._work;
       $('.card__type', c).textContent = t(w.type);
@@ -212,13 +219,27 @@
       mq.appendChild(s);
     });
   });
-  SERVICES.forEach(function (k) { var li = el('li', 'rv'); li.setAttribute('data-k', k); $('#svc').appendChild(li); });
+  SERVICES.forEach(function (k, i) {
+    var r = el('details', 'svc__row rv'); r.setAttribute('data-k', k);
+    var sm = el('summary', 'svc__head');
+    sm.appendChild(el('span', 'svc__n', pad(i + 1)));
+    sm.appendChild(el('h3', 'svc__title'));
+    sm.appendChild(el('span', 'client__plus'));
+    r.appendChild(sm);
+    var b = el('div', 'svc__body'); b.appendChild(el('p', 'svc__desc')); b.appendChild(el('ul', 'svc__items'));
+    r.appendChild(b); $('#svc').appendChild(r);
+  });
+  for (var si = 1; si <= 4; si++) { var st = el('li', 'rv'); st.appendChild(el('span', 'steps__n', pad(si))); st.appendChild(el('h3')); st.appendChild(el('p')); $('#steps').appendChild(st); }
+  [['st_brands', BRANDS.length], ['st_films', WORKS.length], ['st_caps', SERVICES.length], ['st_langs', 4]].forEach(function (s) {
+    var d = el('div', 'rv'); var dd = el('dd', '', pad(s[1])); var dt = el('dt'); dt.setAttribute('data-k', s[0]);
+    d.appendChild(dd); d.appendChild(dt); $('#stats').appendChild(d);
+  });
   $('#countWork').textContent = $('#countWork2').textContent = pad(WORKS.length);
   $('#countServices').textContent = pad(SERVICES.length);
   $('#countBrands').textContent = pad(BRANDS.length);
 
   /* ---------- Reveal on scroll ---------- */
-  $$('.head, .film__text, .events figure, .about article, .about__art, .band figure, .contact__title, .contact__mail, .contact__art').forEach(function (n) { n.classList.add('rv'); });
+  $$('.head, .intro__text, .film__text, .events figure, .about article, .about__art, .band figure, .contact__title, .contact__mail, .contact__art').forEach(function (n) { n.classList.add('rv'); });
   var rv = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); rv.unobserve(e.target); } });
   }, { rootMargin: '0px 0px -8% 0px' });
