@@ -322,3 +322,8 @@ html[lang="tr"] .card__info { padding-inline-end: 6.5em; }
 .top { transform: translateZ(0); }
 .card img, .card video { transition: opacity .4s; }
 .svc__title, .client__name { transition: none; }
+
+/* Order: work, the agency's own pieces and film, events, then brands and services. */
+.band { padding-top: clamp(72px, 10vw, 150px); }
+.events { padding-bottom: 0; }
+.approach { padding-bottom: clamp(72px, 10vw, 150px); }
