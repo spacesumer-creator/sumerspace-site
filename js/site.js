@@ -87,7 +87,7 @@
     heroType.textContent = t(s.type);
     if (s.ai) heroType.appendChild(el('b', '', t('aiTag')));
     heroCount.textContent = pad(cur + 1) + ' / ' + pad(slides.length);
-    var lb = $('#heroLabel'); lb.textContent = s.title + ' · ' + t(s.type); if (s.ai) lb.appendChild(el('b', '', t('aiTag')));
+    var lb = $('#heroLabel'); lb.textContent = ''; var nm = el('span', '', s.title); nm.lang = 'en'; lb.appendChild(nm); lb.appendChild(document.createTextNode(' · ' + t(s.type))); if (s.ai) lb.appendChild(el('b', '', t('aiTag')));
   }
   function go(i) {
     var n = slides.length; i = (i + n) % n;
