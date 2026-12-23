@@ -353,3 +353,22 @@ html[lang="tr"] .card__info { padding-inline-end: 6.5em; }
 .form__send { display: flex; flex-wrap: wrap; gap: 12px; }
 @media (max-width: 640px) { .form { grid-template-columns: minmax(0, 1fr); } }
 @media (hover: none) { .cta--wa:hover { background: #25d366; } .cta--line:hover { background: transparent; color: var(--cream); } }
+
+/* Phones: the opening clip is shown whole, so its lettering is never cut, and the caption sits below it. */
+@media (max-width: 640px) {
+  .hero { height: calc(75vw + 262px); min-height: 0; }
+  .slide__media { inset: 72px 0 auto 0; height: 75vw; object-fit: contain; }
+  .hero__shade { background: linear-gradient(rgba(4, 8, 14, .6), rgba(4, 8, 14, 0) 72px, rgba(4, 8, 14, 0) calc(100% - 180px), var(--ink) calc(100% - 150px)); }
+  .hero__foot { gap: 4px; }
+  .hero__sub { flex-direction: column; gap: 4px; font-size: 13px; }
+  .hero__meta { justify-content: space-between; gap: 12px; }
+  .hero__count { white-space: nowrap; }
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  .steps li { min-height: 0; }
+  .steps h3 { margin-top: 20px; }
+}
+@media (max-width: 380px) {
+  .top__right { gap: 6px; }
+  .lang button { min-width: 36px; padding: 0 3px; }
+}
+@media (hover: none) { .film__play:hover { background: var(--cream); } }
