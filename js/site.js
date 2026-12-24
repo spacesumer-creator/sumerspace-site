@@ -76,7 +76,7 @@
       var img = el('img', 'slide__media'); img.src = s.src; img.alt = ''; s.node.appendChild(img);
     } else {
       var bg = el('img', 'slide__bg'); bg.src = s.poster; bg.alt = ''; s.node.appendChild(bg);
-      var v = el('video', 'slide__media'); v.muted = true; v.playsInline = true; v.loop = true; v.preload = 'auto';
+      var v = el('video', 'slide__media'); v.muted = true; v.playsInline = true; v.loop = true; v.preload = 'auto'; v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
       v.poster = s.poster; v.src = s.src + (s.start ? '#t=' + s.start : ''); v.setAttribute('aria-hidden', 'true');
       s.node.appendChild(v); s.video = v;
     }
@@ -137,7 +137,7 @@
     var w = c._work; if (w.kind !== 'video' || calm) return;
     if (on) {
       if (!c._v) {
-        var v = el('video'); v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'metadata'; v.src = w.src; v.setAttribute('aria-hidden', 'true');
+        var v = el('video'); v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'metadata'; v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.src = w.src; v.setAttribute('aria-hidden', 'true');
         c.insertBefore(v, $('.card__info', c)); c._v = v;
         v.addEventListener('playing', function () { c.classList.add('is-playing'); });
       }
@@ -178,7 +178,6 @@
     var block = el('details', 'client');
     var sum = el('summary', 'client__name');
     var nm = el('span', '', name); nm.lang = 'en'; sum.appendChild(nm);
-    sum.appendChild(el('sup', '', pad(mine.length)));
     sum.appendChild(el('i', 'client__plus'));
     block.appendChild(sum);
     var body = el('div', 'client__body');
@@ -202,7 +201,7 @@
   function openBox(w) {
     stage.textContent = '';
     var m;
-    if (w.kind === 'video') { m = el('video'); m.controls = true; m.playsInline = true; m.autoplay = true; m.poster = w.poster; m.src = w.src; }
+    if (w.kind === 'video') { m = el('video'); m.controls = true; m.playsInline = true; m.autoplay = true; m.setAttribute('playsinline', ''); m.poster = w.poster; m.src = w.src; }
     else { m = el('img'); m.src = w.src; m.alt = w.client + ', ' + t(w.type); }
     stage.appendChild(m);
     cap.textContent = w.client + ' · ' + t(w.type) + (w.ai ? ' · ' + t('aiTag') : '');
@@ -383,6 +382,18 @@
     $('#opening').addEventListener('click', endOpening);   // a tap skips it
     setTimeout(endOpening, 6000);
   }
+
+  // Phones can refuse to start videos by themselves (Low Power Mode, data saver). The first touch or scroll starts whatever should be playing.
+  function wakeVideos() {
+    $$('video').forEach(function (v) {
+      if (!v.muted || !v.paused || v.closest('.card')) return;
+      var r = v.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight || !r.width) return;
+      if (v.classList.contains('slide__media') && !v.closest('.is-on')) return;
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+    });
+  }
+  if (!calm) ['touchend', 'click'].forEach(function (ev) { document.addEventListener(ev, wakeVideos, { passive: true }); });
 
   requestAnimationFrame(tick);
 })();
