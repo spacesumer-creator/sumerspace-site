@@ -84,10 +84,10 @@ window.WORKS = [
 window.HERO = [
   { title: 'Sumer Space',   type: 't_brandfilm', kind: 'video', src: 'assets/v/sumer-film.mp4',         poster: 'assets/v/sumer-film.jpg', start: 0, ai: true, bare: true },
   { title: 'Kalekim',       type: 't_factory', kind: 'video', src: 'assets/v/kalekim-factory.mp4',    poster: 'assets/v/kalekim-factory.jpg', start: 1 },
-  { title: 'Duhok Store',   type: 't_ad',        kind: 'video', src: 'assets/v/duhok-final3.mp4',       poster: 'assets/v/duhok-final3.jpg', start: 9 },
-  { title: 'Event Management', type: 't_slide', kind: 'video', src: 'assets/v/sumer-slide7.mp4', poster: 'assets/v/sumer-slide7.jpg', start: 0, ai: true, bare: true },
+  { title: 'Kavin Farm',    type: 't_factory', kind: 'video', src: 'assets/v/kavin-factory.mp4',      poster: 'assets/v/kavin-factory.jpg', start: 12 },
   { title: 'VFX Breakdown', type: 't_vfx',       kind: 'video', src: 'assets/v/sumer-vfx.mp4',          poster: 'assets/v/sumer-vfx.jpg', start: 27 },
-  { title: 'Hesniany',      type: 't_ad',        kind: 'video', src: 'assets/v/gozde-chicken.mp4',      poster: 'assets/v/gozde-chicken.jpg', start: 0 }
+  { title: 'Hesniany',      type: 't_ad',        kind: 'video', src: 'assets/v/gozde-chicken.mp4',      poster: 'assets/v/gozde-chicken.jpg', start: 0 },
+  { title: 'Kalekim',       type: 't_event',     kind: 'video', src: 'assets/v/kalekim-usta-duhok.mp4', poster: 'assets/v/kalekim-usta-duhok.jpg', start: 12 }
 ];
 
 // WhatsApp number for the project form. index.html carries the same number in its links.
