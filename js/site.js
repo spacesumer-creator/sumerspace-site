@@ -305,12 +305,64 @@
     document.body.style.overflow = '';
     go(0);
   }
+  /* Particles fly in from all around and settle into the shape of the logo; the solid logo then fades in over them. */
+  function openingParticles() {
+    var cv = $('#openingFx'), mark = $('#openingMark'), ctx = cv.getContext && cv.getContext('2d');
+    if (!ctx || !window.Path2D) return false;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), W = cv.clientWidth, H = cv.clientHeight;
+    var box = mark.getBoundingClientRect(), host = cv.getBoundingClientRect();
+    if (!box.width || !W) return false;
+    cv.width = W * dpr; cv.height = H * dpr;
+    var vb = mark.viewBox.baseVal, k = box.height / vb.height;
+    // Draw the logo small, off screen, and keep the points that fall inside it.
+    var step = Math.max(2.2, box.height / 52), off = document.createElement('canvas');
+    off.width = Math.ceil(box.width); off.height = Math.ceil(box.height);
+    var o = off.getContext('2d');
+    [].forEach.call(mark.querySelectorAll('path'), function (p) {
+      var t = p.transform.baseVal.consolidate(), m = t ? t.matrix : null;
+      o.setTransform(k, 0, 0, k, 0, 0);
+      if (m) o.transform(m.a, m.b, m.c, m.d, m.e, m.f);
+      o.fill(new Path2D(p.getAttribute('d')));
+    });
+    var data = o.getImageData(0, 0, off.width, off.height).data, parts = [];
+    var ox = box.left - host.left, oy = box.top - host.top, far = Math.max(W, H) * .6;
+    for (var y = step / 2; y < off.height; y += step) for (var x = step / 2; x < off.width; x += step) {
+      if (data[((y | 0) * off.width + (x | 0)) * 4 + 3] < 128) continue;
+      var a = Math.random() * Math.PI * 2, r = far * (.35 + Math.random() * .65);
+      parts.push({ tx: ox + x, ty: oy + y, sx: ox + x + Math.cos(a) * r, sy: oy + y + Math.sin(a) * r,
+        d: Math.random() * .45, s: (.7 + Math.random() * 1.1) * step * .42, c: Math.random() < .14, w: Math.random() * 6.283, a: a });
+    }
+    if (!parts.length) return false;
+    var t0 = performance.now(), FLY = 1.15, HOLD = 1.75, END = 2.5;
+    function frame(now) {
+      if (!opening) return;
+      var t = (now - t0) / 1000;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+      var out = t > HOLD ? Math.min(1, (t - HOLD) / (END - HOLD)) : 0;
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i], u = Math.min(1, Math.max(0, (t - p.d) / FLY)), e = 1 - Math.pow(1 - u, 4);
+        var swirl = (1 - e) * 1.1, cs = Math.cos(swirl), sn = Math.sin(swirl), dx = p.sx - p.tx, dy = p.sy - p.ty;
+        var x = p.tx + (dx * cs - dy * sn) * (1 - e) + Math.sin(t * 3 + p.w) * .6 * e;
+        var y = p.ty + (dx * sn + dy * cs) * (1 - e) + Math.cos(t * 2.6 + p.w) * .6 * e;
+        if (out) { x += Math.cos(p.a) * out * out * 26 * (p.c ? 2.2 : 1); y += Math.sin(p.a) * out * out * 26 * (p.c ? 2.2 : 1) - out * 6; }
+        ctx.globalAlpha = Math.min(1, u * 2.2) * (1 - out);
+        ctx.fillStyle = p.c ? '#f3e9d7' : '#ff5811';
+        ctx.fillRect(x - p.s / 2, y - p.s / 2, p.s, p.s);
+      }
+      if (t < END) requestAnimationFrame(frame); else ctx.clearRect(0, 0, W, H);
+    }
+    requestAnimationFrame(frame);
+    return true;
+  }
   if (calm || getComputedStyle($('#opening')).visibility === 'hidden') endOpening();
   else {
+    var fxOk = false;
+    try { fxOk = openingParticles(); } catch (err) { fxOk = false; }
+    if (!fxOk) $('#opening').classList.add('no-fx');
     document.body.style.overflow = 'hidden';
     $('#opening').addEventListener('animationend', function (e) { if (e.target === this) endOpening(); });
     $('#opening').addEventListener('click', endOpening);   // a tap skips it
-    setTimeout(endOpening, 5000);
+    setTimeout(endOpening, 6000);
   }
 
   requestAnimationFrame(tick);

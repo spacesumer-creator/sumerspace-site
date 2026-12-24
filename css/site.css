@@ -383,20 +383,18 @@ html[lang="tr"] .menu__list a { line-height: 1.42; font-size: clamp(34px, min(8.
 }
 
 
-/* Opening. Runs without scripts too, and clears itself at the end. No spinning: reveal, rise, draw, lift. */
-.opening { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; background: radial-gradient(120% 90% at 50% 45%, #0c1826 0%, var(--ink) 62%); touch-action: none; cursor: pointer; animation: openingOut .8s 3.05s cubic-bezier(.76, 0, .24, 1) both; }
-.opening__in { display: grid; justify-items: center; animation: openingFade .35s 2.85s ease-in forwards; }
-.opening__logo { position: relative; clip-path: inset(100% 0 0 0); animation: openingReveal .95s .15s cubic-bezier(.7, 0, .2, 1) forwards; }
-.opening__logo::after { content: ''; position: absolute; inset-inline: -18%; bottom: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--cream) 30%, var(--cream) 70%, transparent); opacity: 0; animation: openingScan .95s .15s cubic-bezier(.7, 0, .2, 1) forwards; }
-.opening__mark { display: block; height: clamp(84px, 13vh, 132px); width: auto; fill: var(--ember); animation: openingSettle 1.4s .15s cubic-bezier(.2, .7, .1, 1) both; }
-.opening__name { margin: clamp(22px, 3.4vh, 36px) 0 0; overflow: hidden; font-family: 'Anton', Impact, sans-serif; text-transform: uppercase; font-size: clamp(34px, 6.2vh, 60px); line-height: 1.15; letter-spacing: .05em; white-space: nowrap; }
-.opening__name span { display: block; animation: openingRise .8s .95s cubic-bezier(.2, .75, .1, 1) both; }
-.opening__rule { display: block; width: clamp(150px, 24vh, 250px); height: 1px; margin: clamp(12px, 1.8vh, 18px) 0; background: var(--ember); transform: scaleX(0); animation: openingDraw .7s 1.45s cubic-bezier(.7, 0, .2, 1) forwards; }
-.opening__tag { margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 500; text-transform: uppercase; font-size: clamp(11px, 1.6vh, 15px); line-height: 1.4; letter-spacing: .42em; margin-inline-end: -.42em; color: rgba(243, 233, 215, .82); white-space: nowrap; animation: openingTag .9s 1.7s cubic-bezier(.2, .7, .1, 1) both; }
-.opening__bar { position: absolute; inset: auto 0 0 0; height: 2px; background: var(--ember); transform: scaleX(0); transform-origin: left; animation: openingBar 2.75s .1s cubic-bezier(.5, 0, .2, 1) forwards; }
-@keyframes openingReveal { to { clip-path: inset(0 0 0 0); } }
-@keyframes openingScan { 0% { bottom: 0; opacity: 0; } 12% { opacity: .9; } 88% { opacity: .9; } 100% { bottom: 100%; opacity: 0; } }
-@keyframes openingSettle { from { transform: scale(1.1); } to { transform: scale(1); } }
+/* Opening. Runs without scripts too, and clears itself at the end. Particles gather into the logo, the name rises, the descriptor settles under it, the panel lifts. */
+.opening { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; background: radial-gradient(120% 90% at 50% 45%, #0c1826 0%, var(--ink) 62%); touch-action: none; cursor: pointer; animation: openingOut .8s 3.7s cubic-bezier(.76, 0, .24, 1) both; }
+.opening__fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.opening__in { position: relative; display: grid; justify-items: center; animation: openingFade .35s 3.5s ease-in forwards; }
+.opening__mark { display: block; height: clamp(96px, 15vh, 150px); width: auto; fill: var(--ember); animation: openingMark .55s 1.45s ease-out both; }
+.opening.no-fx .opening__mark { animation-delay: .2s; }
+.opening__name { margin: clamp(26px, 4vh, 42px) 0 0; overflow: hidden; font-family: 'Anton', Impact, sans-serif; text-transform: uppercase; font-size: min(clamp(38px, 7vh, 68px), 11vw); line-height: 1.15; letter-spacing: .05em; white-space: nowrap; }
+.opening__name span { display: block; animation: openingRise .8s 1.6s cubic-bezier(.2, .75, .1, 1) both; }
+.opening__rule { display: block; width: clamp(150px, 24vh, 250px); height: 1px; margin: clamp(16px, 2.4vh, 24px) 0 clamp(16px, 2.4vh, 24px); background: var(--ember); transform: scaleX(0); animation: openingDraw .7s 2.05s cubic-bezier(.7, 0, .2, 1) forwards; }
+.opening__tag { margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 500; text-transform: uppercase; font-size: min(clamp(13px, 2vh, 19px), 3vw); line-height: 1.4; letter-spacing: .42em; margin-inline-end: -.42em; color: rgba(243, 233, 215, .88); white-space: nowrap; animation: openingTag .9s 2.25s cubic-bezier(.2, .7, .1, 1) both; }
+.opening__bar { position: absolute; inset: auto 0 0 0; height: 2px; background: var(--ember); transform: scaleX(0); transform-origin: left; animation: openingBar 3.4s .1s cubic-bezier(.5, 0, .2, 1) forwards; }
+@keyframes openingMark { from { opacity: 0; } to { opacity: 1; } }
 @keyframes openingRise { from { transform: translateY(105%); } to { transform: translateY(0); } }
 @keyframes openingDraw { to { transform: scaleX(1); } }
 @keyframes openingTag { from { opacity: 0; letter-spacing: .7em; } to { opacity: 1; letter-spacing: .42em; } }

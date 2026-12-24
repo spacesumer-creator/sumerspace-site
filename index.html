@@ -21,17 +21,16 @@
 <link rel="stylesheet" href="css/site.css?v=13">
 </head>
 <body>
-<!-- Opening: the logo is revealed by a light line, the name rises, a rule draws, the descriptor settles, then the panel lifts off the page. -->
+<!-- Opening: particles gather into the logo, the name rises, a rule draws, the descriptor settles under the name, then the panel lifts off the page. -->
 <div class="opening" id="opening" aria-hidden="true" lang="en" dir="ltr">
+  <canvas class="opening__fx" id="openingFx"></canvas>
   <div class="opening__in">
-    <div class="opening__logo">
-      <svg class="opening__mark" viewBox="0 0 142.32 181.02">
+      <svg class="opening__mark" id="openingMark" viewBox="0 0 142.32 181.02">
         <path d="M 62.54 71.15 L 79.78 71.15 L 79.78 108.4 C 79.78 113.29 80.34 118.18 81.5 122.93 C 82.59 127.39 83.84 131.59 85.23 135.46 C 91.92 154.15 100.86 163.62 111.8 163.62 L 113.38 163.62 L 113.38 181.02 L 28.93 181.02 L 28.93 163.62 L 80.32 163.62 C 78.58 161.26 76.92 158.67 75.37 155.87 L 75.19 155.54 C 70.6 147.15 66.87 136.9 64.12 125.06 C 63.05 120.5 62.57 115.95 62.57 111.39 Z"/>
         <path d="M0 62.54H142.31V79.77H0Z M62.54 0H79.78V71.15H62.54Z"/>
         <path d="M62.54 -8.62H79.78V133.69H62.54Z" transform="translate(0 8.62) rotate(45 71.16 62.54)"/>
         <path d="M62.54 -8.62H79.78V133.69H62.54Z" transform="translate(0 8.62) rotate(-45 71.16 62.54)"/>
       </svg>
-    </div>
     <p class="opening__name"><span>Sumer Space</span></p>
     <span class="opening__rule"></span>
     <p class="opening__tag">Advertising &amp; Marketing</p>
