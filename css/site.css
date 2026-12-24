@@ -472,3 +472,5 @@ html[lang] .card .card__info { height: 54px; padding: 8px 0 0; font-size: 12px; 
 .stats.is-rolling .roll__sign { opacity: 1; }
 @media (max-width: 860px) { .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 16px; } }
 @media (max-width: 640px) { .stats { grid-template-columns: 1fr 1fr; gap: 24px 16px; } }
+/* On wide screens the five numbers sit by their own width with equal gaps between them, so the long one does not crowd its neighbour. */
+@media (min-width: 861px) { .stats { display: flex; justify-content: space-between; gap: 0 clamp(14px, 2vw, 32px); } .stats > div { flex: 0 0 auto; } }
