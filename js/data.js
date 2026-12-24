@@ -102,7 +102,7 @@ window.LOGOS = {  // file in assets/l and its height in the strip, in em, then i
 };
 
 // Agency totals shown beside "Who we are". Given by Sumer Space; they cover all work, not only what this page shows.
-window.STATS = { brands: 57, films: 323 };
+window.STATS = { brands: 57, films: 323, designs: 1300 };
 
 window.SERVICES = ['film', 'ads', 'brand', 'social', 'photo', 'post', 'ai', 'events', 'digital'];
 
@@ -255,7 +255,7 @@ window.SVC = {
     wa: 'Message us on WhatsApp', formT: 'Tell us about your project', fName: 'Your name', fNeed: 'What do you need?', fMsg: 'Your message', fSend: 'Send on WhatsApp', fMail: 'Send by email', fHello: 'Hello Sumer Space, I would like to start a project.',
     heroSub: 'Advertising & creative production · Duhok, Iraq', t_factory: 'Factory film', n_approach: 'Approach', n_events: 'Events',
     introK: 'Who we are', intro: 'We are an advertising and creative production agency. We plan, shoot, design and deliver campaigns for brands in Iraq and beyond.',
-    st_brands: 'Brands', st_films: 'Films and reels', st_caps: 'Capabilities', st_langs: 'Working languages',
+    st_brands: 'Brands', st_films: 'Films and reels', st_designs: 'Designs', st_caps: 'Capabilities', st_langs: 'Working languages',
     servicesLead: 'A full-service advertising and production house. One team from the first idea to the final frame.',
     approachT: 'How we work',
     ap1: ['Discover', 'We learn the brand, the market and the audience before we write a line.'],
@@ -269,7 +269,7 @@ window.SVC = {
     wa: 'WhatsApp’tan yaz', formT: 'Projeni anlat', fName: 'Adın', fNeed: 'Neye ihtiyacın var?', fMsg: 'Mesajın', fSend: 'WhatsApp’tan gönder', fMail: 'E-postayla gönder', fHello: 'Merhaba Sumer Space, bir proje başlatmak istiyorum.',
     heroSub: 'Reklam ve kreatif prodüksiyon · Duhok, Irak', t_factory: 'Fabrika tanıtım filmi', n_approach: 'Yaklaşım', n_events: 'Etkinlikler',
     introK: 'Biz kimiz', intro: 'Bir reklam ve kreatif prodüksiyon ajansıyız. Irak’taki ve dünyadaki markalar için kampanyaları planlar, çeker, tasarlar ve teslim ederiz.',
-    st_brands: 'Marka', st_films: 'Film ve reels', st_caps: 'Hizmet alanı', st_langs: 'Çalışma dili',
+    st_brands: 'Marka', st_films: 'Film ve reels', st_designs: 'Tasarım', st_caps: 'Hizmet alanı', st_langs: 'Çalışma dili',
     servicesLead: 'Tam hizmet veren bir reklam ve prodüksiyon evi. İlk fikirden son kareye kadar tek ekip.',
     approachT: 'Nasıl çalışıyoruz',
     ap1: ['Keşif', 'Tek satır yazmadan önce markayı, pazarı ve hedef kitleyi öğreniriz.'],
@@ -283,7 +283,7 @@ window.SVC = {
     wa: 'راسلنا على واتساب', formT: 'أخبرنا عن مشروعك', fName: 'الاسم', fNeed: 'ماذا تحتاج؟', fMsg: 'رسالتك', fSend: 'أرسل عبر واتساب', fMail: 'أرسل بالبريد الإلكتروني', fHello: 'مرحباً Sumer Space، أود أن أبدأ مشروعاً.',
     heroSub: 'إعلان وإنتاج إبداعي · دهوك، العراق', t_factory: 'فيلم تعريفي للمصنع', n_approach: 'أسلوبنا', n_events: 'الفعاليات',
     introK: 'من نحن', intro: 'نحن وكالة إعلان وإنتاج إبداعي. نخطّط ونصوّر ونصمّم وننفّذ الحملات لعلامات تجارية في العراق وخارجه.',
-    st_brands: 'علامة تجارية', st_films: 'أفلام وريلز', st_caps: 'مجالات الخدمة', st_langs: 'لغات العمل',
+    st_brands: 'علامة تجارية', st_films: 'أفلام وريلز', st_designs: 'تصميم', st_caps: 'مجالات الخدمة', st_langs: 'لغات العمل',
     servicesLead: 'وكالة إعلان وإنتاج متكاملة. فريق واحد من الفكرة الأولى إلى اللقطة الأخيرة.',
     approachT: 'كيف نعمل',
     ap1: ['الاكتشاف', 'نتعرّف على العلامة والسوق والجمهور قبل أن نكتب سطراً واحداً.'],
@@ -297,7 +297,7 @@ window.SVC = {
     wa: 'ل واتسئاپێ بنڤیسە', formT: 'بەحسێ پرۆژێ خۆ بۆ مە بکە', fName: 'ناڤێ تە', fNeed: 'تە پێدڤی ب چیە؟', fMsg: 'پەیاما تە', fSend: 'ب واتسئاپێ فرێکە', fMail: 'ب ئیمەیلێ فرێکە', fHello: 'سلاڤ Sumer Space، ئەز دخوازم پرۆژەیەکی دەست پێ بکەم.',
     heroSub: 'ڕیکلام و بەرهەمئینانا داهێنەرانە · دهۆک، عێراق', t_factory: 'فیلمێ ناساندنا کارگەهێ', n_approach: 'شێوازێ کاری', n_events: 'چالاکی',
     introK: 'ئەم کینە', intro: 'ئەم ئاژانسەکا ڕیکلام و بەرهەمئینانا داهێنەرانە نە. ئەم کەمپەینان بۆ براندێن عێراقێ و دەرڤەی وێ پلان دکەین، وێنە دگرین، دیزاین دکەین و دگەهینین.',
-    st_brands: 'براند', st_films: 'فیلم و ڕیلز', st_caps: 'بوارێن خزمەتێ', st_langs: 'زمانێن کاری',
+    st_brands: 'براند', st_films: 'فیلم و ڕیلز', st_designs: 'دیزاین', st_caps: 'بوارێن خزمەتێ', st_langs: 'زمانێن کاری',
     servicesLead: 'ئاژانسەکا تەمام یا ڕیکلام و بەرهەمئینانێ. ئێک تیم ژ هزرا ئێکێ هەتا دیمەنێ دوماهیێ.',
     approachT: 'ئەم چەوا کار دکەین',
     ap1: ['نیاسین', 'بەری ئێک دێڕ بنڤیسین، ئەم براند، بازاڕ و بینەران دنیاسین.'],

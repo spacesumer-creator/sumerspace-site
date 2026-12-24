@@ -252,6 +252,7 @@
   function rollNumber(value) {
     var dd = el('dd'); dd.appendChild(el('span', 'sr', value));
     value.split('').forEach(function (ch, i) {
+      if (!/\d/.test(ch)) { var sign = el('span', 'roll__sign', ch); sign.setAttribute('aria-hidden', 'true'); dd.appendChild(sign); return; }
       var win = el('span', 'roll'), col = el('span', 'roll__col'), steps = 10 * (i + 1) + Number(ch);
       win.setAttribute('aria-hidden', 'true');
       for (var n = 0; n <= steps; n++) col.appendChild(el('i', '', String(n % 10)));
@@ -260,8 +261,8 @@
     });
     return dd;
   }
-  [['st_brands', STATS.brands], ['st_films', STATS.films], ['st_caps', SERVICES.length], ['st_langs', 4]].forEach(function (s) {
-    var d = el('div', 'rv'); var dd = rollNumber(pad(s[1])); var dt = el('dt'); dt.setAttribute('data-k', s[0]);
+  [['st_brands', STATS.brands], ['st_films', STATS.films], ['st_designs', STATS.designs, '+'], ['st_caps', SERVICES.length], ['st_langs', 4]].forEach(function (s) {
+    var d = el('div', 'rv'); var dd = rollNumber(pad(s[1]) + (s[2] || '')); var dt = el('dt'); dt.setAttribute('data-k', s[0]);
     d.appendChild(dd); d.appendChild(dt); $('#stats').appendChild(d);
   });
   new IntersectionObserver(function (en) {
