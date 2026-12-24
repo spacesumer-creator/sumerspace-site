@@ -486,3 +486,5 @@ html[dir="rtl"] .slogan { direction: rtl; justify-content: flex-start; font-fami
 
 /* Brand film: always shown whole, never cropped, on every screen. */
 .film video, html[lang] .film video { display: block; width: 100%; height: auto; max-height: none; aspect-ratio: 16 / 9; object-fit: contain; }
+/* The film is 4:3. Keep that shape, fit it inside the screen height and centre it. */
+.film video, html[lang] .film video { aspect-ratio: 4 / 3; width: auto; max-width: 100%; height: auto; max-height: 86vh; margin-inline: auto; object-fit: contain; background: transparent; }
