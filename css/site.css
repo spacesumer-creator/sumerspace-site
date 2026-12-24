@@ -480,3 +480,6 @@ html[lang] .card .card__info { height: 54px; padding: 8px 0 0; font-size: 12px; 
 .form__via[hidden] { display: none; }
 .form__via a, .form__via button { font: inherit; font-size: 14px; font-weight: 600; color: var(--cream); background: transparent; padding: 9px 16px; border: 1px solid rgba(243, 233, 215, .4); border-radius: 99px; cursor: pointer; text-decoration: none; }
 .form__via a:hover, .form__via button:hover { background: var(--cream); color: var(--ink); }
+
+/* Translated slogan in Arabic and Kurdish: right-to-left, in the Arabic face. */
+html[dir="rtl"] .slogan { direction: rtl; justify-content: flex-start; font-family: "Noto Kufi Arabic", sans-serif; font-weight: 800; letter-spacing: 0; text-transform: none; line-height: 1.5; }
