@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=19">
+<link rel="stylesheet" href="css/site.css?v=20">
 </head>
 <body>
 <!-- Opening: particles gather into the logo, the name rises, a rule draws, the descriptor settles under the name, then the panel lifts off the page. -->
@@ -52,7 +52,7 @@
       <button type="button" data-lang="ar" lang="ar">عربي</button>
       <button type="button" data-lang="ku" lang="ku">کوردی</button>
     </div>
-    <a class="cta cta--top" href="mailto:info@sumerspace.com?subject=New%20project" data-i18n="cta">Start a project</a>
+    <a class="cta cta--top" href="#form" data-start data-i18n="cta">Start a project</a>
     <a class="wa-top" href="https://wa.me/9647508770038" target="_blank" rel="noopener" data-i18n-aria="wa" aria-label="Message us on WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.2z"/><path d="M9 8.5c-.5 2.5 3.5 6.8 6.5 6.5l1-1.5-2-1.300-1 .8c-1-.5-1.8-1.300-2.300-2.300l.8-1L10.700 7.700z" fill="currentColor" stroke="none"/></svg></a>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
       <span class="menu-btn__label" data-i18n="menu">Menu</span>
@@ -170,7 +170,7 @@
       <a class="contact__mail" href="mailto:info@sumerspace.com" dir="ltr">info@sumerspace.com</a>
       <a class="contact__tel" href="tel:+9647508770038" dir="ltr">+964 750 877 0038</a>
       <p class="contact__cta">
-        <a class="cta cta--big" href="mailto:info@sumerspace.com?subject=New%20project" data-i18n="cta">Start a project</a>
+        <a class="cta cta--big" href="#form" data-start data-i18n="cta">Start a project</a>
       </p>
     </div>
     <form class="form" id="form">
@@ -181,6 +181,13 @@
       <div class="form__send form__wide">
         <button class="cta cta--wa" type="submit" value="wa" data-i18n="fSend">Send on WhatsApp</button>
         <button class="cta cta--line" type="submit" value="mail" data-i18n="fMail">Send by email</button>
+      </div>
+      <div class="form__via form__wide" id="formVia" hidden>
+        <span data-i18n="fVia">Send your message with:</span>
+        <a id="viaGmail" target="_blank" rel="noopener">Gmail</a>
+        <a id="viaOutlook" target="_blank" rel="noopener">Outlook</a>
+        <a id="viaApp" data-i18n="fApp">Mail app</a>
+        <button type="button" id="viaCopy" data-i18n="fCopy">Copy message</button>
       </div>
     </form>
   </div>
@@ -202,7 +209,7 @@
   <p class="box__cap" id="boxCap"></p>
 </dialog>
 
-<script src="js/data.js?v=19"></script>
-<script src="js/site.js?v=19"></script>
+<script src="js/data.js?v=20"></script>
+<script src="js/site.js?v=20"></script>
 </body>
 </html>

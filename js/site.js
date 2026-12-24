@@ -275,11 +275,29 @@
 
   /* ---------- Project form: opens WhatsApp or email with the message already written ---------- */
   SERVICES.forEach(function (k) { var o = el('option'); o.setAttribute('data-k', k); $('#formNeed').appendChild(o); });
+  $$('[data-start]').forEach(function (a) { a.addEventListener('click', function (e) {
+    e.preventDefault();
+    $('#form').scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
+    setTimeout(function () { $('#form').elements.who.focus({ preventScroll: true }); }, 700);
+  }); });
   $('#form').addEventListener('submit', function (e) {
     e.preventDefault();
     var f = e.target.elements, who = f.who.value.trim(), need = f.need.options[f.need.selectedIndex].textContent;
     var text = [t('fHello'), '', t('fName') + ': ' + who, t('fNeed') + ' ' + need, '', f.msg.value.trim()].join('\n');
-    if (e.submitter && e.submitter.value === 'mail') location.href = 'mailto:info@sumerspace.com?subject=' + encodeURIComponent(need + ' - ' + who) + '&body=' + encodeURIComponent(text);
+    if (e.submitter && e.submitter.value === 'mail') {
+      // Not every computer has a mail program, so offer the web mailboxes too instead of relying on mailto alone.
+      var to = 'info@sumerspace.com', su = encodeURIComponent(need + ' - ' + who), bo = encodeURIComponent(text);
+      $('#viaGmail').href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + to + '&su=' + su + '&body=' + bo;
+      $('#viaOutlook').href = 'https://outlook.live.com/mail/0/deeplink/compose?to=' + to + '&subject=' + su + '&body=' + bo;
+      $('#viaApp').href = 'mailto:' + to + '?subject=' + su + '&body=' + bo;
+      $('#viaCopy').onclick = function () {
+        var done = function () { $('#viaCopy').textContent = t('fCopied'); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(to + '\n\n' + text).then(done, function () {});
+      };
+      $('#viaCopy').textContent = t('fCopy');
+      $('#formVia').hidden = false;
+      $('#formVia').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
     else window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
   });
 

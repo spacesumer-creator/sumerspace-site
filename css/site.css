@@ -474,3 +474,9 @@ html[lang] .card .card__info { height: 54px; padding: 8px 0 0; font-size: 12px; 
 @media (max-width: 640px) { .stats { grid-template-columns: 1fr 1fr; gap: 24px 16px; } }
 /* On wide screens the five numbers sit by their own width with equal gaps between them, so the long one does not crowd its neighbour. */
 @media (min-width: 861px) { .stats { display: flex; justify-content: space-between; gap: 0 clamp(14px, 2vw, 32px); } .stats > div { flex: 0 0 auto; } }
+
+/* Email choices under the project form. */
+.form__via { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; font-size: 14px; color: var(--dim); }
+.form__via[hidden] { display: none; }
+.form__via a, .form__via button { font: inherit; font-size: 14px; font-weight: 600; color: var(--cream); background: transparent; padding: 9px 16px; border: 1px solid rgba(243, 233, 215, .4); border-radius: 99px; cursor: pointer; text-decoration: none; }
+.form__via a:hover, .form__via button:hover { background: var(--cream); color: var(--ink); }
