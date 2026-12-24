@@ -71,7 +71,10 @@ window.WORKS = [
   { id: 'rs-slide4', client: 'RS Store', kind: 'video', shape: 'tall', type: 't_slide', src: 'assets/v/rs-slide4.mp4', poster: 'assets/v/rs-slide4.jpg' },
   { id: 'rs-video2', client: 'RS Store', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/rs-video2.mp4', poster: 'assets/v/rs-video2.jpg' },
   { id: 'hasniani-sausage', client: 'Hesniany', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/hasniani-sausage.mp4', poster: 'assets/v/hasniani-sausage.jpg' },
+  { id: 'hesniany-burger', client: 'Hesniany', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/hesniany-burger.mp4', poster: 'assets/v/hesniany-burger.jpg' },
   { id: 'gozde-chicken', client: 'Hesniany', kind: 'video', shape: 'wide', type: 't_ad', src: 'assets/v/gozde-chicken.mp4', poster: 'assets/v/gozde-chicken.jpg' },
+  { id: 'kavin-factory', client: 'Kavin Farm', kind: 'video', shape: 'wide', type: 't_factory', src: 'assets/v/kavin-factory.mp4', poster: 'assets/v/kavin-factory.jpg' },
+  { id: 'kavin-school1', client: 'Kavin Farm', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/kavin-school1.mp4', poster: 'assets/v/kavin-school1.jpg' },
   { id: 'kavin-school2', client: 'Kavin Farm', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/kavin-school2.mp4', poster: 'assets/v/kavin-school2.jpg' },
   { id: 'duhok-academy', client: 'Duhok Academy', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/duhok-academy.mp4', poster: 'assets/v/duhok-academy.jpg' }
 ];
