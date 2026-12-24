@@ -460,3 +460,14 @@ html[lang] .card .card__info { height: 54px; padding: 8px 0 0; font-size: 12px; 
 .card--post::before { padding-top: 125%; }
 .row--post { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 @media (max-width: 640px) { .row--post { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Services: a large (not giant) heading, compact numbered rows. */
+.services .display, html[lang] .services .display { font-size: clamp(44px, 7vw, 108px); }
+.svc__title, html[lang] .svc__title { font-size: clamp(19px, 2vw, 30px); }
+.svc__head { padding: clamp(13px, 1.3vw, 19px) 0; grid-template-columns: 44px minmax(0, 1fr) auto; }
+.svc__n { font-size: 12px; }
+.svc__body { padding-inline-start: calc(44px + clamp(12px, 2vw, 32px)); padding-bottom: clamp(18px, 2vw, 28px); }
+.svc__desc { font-size: clamp(15px, 1.25vw, 19px); margin-bottom: 14px; }
+.svc__items li { font-size: 13px; padding: 7px 13px; }
+@media (max-width: 760px) { .svc__head { grid-template-columns: 32px minmax(0, 1fr) auto; } .svc__body { padding-inline-start: 0; } }
+.svc__head .client__plus { transform: scale(.6); transform-origin: right center; } html[dir="rtl"] .svc__head .client__plus { transform-origin: left center; }
