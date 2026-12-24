@@ -260,7 +260,7 @@
     });
     return dd;
   }
-  [['st_brands', STATS.brands, '+'], ['st_films', STATS.films, '+'], ['st_designs', STATS.designs, '+'], ['st_caps', SERVICES.length], ['st_langs', 4]].forEach(function (s) {
+  [['st_years', STATS.years], ['st_brands', STATS.brands, '+'], ['st_films', STATS.films, '+'], ['st_designs', STATS.designs, '+'], ['st_caps', SERVICES.length], ['st_langs', 4]].forEach(function (s) {
     var d = el('div', 'rv'); var dd = rollNumber(pad(s[1]) + (s[2] || '')); var dt = el('dt'); dt.setAttribute('data-k', s[0]);
     d.appendChild(dd); d.appendChild(dt); $('#stats').appendChild(d);
   });
