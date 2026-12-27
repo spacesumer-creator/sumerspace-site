@@ -78,6 +78,7 @@
       var bg = el('img', 'slide__bg'); bg.src = s.poster; bg.alt = ''; s.node.appendChild(bg);
       var v = el('video', 'slide__media'); v.muted = true; v.playsInline = true; v.loop = true; v.preload = 'auto'; v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
       v.poster = s.poster; v.src = s.src + (s.start ? '#t=' + s.start : ''); v.setAttribute('aria-hidden', 'true');
+      if (s.pos) { v.style.objectPosition = s.pos; bg.style.objectPosition = s.pos; }
       s.node.appendChild(v); s.video = v;
     }
   }

@@ -87,7 +87,7 @@ window.HERO = [
   { title: 'Kalekim',       type: 't_factory', kind: 'video', src: 'assets/v/kalekim-factory.mp4',    poster: 'assets/v/kalekim-factory.jpg', start: 1 },
   { title: 'VFX Breakdown', type: 't_vfx',       kind: 'video', src: 'assets/v/sumer-vfx.mp4',          poster: 'assets/v/sumer-vfx.jpg', start: 27 },
   { title: 'Hesniany',      type: 't_ad',        kind: 'video', src: 'assets/v/gozde-chicken.mp4',      poster: 'assets/v/gozde-chicken.jpg', start: 0 },
-  { title: 'ILO',           type: 't_project',   kind: 'video', src: 'assets/v/ilo-prospect.mp4', poster: 'assets/v/ilo-prospect.jpg', start: 36 },
+  { title: 'ILO',           type: 't_project',   kind: 'video', src: 'assets/v/ilo-prospect.mp4', poster: 'assets/v/ilo-prospect.jpg', start: 36, pos: 'left top' },
   { title: 'Kalekim',       type: 't_event',     kind: 'video', src: 'assets/v/sumer-slide1.mp4',       poster: 'assets/v/sumer-slide1.jpg', start: 0, ai: true, bare: true }
 ];
 
