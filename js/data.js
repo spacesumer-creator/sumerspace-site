@@ -76,7 +76,8 @@ window.WORKS = [
   { id: 'kavin-factory', client: 'Kavin Farm', kind: 'video', shape: 'wide', type: 't_factory', src: 'assets/v/kavin-factory.mp4', poster: 'assets/v/kavin-factory.jpg' },
   { id: 'kavin-school1', client: 'Kavin Farm', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/kavin-school1.mp4', poster: 'assets/v/kavin-school1.jpg' },
   { id: 'kavin-school2', client: 'Kavin Farm', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/kavin-school2.mp4', poster: 'assets/v/kavin-school2.jpg' },
-  { id: 'duhok-academy', client: 'Duhok Academy', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/duhok-academy.mp4', poster: 'assets/v/duhok-academy.jpg' }
+  { id: 'duhok-academy', client: 'Duhok Academy', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/duhok-academy.mp4', poster: 'assets/v/duhok-academy.jpg' },
+  { id: 'ilo-prospect', client: 'ILO', kind: 'video', shape: 'wide', type: 't_project', src: 'assets/v/ilo-prospect.mp4', poster: 'assets/v/ilo-prospect.jpg' }
 ];
 
 // Opening slides. Horizontal media only: no vertical clips on the opening screen.
@@ -86,7 +87,7 @@ window.HERO = [
   { title: 'Kalekim',       type: 't_factory', kind: 'video', src: 'assets/v/kalekim-factory.mp4',    poster: 'assets/v/kalekim-factory.jpg', start: 1 },
   { title: 'VFX Breakdown', type: 't_vfx',       kind: 'video', src: 'assets/v/sumer-vfx.mp4',          poster: 'assets/v/sumer-vfx.jpg', start: 27 },
   { title: 'Hesniany',      type: 't_ad',        kind: 'video', src: 'assets/v/gozde-chicken.mp4',      poster: 'assets/v/gozde-chicken.jpg', start: 0 },
-  { title: 'Kalekim',       type: 't_event',     kind: 'video', src: 'assets/v/kalekim-usta-duhok.mp4', poster: 'assets/v/kalekim-usta-duhok.jpg', start: 12 },
+  { title: 'ILO',           type: 't_project',   kind: 'video', src: 'assets/v/ilo-prospect.mp4', poster: 'assets/v/ilo-prospect.jpg', start: 36 },
   { title: 'Kalekim',       type: 't_event',     kind: 'video', src: 'assets/v/sumer-slide1.mp4',       poster: 'assets/v/sumer-slide1.jpg', start: 0, ai: true, bare: true }
 ];
 
@@ -114,7 +115,7 @@ window.I18N = {
     slogan: ['Origins', 'Vision', 'Impact'], heroSub: 'Creative agency · Duhok, Iraq', scroll: 'Scroll',
     workLead: 'Films, reels, launches and events for brands across Kurdistan and Iraq.',
     f_wide: 'Horizontal', f_tall: 'Vertical', f_post: 'Design', aiTag: 'AI', play: 'Play', open: 'Open',
-    t_reel: 'Reel', t_film: 'Product film', t_event: 'Event management', t_post: 'Post design', t_brandfilm: 'Brand film', t_ad: 'Commercial', t_vfx: 'VFX', t_slide: 'Slide', watch: 'Watch with sound',
+    t_reel: 'Reel', t_film: 'Product film', t_project: 'Project film', t_event: 'Event management', t_post: 'Post design', t_brandfilm: 'Brand film', t_ad: 'Commercial', t_vfx: 'VFX', t_slide: 'Slide', watch: 'Watch with sound',
     brandsLead: 'Brands we work with',
     servicesLead: 'One team from the first idea to the final frame.',
     s_brand: 'Brand identity', s_social: 'Social media management', s_video: 'Video production', s_photo: 'Photography',
@@ -137,7 +138,7 @@ window.I18N = {
     slogan: ['Kökler', 'Vizyon', 'Etki'], heroSub: 'Kreatif ajans · Duhok, Irak', scroll: 'Kaydır',
     workLead: 'Kürdistan ve Irak’taki markalar için filmler, reels’ler, lansmanlar ve etkinlikler.',
     f_wide: 'Yatay', f_tall: 'Dikey', f_post: 'Tasarım', aiTag: 'Yapay zekâ', play: 'Oynat', open: 'Aç',
-    t_reel: 'Reels', t_film: 'Ürün filmi', t_event: 'Etkinlik yönetimi', t_post: 'Post tasarımı', t_brandfilm: 'Tanıtım filmi', t_ad: 'Reklam filmi', t_vfx: 'VFX', t_slide: 'Slayt', watch: 'Sesli izle',
+    t_reel: 'Reels', t_film: 'Ürün filmi', t_project: 'Proje filmi', t_event: 'Etkinlik yönetimi', t_post: 'Post tasarımı', t_brandfilm: 'Tanıtım filmi', t_ad: 'Reklam filmi', t_vfx: 'VFX', t_slide: 'Slayt', watch: 'Sesli izle',
     brandsLead: 'Çalıştığımız markalar',
     servicesLead: 'İlk fikirden son kareye kadar tek ekip.',
     s_brand: 'Marka kimliği', s_social: 'Sosyal medya yönetimi', s_video: 'Video prodüksiyon', s_photo: 'Fotoğraf',
@@ -160,7 +161,7 @@ window.I18N = {
     slogan: ['الجذور', 'الرؤية', 'الأثر'], heroSub: 'وكالة إبداعية · دهوك، العراق', scroll: 'مرّر',
     workLead: 'أفلام ومقاطع ريلز وحملات إطلاق وفعاليات لعلامات في كوردستان والعراق.',
     f_wide: 'أفقي', f_tall: 'عمودي', f_post: 'تصميم', aiTag: 'ذكاء اصطناعي', play: 'تشغيل', open: 'فتح',
-    t_reel: 'ريلز', t_film: 'فيلم منتج', t_event: 'إدارة الفعاليات', t_post: 'تصميم منشور', t_brandfilm: 'فيلم تعريفي', t_ad: 'فيلم إعلاني', t_vfx: 'VFX', t_slide: 'سلايد', watch: 'شاهد مع الصوت',
+    t_reel: 'ريلز', t_film: 'فيلم منتج', t_project: 'فيلم مشروع', t_event: 'إدارة الفعاليات', t_post: 'تصميم منشور', t_brandfilm: 'فيلم تعريفي', t_ad: 'فيلم إعلاني', t_vfx: 'VFX', t_slide: 'سلايد', watch: 'شاهد مع الصوت',
     brandsLead: 'علامات نعمل معها',
     servicesLead: 'فريق واحد من الفكرة الأولى إلى اللقطة الأخيرة.',
     s_brand: 'الهوية البصرية', s_social: 'إدارة وسائل التواصل', s_video: 'إنتاج الفيديو', s_photo: 'التصوير الفوتوغرافي',
@@ -183,7 +184,7 @@ window.I18N = {
     slogan: ['بنیات', 'دیتن', 'کارتێکرن'], heroSub: 'ئاژانسا داهێنانێ · دهۆک، عێراق', scroll: 'بۆ خوارێ',
     workLead: 'فیلم، ڕیلز، دەستپێکرن و چالاکی بۆ براندێن کوردستان و عێراقێ.',
     f_wide: 'ئاسۆیی', f_tall: 'ستوونی', f_post: 'دیزاین', aiTag: 'ژیریا دەستکرد', play: 'لێدان', open: 'ڤەکرن',
-    t_reel: 'ڕیلز', t_film: 'فیلمێ بەرهەمی', t_event: 'ڕێڤەبرنا چالاکیان', t_post: 'دیزاینا پۆستی', t_brandfilm: 'فیلمێ ناساندنێ', t_ad: 'فیلمێ ڕیکلامێ', t_vfx: 'VFX', t_slide: 'سلاید', watch: 'ب دەنگ ببینە',
+    t_reel: 'ڕیلز', t_film: 'فیلمێ بەرهەمی', t_project: 'فیلمێ پرۆژەی', t_event: 'ڕێڤەبرنا چالاکیان', t_post: 'دیزاینا پۆستی', t_brandfilm: 'فیلمێ ناساندنێ', t_ad: 'فیلمێ ڕیکلامێ', t_vfx: 'VFX', t_slide: 'سلاید', watch: 'ب دەنگ ببینە',
     brandsLead: 'ئەو براندێن ئەم دگەل کار دکەین',
     servicesLead: 'ئێک تیم ژ هزرا ئێکێ هەتا دیمەنێ دوماهیێ.',
     s_brand: 'ناسنامەیا براندی', s_social: 'ڕێڤەبرنا سۆشیال میدیایێ', s_video: 'بەرهەمئینانا ڤیدیۆیێ', s_photo: 'وێنەگرتن',
