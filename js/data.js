@@ -120,7 +120,7 @@ window.I18N = {
     visionT: 'Vision', visionP: 'A space in Duhok made for making. Craft, culture and community under one roof, shaped around the people who will fill it.',
     impactT: 'Impact', impactP: 'Built to outlast us. Every workshop, project and conversation here is meant to leave the city better than we found it.',
     contactT: ['Your next idea', 'starts here.'], contactLead: 'From the first civilization to your next idea.',
-    place: 'Duhok, Iraq', map: 'Find us on the map', rights: 'All rights reserved.', certK: 'Certified', certName: 'AI Creation: First Steps certificate', certView: 'View certificate', certVideo: 'Watch creator card', certCard: 'Creator card'
+    place: 'Duhok, Iraq', map: 'Find us on the map', rights: 'All rights reserved.', filming: 'Filming in Kurdistan?', certK: 'Certified', certName: 'AI Creation: First Steps certificate', certView: 'View certificate', certVideo: 'Watch creator card', certCard: 'Creator card'
   },
   tr: {
     title: 'SUMER SPACE | Kreatif ajans, Duhok',
@@ -143,7 +143,7 @@ window.I18N = {
     visionT: 'Vizyon', visionP: 'Duhok’ta üretmek için kurulmuş bir mekân. Zanaat, kültür ve topluluk tek çatı altında; onu dolduracak insanlara göre biçimlendi.',
     impactT: 'Etki', impactP: 'Bizden sonra da kalsın diye kuruldu. Buradaki her atölye, proje ve sohbet, şehri bulduğumuzdan daha iyi bırakmak için.',
     contactT: ['Bir sonraki fikrin', 'burada başlıyor.'], contactLead: 'İlk medeniyetten senin bir sonraki fikrine.',
-    place: 'Duhok, Irak', map: 'Haritada bul', rights: 'Tüm hakları saklıdır.', certK: 'Sertifikalı', certName: 'AI Creation: First Steps sertifikası', certView: 'Sertifikayı gör', certVideo: 'Creator kartını izle', certCard: 'Creator kartı'
+    place: 'Duhok, Irak', map: 'Haritada bul', rights: 'Tüm hakları saklıdır.', filming: 'Kürdistan’da çekim mi?', certK: 'Sertifikalı', certName: 'AI Creation: First Steps sertifikası', certView: 'Sertifikayı gör', certVideo: 'Creator kartını izle', certCard: 'Creator kartı'
   },
   ar: {
     title: 'SUMER SPACE | وكالة إبداعية، دهوك',
@@ -166,7 +166,7 @@ window.I18N = {
     visionT: 'الرؤية', visionP: 'مساحة في دهوك وُجدت للصناعة والإبداع. الحِرفة والثقافة والمجتمع تحت سقف واحد، صُمّمت حول الناس الذين سيملؤونها.',
     impactT: 'الأثر', impactP: 'بُنيت لتبقى بعدنا. كل ورشة ومشروع وحوار هنا غايته أن نترك المدينة أفضل مما وجدناها.',
     contactT: ['فكرتك القادمة', 'تبدأ من هنا.'], contactLead: 'من أول حضارة إلى فكرتك القادمة.',
-    place: 'دهوك، العراق', map: 'موقعنا على الخريطة', rights: 'جميع الحقوق محفوظة.', certK: 'شهادة معتمدة', certName: 'شهادة AI Creation: First Steps', certView: 'عرض الشهادة', certVideo: 'شاهد بطاقة المبدع', certCard: 'بطاقة المبدع'
+    place: 'دهوك، العراق', map: 'موقعنا على الخريطة', rights: 'جميع الحقوق محفوظة.', filming: 'تصوير في كردستان؟', certK: 'شهادة معتمدة', certName: 'شهادة AI Creation: First Steps', certView: 'عرض الشهادة', certVideo: 'شاهد بطاقة المبدع', certCard: 'بطاقة المبدع'
   },
   ku: {
     title: 'SUMER SPACE | ئاژانسا داهێنانێ، دهۆک',
@@ -189,7 +189,7 @@ window.I18N = {
     visionT: 'دیتن', visionP: 'جهەک ل دهۆکێ بۆ چێکرن و داهێنانێ. پیشە، کەلتوور و جڤاک ل بن ئێک بانی، ل دۆر وان کەسان هاتیە دروستکرن یێن دێ وی تژی کەن.',
     impactT: 'کارتێکرن', impactP: 'هاتیە ئاڤاکرن دا پشتی مە ژی بمینیت. هەر وۆرکشۆپەک، پرۆژەیەک و دانوستاندنەک ل ڤێرێ بۆ هندێ یە کو باژێری باشتر بهێلین ژ وێ چەندا مە دیتی.',
     contactT: ['هزرا تە یا داهاتی', 'ل ڤێرێ دەست پێ دکەت.'], contactLead: 'ژ ئێکەمین شارستانیێ هەتا هزرا تە یا داهاتی.',
-    place: 'دهۆک، عێراق', map: 'مە ل سەر نەخشەی ببینە', rights: 'هەمی ماف دپاراستینە.', certK: 'بڕوانامە', certName: 'بڕوانامەیا AI Creation: First Steps', certView: 'بڕوانامێ ببینە', certVideo: 'کارتا داهێنەری ببینە', certCard: 'کارتا داهێنەری'
+    place: 'دهۆک، عێراق', map: 'مە ل سەر نەخشەی ببینە', rights: 'هەمی ماف دپاراستینە.', filming: 'ل کوردستانێ وێنەگرتن؟', certK: 'بڕوانامە', certName: 'بڕوانامەیا AI Creation: First Steps', certView: 'بڕوانامێ ببینە', certVideo: 'کارتا داهێنەری ببینە', certCard: 'کارتا داهێنەری'
   }
 };
 
