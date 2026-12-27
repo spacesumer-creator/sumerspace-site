@@ -32,6 +32,7 @@ window.WORKS = [
   { id: 'bayer-jacket', client: 'Bayer Shoes', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/bayer-jacket.mp4', poster: 'assets/v/bayer-jacket.jpg' },
   { id: 'bayer-snow', client: 'Bayer Shoes', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/bayer-snow.mp4', poster: 'assets/v/bayer-snow.jpg' },
   { id: 'bayer-snow-women', client: 'Bayer Shoes', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/bayer-snow-women.mp4', poster: 'assets/v/bayer-snow-women.jpg' },
+  { id: 'bayer-discount', client: 'Bayer Shoes', kind: 'video', shape: 'tall', type: 't_ad', src: 'assets/v/bayer-discount.mp4', poster: 'assets/v/bayer-discount.jpg' },
   { id: 'bayer-women', client: 'Bayer Shoes', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/bayer-women.mp4', poster: 'assets/v/bayer-women.jpg' },
   { id: 'bayer-reel2', client: 'Bayer Shoes', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/bayer-reel2.mp4', poster: 'assets/v/bayer-reel2.jpg' },
   { id: 'bayer-slide1', client: 'Bayer Shoes', kind: 'video', shape: 'tall', type: 't_slide', src: 'assets/v/bayer-slide1.mp4', poster: 'assets/v/bayer-slide1.jpg' },
