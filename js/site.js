@@ -211,6 +211,7 @@
   box.addEventListener('close', function () { stage.textContent = ''; });
   $('#boxClose').addEventListener('click', closeBox);
   box.addEventListener('click', function (e) { if (e.target === box || e.target === stage) closeBox(); });
+  $('#cert').addEventListener('click', function () { openBox({ kind: 'image', src: 'assets/higgsfield-certificate.jpg', client: 'Higgsfield Academy', type: 'certName' }); });
 
   /* ---------- Brand film ---------- */
   var filmV = $('#filmVideo');

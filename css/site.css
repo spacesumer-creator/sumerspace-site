@@ -488,3 +488,16 @@ html[dir="rtl"] .slogan { direction: rtl; justify-content: flex-start; font-fami
 .film video, html[lang] .film video { display: block; width: 100%; height: auto; max-height: none; aspect-ratio: 16 / 9; object-fit: contain; }
 /* The film is 4:3. Keep that shape, fit it inside the screen height and centre it. */
 .film video, html[lang] .film video { aspect-ratio: 4 / 3; width: auto; max-width: 100%; height: auto; max-height: 86vh; margin-inline: auto; object-fit: contain; background: transparent; }
+
+/* Certificate badge above the footer line: small card, opens the full certificate */
+.cert { display: flex; align-items: center; gap: 18px; width: fit-content; max-width: 100%; margin: 0 0 22px; padding: 10px 22px 10px 10px; background: rgba(243, 233, 215, .04); border: 1px solid var(--line); border-radius: 14px; color: var(--cream); font: inherit; text-align: start; cursor: pointer; transition: border-color .3s, background .3s, transform .3s; }
+html[dir="rtl"] .cert { padding: 10px 10px 10px 22px; }
+.cert:hover, .cert:focus-visible { border-color: var(--ember); background: rgba(243, 233, 215, .07); transform: translateY(-2px); }
+.cert img { width: 132px; height: auto; border-radius: 8px; display: block; flex: none; }
+.cert__txt { display: grid; gap: 4px; min-width: 0; }
+.cert__k { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--ember); }
+html[dir="rtl"] .cert__k { letter-spacing: 0; font-size: 13px; }
+.cert__name { font-size: 15px; font-weight: 600; line-height: 1.3; }
+.cert__view { font-size: 13px; color: var(--dim); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 640px) { .cert { width: 100%; gap: 14px; padding-inline-end: 14px; } .cert img { width: 104px; } .cert__name { font-size: 14px; } }
+@media (prefers-reduced-motion: reduce) { .cert { transition: none; } .cert:hover { transform: none; } }
