@@ -128,7 +128,7 @@ window.I18N = {
     visionT: 'Vision', visionP: 'A space in Duhok made for making. Craft, culture and community under one roof, shaped around the people who will fill it.',
     impactT: 'Impact', impactP: 'Built to outlast us. Every workshop, project and conversation here is meant to leave the city better than we found it.',
     contactT: ['Your next idea', 'starts here.'], contactLead: 'From the first civilization to your next idea.',
-    place: 'Duhok, Iraq', map: 'Find us on the map', rights: 'All rights reserved.', certK: 'Certified', certName: 'AI Creation: First Steps certificate', certView: 'View certificate'
+    place: 'Duhok, Iraq', map: 'Find us on the map', rights: 'All rights reserved.', certK: 'Certified', certName: 'AI Creation: First Steps certificate', certView: 'View certificate', certVideo: 'Watch creator card', certCard: 'Creator card'
   },
   tr: {
     title: 'SUMER SPACE | Kreatif ajans, Duhok',
@@ -151,7 +151,7 @@ window.I18N = {
     visionT: 'Vizyon', visionP: 'Duhok’ta üretmek için kurulmuş bir mekân. Zanaat, kültür ve topluluk tek çatı altında; onu dolduracak insanlara göre biçimlendi.',
     impactT: 'Etki', impactP: 'Bizden sonra da kalsın diye kuruldu. Buradaki her atölye, proje ve sohbet, şehri bulduğumuzdan daha iyi bırakmak için.',
     contactT: ['Bir sonraki fikrin', 'burada başlıyor.'], contactLead: 'İlk medeniyetten senin bir sonraki fikrine.',
-    place: 'Duhok, Irak', map: 'Haritada bul', rights: 'Tüm hakları saklıdır.', certK: 'Sertifikalı', certName: 'AI Creation: First Steps sertifikası', certView: 'Sertifikayı gör'
+    place: 'Duhok, Irak', map: 'Haritada bul', rights: 'Tüm hakları saklıdır.', certK: 'Sertifikalı', certName: 'AI Creation: First Steps sertifikası', certView: 'Sertifikayı gör', certVideo: 'Creator kartını izle', certCard: 'Creator kartı'
   },
   ar: {
     title: 'SUMER SPACE | وكالة إبداعية، دهوك',
@@ -174,7 +174,7 @@ window.I18N = {
     visionT: 'الرؤية', visionP: 'مساحة في دهوك وُجدت للصناعة والإبداع. الحِرفة والثقافة والمجتمع تحت سقف واحد، صُمّمت حول الناس الذين سيملؤونها.',
     impactT: 'الأثر', impactP: 'بُنيت لتبقى بعدنا. كل ورشة ومشروع وحوار هنا غايته أن نترك المدينة أفضل مما وجدناها.',
     contactT: ['فكرتك القادمة', 'تبدأ من هنا.'], contactLead: 'من أول حضارة إلى فكرتك القادمة.',
-    place: 'دهوك، العراق', map: 'موقعنا على الخريطة', rights: 'جميع الحقوق محفوظة.', certK: 'شهادة معتمدة', certName: 'شهادة AI Creation: First Steps', certView: 'عرض الشهادة'
+    place: 'دهوك، العراق', map: 'موقعنا على الخريطة', rights: 'جميع الحقوق محفوظة.', certK: 'شهادة معتمدة', certName: 'شهادة AI Creation: First Steps', certView: 'عرض الشهادة', certVideo: 'شاهد بطاقة المبدع', certCard: 'بطاقة المبدع'
   },
   ku: {
     title: 'SUMER SPACE | ئاژانسا داهێنانێ، دهۆک',
@@ -197,7 +197,7 @@ window.I18N = {
     visionT: 'دیتن', visionP: 'جهەک ل دهۆکێ بۆ چێکرن و داهێنانێ. پیشە، کەلتوور و جڤاک ل بن ئێک بانی، ل دۆر وان کەسان هاتیە دروستکرن یێن دێ وی تژی کەن.',
     impactT: 'کارتێکرن', impactP: 'هاتیە ئاڤاکرن دا پشتی مە ژی بمینیت. هەر وۆرکشۆپەک، پرۆژەیەک و دانوستاندنەک ل ڤێرێ بۆ هندێ یە کو باژێری باشتر بهێلین ژ وێ چەندا مە دیتی.',
     contactT: ['هزرا تە یا داهاتی', 'ل ڤێرێ دەست پێ دکەت.'], contactLead: 'ژ ئێکەمین شارستانیێ هەتا هزرا تە یا داهاتی.',
-    place: 'دهۆک، عێراق', map: 'مە ل سەر نەخشەی ببینە', rights: 'هەمی ماف دپاراستینە.', certK: 'بڕوانامە', certName: 'بڕوانامەیا AI Creation: First Steps', certView: 'بڕوانامێ ببینە'
+    place: 'دهۆک، عێراق', map: 'مە ل سەر نەخشەی ببینە', rights: 'هەمی ماف دپاراستینە.', certK: 'بڕوانامە', certName: 'بڕوانامەیا AI Creation: First Steps', certView: 'بڕوانامێ ببینە', certVideo: 'کارتا داهێنەری ببینە', certCard: 'کارتا داهێنەری'
   }
 };
 
@@ -252,7 +252,7 @@ window.SVC = {
 (function (x) { for (var l in x) for (var k in x[l]) window.I18N[l][k] = x[l][k]; })({
   en: {
     t_making: 'Making of',
-    wa: 'Message us on WhatsApp', formT: 'Tell us about your project', fName: 'Your name', fNeed: 'What do you need?', fMsg: 'Your message', fSend: 'Send on WhatsApp', fMail: 'Send by email', fVia: 'Send your message with:', fApp: 'Mail app', fCopy: 'Copy message', fCopied: 'Copied', fHello: 'Hello Sumer Space, I would like to start a project.',
+    wa: 'Message us on WhatsApp', musicOff: 'Turn music off', musicOn: 'Turn music on', formT: 'Tell us about your project', fName: 'Your name', fNeed: 'What do you need?', fMsg: 'Your message', fSend: 'Send on WhatsApp', fMail: 'Send by email', fVia: 'Send your message with:', fApp: 'Mail app', fCopy: 'Copy message', fCopied: 'Copied', fHello: 'Hello Sumer Space, I would like to start a project.',
     heroSub: 'Advertising & creative production · Duhok, Iraq', t_factory: 'Factory film', n_approach: 'Approach', n_events: 'Events',
     introK: 'Who we are', intro: 'We are an advertising and creative production agency. We plan, shoot, design and deliver campaigns for brands in Iraq and beyond.',
     st_years: 'Years of experience', st_brands: 'Brands', st_films: 'Films and reels', st_designs: 'Designs', st_caps: 'Capabilities', st_langs: 'Working languages',
@@ -266,7 +266,7 @@ window.SVC = {
   },
   tr: {
     t_making: 'Kamera arkası',
-    wa: 'WhatsApp’tan yaz', formT: 'Projeni anlat', fName: 'Adın', fNeed: 'Neye ihtiyacın var?', fMsg: 'Mesajın', fSend: 'WhatsApp’tan gönder', fMail: 'E-postayla gönder', fVia: 'Mesajını şununla gönder:', fApp: 'Mail uygulaması', fCopy: 'Mesajı kopyala', fCopied: 'Kopyalandı', fHello: 'Merhaba Sumer Space, bir proje başlatmak istiyorum.',
+    wa: 'WhatsApp’tan yaz', musicOff: 'Müziği kapat', musicOn: 'Müziği aç', formT: 'Projeni anlat', fName: 'Adın', fNeed: 'Neye ihtiyacın var?', fMsg: 'Mesajın', fSend: 'WhatsApp’tan gönder', fMail: 'E-postayla gönder', fVia: 'Mesajını şununla gönder:', fApp: 'Mail uygulaması', fCopy: 'Mesajı kopyala', fCopied: 'Kopyalandı', fHello: 'Merhaba Sumer Space, bir proje başlatmak istiyorum.',
     heroSub: 'Reklam ve kreatif prodüksiyon · Duhok, Irak', t_factory: 'Fabrika tanıtım filmi', n_approach: 'Yaklaşım', n_events: 'Etkinlikler',
     introK: 'Biz kimiz', intro: 'Bir reklam ve kreatif prodüksiyon ajansıyız. Irak’taki ve dünyadaki markalar için kampanyaları planlar, çeker, tasarlar ve teslim ederiz.',
     st_years: 'Yıl deneyim', st_brands: 'Marka', st_films: 'Film ve reels', st_designs: 'Tasarım', st_caps: 'Hizmet alanı', st_langs: 'Çalışma dili',
@@ -280,7 +280,7 @@ window.SVC = {
   },
   ar: {
     t_making: 'كواليس العمل',
-    wa: 'راسلنا على واتساب', formT: 'أخبرنا عن مشروعك', fName: 'الاسم', fNeed: 'ماذا تحتاج؟', fMsg: 'رسالتك', fSend: 'أرسل عبر واتساب', fMail: 'أرسل بالبريد الإلكتروني', fVia: 'أرسل رسالتك عبر:', fApp: 'تطبيق البريد', fCopy: 'انسخ الرسالة', fCopied: 'تم النسخ', fHello: 'مرحباً Sumer Space، أود أن أبدأ مشروعاً.',
+    wa: 'راسلنا على واتساب', musicOff: 'إيقاف الموسيقى', musicOn: 'تشغيل الموسيقى', formT: 'أخبرنا عن مشروعك', fName: 'الاسم', fNeed: 'ماذا تحتاج؟', fMsg: 'رسالتك', fSend: 'أرسل عبر واتساب', fMail: 'أرسل بالبريد الإلكتروني', fVia: 'أرسل رسالتك عبر:', fApp: 'تطبيق البريد', fCopy: 'انسخ الرسالة', fCopied: 'تم النسخ', fHello: 'مرحباً Sumer Space، أود أن أبدأ مشروعاً.',
     heroSub: 'إعلان وإنتاج إبداعي · دهوك، العراق', t_factory: 'فيلم تعريفي للمصنع', n_approach: 'أسلوبنا', n_events: 'الفعاليات',
     introK: 'من نحن', intro: 'نحن وكالة إعلان وإنتاج إبداعي. نخطّط ونصوّر ونصمّم وننفّذ الحملات لعلامات تجارية في العراق وخارجه.',
     st_years: 'سنوات خبرة', st_brands: 'علامة تجارية', st_films: 'أفلام وريلز', st_designs: 'تصميم', st_caps: 'مجالات الخدمة', st_langs: 'لغات العمل',
@@ -294,7 +294,7 @@ window.SVC = {
   },
   ku: {
     t_making: 'پشت کامێرایێ',
-    wa: 'ل واتسئاپێ بنڤیسە', formT: 'بەحسێ پرۆژێ خۆ بۆ مە بکە', fName: 'ناڤێ تە', fNeed: 'تە پێدڤی ب چیە؟', fMsg: 'پەیاما تە', fSend: 'ب واتسئاپێ فرێکە', fMail: 'ب ئیمەیلێ فرێکە', fVia: 'پەیاما خۆ ب ڤێ فرێکە:', fApp: 'ئەپێ ئیمەیلێ', fCopy: 'پەیامێ کۆپی بکە', fCopied: 'هاتە کۆپیکرن', fHello: 'سلاڤ Sumer Space، ئەز دخوازم پرۆژەیەکی دەست پێ بکەم.',
+    wa: 'ل واتسئاپێ بنڤیسە', musicOff: 'مۆزیکێ بگرە', musicOn: 'مۆزیکێ ڤەکە', formT: 'بەحسێ پرۆژێ خۆ بۆ مە بکە', fName: 'ناڤێ تە', fNeed: 'تە پێدڤی ب چیە؟', fMsg: 'پەیاما تە', fSend: 'ب واتسئاپێ فرێکە', fMail: 'ب ئیمەیلێ فرێکە', fVia: 'پەیاما خۆ ب ڤێ فرێکە:', fApp: 'ئەپێ ئیمەیلێ', fCopy: 'پەیامێ کۆپی بکە', fCopied: 'هاتە کۆپیکرن', fHello: 'سلاڤ Sumer Space، ئەز دخوازم پرۆژەیەکی دەست پێ بکەم.',
     heroSub: 'ڕیکلام و بەرهەمئینانا داهێنەرانە · دهۆک، عێراق', t_factory: 'فیلمێ ناساندنا کارگەهێ', n_approach: 'شێوازێ کاری', n_events: 'چالاکی',
     introK: 'ئەم کینە', intro: 'ئەم ئاژانسەکا ڕیکلام و بەرهەمئینانا داهێنەرانە نە. ئەم کەمپەینان بۆ براندێن عێراقێ و دەرڤەی وێ پلان دکەین، وێنە دگرین، دیزاین دکەین و دگەهینین.',
     st_years: 'سالێن ئەزموونێ', st_brands: 'براند', st_films: 'فیلم و ڕیلز', st_designs: 'دیزاین', st_caps: 'بوارێن خزمەتێ', st_langs: 'زمانێن کاری',

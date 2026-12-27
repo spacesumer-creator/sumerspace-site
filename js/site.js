@@ -206,12 +206,62 @@
     stage.appendChild(m);
     cap.textContent = w.client + ' · ' + t(w.type) + (w.ai ? ' · ' + t('aiTag') : '');
     if (box.showModal) box.showModal(); else box.setAttribute('open', '');
+    if (w.kind === 'video' && !music.paused) musicStop();
   }
   function closeBox() { if (box.close) box.close(); else box.removeAttribute('open'); }
   box.addEventListener('close', function () { stage.textContent = ''; });
+
+  /* ---------- Background music ---------- */
+  // Browsers only allow sound after the visitor touches the page, so the music fades in on the first tap, click or key.
+  // The choice (on or off) is remembered. It steps aside while a video with sound is open.
+  var music = $('#musicAudio'), musicBtn = $('#music'), MUSIC_VOL = .22, musicFade = 0;
+  var musicWanted = true;
+  try { musicWanted = localStorage.getItem('sumer.music') !== 'off'; } catch (e) {}
+  function musicLabel(on) {
+    musicBtn.classList.toggle('is-on', on);
+    musicBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    musicBtn.setAttribute('data-i18n-aria', on ? 'musicOff' : 'musicOn');
+    musicBtn.setAttribute('aria-label', t(on ? 'musicOff' : 'musicOn'));
+  }
+  function musicTo(target, done) {
+    clearInterval(musicFade);
+    musicFade = setInterval(function () {
+      var v = music.volume + (target > music.volume ? .02 : -.02);
+      if (Math.abs(target - v) < .02) { v = target; clearInterval(musicFade); if (done) done(); }
+      music.volume = Math.max(0, Math.min(1, v));
+    }, 60);
+  }
+  function musicPlay() {
+    if (!musicWanted || box.open) return;
+    if (!music.paused) { musicTo(MUSIC_VOL); return; }
+    music.volume = 0;
+    var p = music.play();
+    if (p && p.then) p.then(function () { musicLabel(true); musicTo(MUSIC_VOL); }).catch(function () {});
+    else { musicLabel(true); musicTo(MUSIC_VOL); }
+  }
+  function musicStop() { musicTo(0, function () { music.pause(); }); }
+  musicBtn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    musicWanted = music.paused || !musicBtn.classList.contains('is-on');
+    try { localStorage.setItem('sumer.music', musicWanted ? 'on' : 'off'); } catch (err) {}
+    if (musicWanted) musicPlay(); else { musicLabel(false); musicStop(); }
+  });
+  function musicFirst() {
+    ['pointerdown', 'keydown', 'touchend'].forEach(function (ev) { document.removeEventListener(ev, musicFirst, true); });
+    musicPlay();
+  }
+  if (musicWanted) ['pointerdown', 'keydown', 'touchend'].forEach(function (ev) { document.addEventListener(ev, musicFirst, true); });
+  box.addEventListener('close', function () { if (musicWanted && musicBtn.classList.contains('is-on')) { var p = music.play(); if (p && p.catch) p.catch(function () {}); musicTo(MUSIC_VOL); } });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) music.pause();
+    else if (musicWanted && musicBtn.classList.contains('is-on') && !box.open) { var p = music.play(); if (p && p.catch) p.catch(function () {}); }
+  });
   $('#boxClose').addEventListener('click', closeBox);
   box.addEventListener('click', function (e) { if (e.target === box || e.target === stage) closeBox(); });
-  $('#cert').addEventListener('click', function () { openBox({ kind: 'image', src: 'assets/higgsfield-certificate.jpg', client: 'Higgsfield Academy', type: 'certName' }); });
+  function openCert() { openBox({ kind: 'image', src: 'assets/higgsfield-certificate.jpg', client: 'Higgsfield Academy', type: 'certName' }); }
+  $('#cert').addEventListener('click', openCert);
+  $('#certView').addEventListener('click', openCert);
+  $('#certVideo').addEventListener('click', function () { openBox({ kind: 'video', src: 'assets/v/higgsfield-card.mp4', poster: 'assets/v/higgsfield-card.jpg', client: 'Higgsfield Academy', type: 'certCard' }); });
 
   /* ---------- Brand film ---------- */
   var filmV = $('#filmVideo');
