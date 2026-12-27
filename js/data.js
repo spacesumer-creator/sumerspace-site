@@ -8,6 +8,7 @@ window.WORKS = [
   { id: 'sumer-vfx', client: 'Sumer Space', kind: 'video', shape: 'wide', type: 't_vfx', src: 'assets/v/sumer-vfx.mp4', poster: 'assets/v/sumer-vfx.jpg' },
   { id: 'kalekim-factory', client: 'Kalekim Iraq', kind: 'video', shape: 'wide', type: 't_factory', src: 'assets/v/kalekim-factory.mp4', poster: 'assets/v/kalekim-factory.jpg' },
   { id: 'kalekim-usta-duhok', client: 'Kalekim Iraq', kind: 'video', shape: 'wide', type: 't_event', src: 'assets/v/kalekim-usta-duhok.mp4', poster: 'assets/v/kalekim-usta-duhok.jpg' },
+  { id: 'kalekim-usta-sulemani-wide', client: 'Kalekim Iraq', kind: 'video', shape: 'wide', type: 't_event', src: 'assets/v/kalekim-usta-sulemani-wide.mp4', poster: 'assets/v/kalekim-usta-sulemani-wide.jpg' },
   { id: 'kalekim-slide', client: 'Kalekim Iraq', kind: 'video', shape: 'wide', type: 't_factory', src: 'assets/v/kalekim-slide.mp4', poster: 'assets/v/kalekim-slide.jpg' },
   { id: 'kalekim-1069', client: 'Kalekim Iraq', kind: 'video', shape: 'tall', type: 't_film', src: 'assets/v/kalekim-1069.mp4', poster: 'assets/v/kalekim-1069.jpg', ai: true },
   { id: 'kalekim-3120', client: 'Kalekim Iraq', kind: 'video', shape: 'tall', type: 't_film', src: 'assets/v/kalekim-3120.mp4', poster: 'assets/v/kalekim-3120.jpg', ai: true },
