@@ -94,6 +94,7 @@ html[dir="rtl"] .slogan { justify-content: flex-end; }
 .bars i::after { content: ''; display: block; height: 100%; width: var(--p, 0%); background: var(--cream); }
 .bars button.is-done i::after { width: 100%; }
 .hero__sub { display: flex; justify-content: space-between; font-size: 13px; letter-spacing: .08em; color: var(--dim); }
+.hero__h1 { font: inherit; letter-spacing: inherit; color: inherit; }
 .hero__count { font-variant-numeric: tabular-nums; direction: ltr; }
 
 /* Work */

@@ -100,7 +100,7 @@ window.SERVICES = ['film', 'ads', 'brand', 'social', 'photo', 'post', 'ai', 'eve
 
 window.I18N = {
   en: {
-    title: 'SUMER SPACE | Creative agency, Duhok',
+    title: 'Sumer Space | Advertising agency & film production, Duhok',
     menu: 'Menu', close: 'Close', skip: 'Skip to content',
     n_work: 'Work', n_services: 'Services', n_brands: 'Brands', n_about: 'About', n_contact: 'Contact',
     slogan: ['Origins', 'Vision', 'Impact'], heroSub: 'Creative agency · Duhok, Iraq', scroll: 'Scroll',
@@ -123,7 +123,7 @@ window.I18N = {
     place: 'Duhok, Iraq', map: 'Find us on the map', rights: 'All rights reserved.', filming: 'Filming in Kurdistan?', certK: 'Certified', certName: 'AI Creation: First Steps certificate', certView: 'View certificate', certVideo: 'Watch creator card', certCard: 'Creator card'
   },
   tr: {
-    title: 'SUMER SPACE | Kreatif ajans, Duhok',
+    title: 'Sumer Space | Reklam ajansı ve film prodüksiyonu, Duhok',
     menu: 'Menü', close: 'Kapat', skip: 'İçeriğe geç',
     n_work: 'İşler', n_services: 'Hizmetler', n_brands: 'Markalar', n_about: 'Hakkında', n_contact: 'İletişim',
     slogan: ['Kökler', 'Vizyon', 'Etki'], heroSub: 'Kreatif ajans · Duhok, Irak', scroll: 'Kaydır',
@@ -146,7 +146,7 @@ window.I18N = {
     place: 'Duhok, Irak', map: 'Haritada bul', rights: 'Tüm hakları saklıdır.', filming: 'Kürdistan’da çekim mi?', certK: 'Sertifikalı', certName: 'AI Creation: First Steps sertifikası', certView: 'Sertifikayı gör', certVideo: 'Creator kartını izle', certCard: 'Creator kartı'
   },
   ar: {
-    title: 'SUMER SPACE | وكالة إبداعية، دهوك',
+    title: 'Sumer Space | وكالة إعلان وإنتاج أفلام، دهوك',
     menu: 'القائمة', close: 'إغلاق', skip: 'انتقل إلى المحتوى',
     n_work: 'الأعمال', n_services: 'الخدمات', n_brands: 'العلامات', n_about: 'من نحن', n_contact: 'تواصل',
     slogan: ['الجذور', 'الرؤية', 'الأثر'], heroSub: 'وكالة إبداعية · دهوك، العراق', scroll: 'مرّر',
@@ -169,7 +169,7 @@ window.I18N = {
     place: 'دهوك، العراق', map: 'موقعنا على الخريطة', rights: 'جميع الحقوق محفوظة.', filming: 'تصوير في كردستان؟', certK: 'شهادة معتمدة', certName: 'شهادة AI Creation: First Steps', certView: 'عرض الشهادة', certVideo: 'شاهد بطاقة المبدع', certCard: 'بطاقة المبدع'
   },
   ku: {
-    title: 'SUMER SPACE | ئاژانسا داهێنانێ، دهۆک',
+    title: 'Sumer Space | ئاژانسا ڕیکلامێ و بەرهەمئینانا فیلمان، دهۆک',
     menu: 'لیست', close: 'گرتن', skip: 'هەڕە بۆ ناڤەڕۆکێ',
     n_work: 'کار', n_services: 'خزمەت', n_brands: 'براند', n_about: 'دەربارەی مە', n_contact: 'پەیوەندی',
     slogan: ['بنیات', 'دیتن', 'کارتێکرن'], heroSub: 'ئاژانسا داهێنانێ · دهۆک، عێراق', scroll: 'بۆ خوارێ',
