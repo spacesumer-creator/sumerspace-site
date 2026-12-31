@@ -24,6 +24,7 @@ window.WORKS = [
   { id: 'duhok-jersey', client: 'Duhok Store', kind: 'video', shape: 'wide', type: 't_ad', src: 'assets/v/duhok-jersey.mp4', poster: 'assets/v/duhok-jersey.jpg' },
   { id: 'duhok-v222', client: 'Duhok Store', kind: 'video', shape: 'wide', type: 't_ad', src: 'assets/v/duhok-v222.mp4', poster: 'assets/v/duhok-v222.jpg' },
   { id: 'duhok-kids', client: 'Duhok Store', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/duhok-kids.mp4', poster: 'assets/v/duhok-kids.jpg' },
+  { id: 'duhoksc-starting-xi', client: 'Duhok Sports Club', kind: 'video', shape: 'tall', type: 't_reel', src: 'assets/v/duhoksc-starting-xi.mp4', poster: 'assets/v/duhoksc-starting-xi.jpg' },
   { id: 'bayer-ai', client: 'Bayer Shoes', kind: 'video', shape: 'tall', type: 't_film', src: 'assets/v/bayer-ai.mp4', poster: 'assets/v/bayer-ai.jpg', ai: true },
   { id: 'bayer-black', client: 'Bayer Shoes', kind: 'video', shape: 'tall', type: 't_film', src: 'assets/v/bayer-black.mp4', poster: 'assets/v/bayer-black.jpg', ai: true },
   { id: 'bayer-twocolor', client: 'Bayer Shoes', kind: 'video', shape: 'tall', type: 't_film', src: 'assets/v/bayer-twocolor.mp4', poster: 'assets/v/bayer-twocolor.jpg', ai: true },
